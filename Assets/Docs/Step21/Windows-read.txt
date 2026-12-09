@@ -1,0 +1,13 @@
+PASS phase=read
+PASS 61 unique items /16 placeables /20 crafts /Step20 intact
+PASS Release is non Development
+FIXTURE: isolated slot; supply wood/stone/raw products, position player and advance original clock API for exhaustive checks. E, recipe/start/collect clicks, B placement, F5/F9 and bed E use real Input System/uGUI. No human play claimed.
+PASS F9 completes
+PASS Fresh process restores one machine
+PASS Processing resume same recipe/remaining no debit
+PASS Real House E
+PASS Real bed sleep completes production
+PASS F9 completes
+PASS Ready persists
+PASS Real E processing panel
+PASS Real collect exactly once

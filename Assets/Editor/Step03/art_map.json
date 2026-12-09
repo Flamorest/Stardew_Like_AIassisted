@@ -1,0 +1,1483 @@
+{
+  "canvas": [
+    384,
+    384
+  ],
+  "pivotPixels": [
+    192,
+    344
+  ],
+  "ppu": 180,
+  "frames": [
+    {
+      "name": "Walk_Down_0",
+      "source": "行走.png",
+      "direction": "Down",
+      "frame": 0,
+      "crop": [
+        99,
+        60,
+        189,
+        264
+      ],
+      "sourceFoot": [
+        192,
+        319
+      ],
+      "hitFrame": -1,
+      "sourceSHA256": "d40e914c3ba3fa68f78be9b4e901628696f56a64973e72477363c36a9953d5ee"
+    },
+    {
+      "name": "Walk_Down_1",
+      "source": "行走.png",
+      "direction": "Down",
+      "frame": 1,
+      "crop": [
+        390,
+        58,
+        186,
+        266
+      ],
+      "sourceFoot": [
+        477,
+        321
+      ],
+      "hitFrame": -1,
+      "sourceSHA256": "d40e914c3ba3fa68f78be9b4e901628696f56a64973e72477363c36a9953d5ee"
+    },
+    {
+      "name": "Walk_Down_2",
+      "source": "行走.png",
+      "direction": "Down",
+      "frame": 2,
+      "crop": [
+        681,
+        58,
+        183,
+        266
+      ],
+      "sourceFoot": [
+        766,
+        321
+      ],
+      "hitFrame": -1,
+      "sourceSHA256": "d40e914c3ba3fa68f78be9b4e901628696f56a64973e72477363c36a9953d5ee"
+    },
+    {
+      "name": "Walk_Down_3",
+      "source": "行走.png",
+      "direction": "Down",
+      "frame": 3,
+      "crop": [
+        970,
+        58,
+        186,
+        266
+      ],
+      "sourceFoot": [
+        1062,
+        319
+      ],
+      "hitFrame": -1,
+      "sourceSHA256": "d40e914c3ba3fa68f78be9b4e901628696f56a64973e72477363c36a9953d5ee"
+    },
+    {
+      "name": "Walk_Left_0",
+      "source": "行走.png",
+      "direction": "Left",
+      "frame": 0,
+      "crop": [
+        108,
+        344,
+        178,
+        268
+      ],
+      "sourceFoot": [
+        182,
+        609
+      ],
+      "hitFrame": -1,
+      "sourceSHA256": "d40e914c3ba3fa68f78be9b4e901628696f56a64973e72477363c36a9953d5ee"
+    },
+    {
+      "name": "Walk_Left_1",
+      "source": "行走.png",
+      "direction": "Left",
+      "frame": 1,
+      "crop": [
+        397,
+        344,
+        182,
+        268
+      ],
+      "sourceFoot": [
+        475,
+        608
+      ],
+      "hitFrame": -1,
+      "sourceSHA256": "d40e914c3ba3fa68f78be9b4e901628696f56a64973e72477363c36a9953d5ee"
+    },
+    {
+      "name": "Walk_Left_2",
+      "source": "行走.png",
+      "direction": "Left",
+      "frame": 2,
+      "crop": [
+        689,
+        344,
+        182,
+        268
+      ],
+      "sourceFoot": [
+        766,
+        608
+      ],
+      "hitFrame": -1,
+      "sourceSHA256": "d40e914c3ba3fa68f78be9b4e901628696f56a64973e72477363c36a9953d5ee"
+    },
+    {
+      "name": "Walk_Left_3",
+      "source": "行走.png",
+      "direction": "Left",
+      "frame": 3,
+      "crop": [
+        989,
+        343,
+        187,
+        269
+      ],
+      "sourceFoot": [
+        1057,
+        601
+      ],
+      "hitFrame": -1,
+      "sourceSHA256": "d40e914c3ba3fa68f78be9b4e901628696f56a64973e72477363c36a9953d5ee"
+    },
+    {
+      "name": "Walk_Right_0",
+      "source": "行走.png",
+      "direction": "Right",
+      "frame": 0,
+      "crop": [
+        89,
+        631,
+        190,
+        271
+      ],
+      "sourceFoot": [
+        202,
+        899
+      ],
+      "hitFrame": -1,
+      "sourceSHA256": "d40e914c3ba3fa68f78be9b4e901628696f56a64973e72477363c36a9953d5ee"
+    },
+    {
+      "name": "Walk_Right_1",
+      "source": "行走.png",
+      "direction": "Right",
+      "frame": 1,
+      "crop": [
+        377,
+        631,
+        191,
+        271
+      ],
+      "sourceFoot": [
+        492,
+        899
+      ],
+      "hitFrame": -1,
+      "sourceSHA256": "d40e914c3ba3fa68f78be9b4e901628696f56a64973e72477363c36a9953d5ee"
+    },
+    {
+      "name": "Walk_Right_2",
+      "source": "行走.png",
+      "direction": "Right",
+      "frame": 2,
+      "crop": [
+        667,
+        631,
+        191,
+        271
+      ],
+      "sourceFoot": [
+        774,
+        899
+      ],
+      "hitFrame": -1,
+      "sourceSHA256": "d40e914c3ba3fa68f78be9b4e901628696f56a64973e72477363c36a9953d5ee"
+    },
+    {
+      "name": "Walk_Right_3",
+      "source": "行走.png",
+      "direction": "Right",
+      "frame": 3,
+      "crop": [
+        960,
+        631,
+        190,
+        271
+      ],
+      "sourceFoot": [
+        1071,
+        899
+      ],
+      "hitFrame": -1,
+      "sourceSHA256": "d40e914c3ba3fa68f78be9b4e901628696f56a64973e72477363c36a9953d5ee"
+    },
+    {
+      "name": "Walk_Up_0",
+      "source": "行走.png",
+      "direction": "Up",
+      "frame": 0,
+      "crop": [
+        91,
+        923,
+        187,
+        276
+      ],
+      "sourceFoot": [
+        188,
+        1196
+      ],
+      "hitFrame": -1,
+      "sourceSHA256": "d40e914c3ba3fa68f78be9b4e901628696f56a64973e72477363c36a9953d5ee"
+    },
+    {
+      "name": "Walk_Up_1",
+      "source": "行走.png",
+      "direction": "Up",
+      "frame": 1,
+      "crop": [
+        387,
+        918,
+        191,
+        280
+      ],
+      "sourceFoot": [
+        481,
+        1195
+      ],
+      "hitFrame": -1,
+      "sourceSHA256": "d40e914c3ba3fa68f78be9b4e901628696f56a64973e72477363c36a9953d5ee"
+    },
+    {
+      "name": "Walk_Up_2",
+      "source": "行走.png",
+      "direction": "Up",
+      "frame": 2,
+      "crop": [
+        674,
+        918,
+        190,
+        277
+      ],
+      "sourceFoot": [
+        766,
+        1191
+      ],
+      "hitFrame": -1,
+      "sourceSHA256": "d40e914c3ba3fa68f78be9b4e901628696f56a64973e72477363c36a9953d5ee"
+    },
+    {
+      "name": "Walk_Up_3",
+      "source": "行走.png",
+      "direction": "Up",
+      "frame": 3,
+      "crop": [
+        963,
+        918,
+        195,
+        277
+      ],
+      "sourceFoot": [
+        1062,
+        1191
+      ],
+      "hitFrame": -1,
+      "sourceSHA256": "d40e914c3ba3fa68f78be9b4e901628696f56a64973e72477363c36a9953d5ee"
+    },
+    {
+      "name": "Axe_Down_0",
+      "source": "斧头.png",
+      "direction": "Down",
+      "frame": 0,
+      "crop": [
+        67,
+        55,
+        225,
+        271
+      ],
+      "sourceFoot": [
+        195,
+        318
+      ],
+      "hitFrame": 2,
+      "sourceSHA256": "b5677a79c9cd00fc8a830b28da231bc6be6b0eeb2003cadf43638cd457799645"
+    },
+    {
+      "name": "Axe_Down_1",
+      "source": "斧头.png",
+      "direction": "Down",
+      "frame": 1,
+      "crop": [
+        390,
+        4,
+        194,
+        322
+      ],
+      "sourceFoot": [
+        478,
+        317
+      ],
+      "hitFrame": 2,
+      "sourceSHA256": "b5677a79c9cd00fc8a830b28da231bc6be6b0eeb2003cadf43638cd457799645"
+    },
+    {
+      "name": "Axe_Down_2",
+      "source": "斧头.png",
+      "direction": "Down",
+      "frame": 2,
+      "crop": [
+        672,
+        61,
+        194,
+        280
+      ],
+      "sourceFoot": [
+        771,
+        319
+      ],
+      "hitFrame": 2,
+      "sourceSHA256": "b5677a79c9cd00fc8a830b28da231bc6be6b0eeb2003cadf43638cd457799645"
+    },
+    {
+      "name": "Axe_Down_3",
+      "source": "斧头.png",
+      "direction": "Down",
+      "frame": 3,
+      "crop": [
+        962,
+        55,
+        225,
+        270
+      ],
+      "sourceFoot": [
+        1057,
+        317
+      ],
+      "hitFrame": 2,
+      "sourceSHA256": "b5677a79c9cd00fc8a830b28da231bc6be6b0eeb2003cadf43638cd457799645"
+    },
+    {
+      "name": "Axe_Left_0",
+      "source": "斧头.png",
+      "direction": "Left",
+      "frame": 0,
+      "crop": [
+        52,
+        343,
+        250,
+        273
+      ],
+      "sourceFoot": [
+        186,
+        613
+      ],
+      "hitFrame": 2,
+      "sourceSHA256": "b5677a79c9cd00fc8a830b28da231bc6be6b0eeb2003cadf43638cd457799645"
+    },
+    {
+      "name": "Axe_Left_1",
+      "source": "斧头.png",
+      "direction": "Left",
+      "frame": 1,
+      "crop": [
+        390,
+        312,
+        191,
+        304
+      ],
+      "sourceFoot": [
+        469,
+        610
+      ],
+      "hitFrame": 2,
+      "sourceSHA256": "b5677a79c9cd00fc8a830b28da231bc6be6b0eeb2003cadf43638cd457799645"
+    },
+    {
+      "name": "Axe_Left_2",
+      "source": "斧头.png",
+      "direction": "Left",
+      "frame": 2,
+      "crop": [
+        601,
+        348,
+        282,
+        267
+      ],
+      "sourceFoot": [
+        775,
+        609
+      ],
+      "hitFrame": 2,
+      "sourceSHA256": "b5677a79c9cd00fc8a830b28da231bc6be6b0eeb2003cadf43638cd457799645"
+    },
+    {
+      "name": "Axe_Left_3",
+      "source": "斧头.png",
+      "direction": "Left",
+      "frame": 3,
+      "crop": [
+        982,
+        343,
+        215,
+        272
+      ],
+      "sourceFoot": [
+        1055,
+        611
+      ],
+      "hitFrame": 2,
+      "sourceSHA256": "b5677a79c9cd00fc8a830b28da231bc6be6b0eeb2003cadf43638cd457799645"
+    },
+    {
+      "name": "Axe_Right_0",
+      "source": "斧头.png",
+      "direction": "Right",
+      "frame": 0,
+      "crop": [
+        62,
+        635,
+        227,
+        269
+      ],
+      "sourceFoot": [
+        215,
+        897
+      ],
+      "hitFrame": 2,
+      "sourceSHA256": "b5677a79c9cd00fc8a830b28da231bc6be6b0eeb2003cadf43638cd457799645"
+    },
+    {
+      "name": "Axe_Right_1",
+      "source": "斧头.png",
+      "direction": "Right",
+      "frame": 1,
+      "crop": [
+        389,
+        616,
+        196,
+        288
+      ],
+      "sourceFoot": [
+        504,
+        900
+      ],
+      "hitFrame": 2,
+      "sourceSHA256": "b5677a79c9cd00fc8a830b28da231bc6be6b0eeb2003cadf43638cd457799645"
+    },
+    {
+      "name": "Axe_Right_2",
+      "source": "斧头.png",
+      "direction": "Right",
+      "frame": 2,
+      "crop": [
+        657,
+        636,
+        279,
+        267
+      ],
+      "sourceFoot": [
+        770,
+        899
+      ],
+      "hitFrame": 2,
+      "sourceSHA256": "b5677a79c9cd00fc8a830b28da231bc6be6b0eeb2003cadf43638cd457799645"
+    },
+    {
+      "name": "Axe_Right_3",
+      "source": "斧头.png",
+      "direction": "Right",
+      "frame": 3,
+      "crop": [
+        958,
+        634,
+        200,
+        275
+      ],
+      "sourceFoot": [
+        1094,
+        898
+      ],
+      "hitFrame": 2,
+      "sourceSHA256": "b5677a79c9cd00fc8a830b28da231bc6be6b0eeb2003cadf43638cd457799645"
+    },
+    {
+      "name": "Axe_Up_0",
+      "source": "斧头.png",
+      "direction": "Up",
+      "frame": 0,
+      "crop": [
+        63,
+        927,
+        223,
+        280
+      ],
+      "sourceFoot": [
+        183,
+        1201
+      ],
+      "hitFrame": 2,
+      "sourceSHA256": "b5677a79c9cd00fc8a830b28da231bc6be6b0eeb2003cadf43638cd457799645"
+    },
+    {
+      "name": "Axe_Up_1",
+      "source": "斧头.png",
+      "direction": "Up",
+      "frame": 1,
+      "crop": [
+        376,
+        905,
+        205,
+        302
+      ],
+      "sourceFoot": [
+        486,
+        1200
+      ],
+      "hitFrame": 2,
+      "sourceSHA256": "b5677a79c9cd00fc8a830b28da231bc6be6b0eeb2003cadf43638cd457799645"
+    },
+    {
+      "name": "Axe_Up_2",
+      "source": "斧头.png",
+      "direction": "Up",
+      "frame": 2,
+      "crop": [
+        667,
+        941,
+        251,
+        266
+      ],
+      "sourceFoot": [
+        760,
+        1202
+      ],
+      "hitFrame": 2,
+      "sourceSHA256": "b5677a79c9cd00fc8a830b28da231bc6be6b0eeb2003cadf43638cd457799645"
+    },
+    {
+      "name": "Axe_Up_3",
+      "source": "斧头.png",
+      "direction": "Up",
+      "frame": 3,
+      "crop": [
+        969,
+        927,
+        222,
+        280
+      ],
+      "sourceFoot": [
+        1072,
+        1203
+      ],
+      "hitFrame": 2,
+      "sourceSHA256": "b5677a79c9cd00fc8a830b28da231bc6be6b0eeb2003cadf43638cd457799645"
+    },
+    {
+      "name": "Pickaxe_Down_0",
+      "source": "镐子.png",
+      "direction": "Down",
+      "frame": 0,
+      "crop": [
+        74,
+        61,
+        214,
+        257
+      ],
+      "sourceFoot": [
+        201,
+        313
+      ],
+      "hitFrame": 2,
+      "sourceSHA256": "a66df269dcd87b2e7a1d72b4a6d4c1d2a0fc6f963a90be0e9c32e8f8c7fbebf3"
+    },
+    {
+      "name": "Pickaxe_Down_1",
+      "source": "镐子.png",
+      "direction": "Down",
+      "frame": 1,
+      "crop": [
+        397,
+        30,
+        210,
+        288
+      ],
+      "sourceFoot": [
+        508,
+        312
+      ],
+      "hitFrame": 2,
+      "sourceSHA256": "a66df269dcd87b2e7a1d72b4a6d4c1d2a0fc6f963a90be0e9c32e8f8c7fbebf3"
+    },
+    {
+      "name": "Pickaxe_Down_2",
+      "source": "镐子.png",
+      "direction": "Down",
+      "frame": 2,
+      "crop": [
+        672,
+        68,
+        185,
+        270
+      ],
+      "sourceFoot": [
+        763,
+        312
+      ],
+      "hitFrame": 2,
+      "sourceSHA256": "a66df269dcd87b2e7a1d72b4a6d4c1d2a0fc6f963a90be0e9c32e8f8c7fbebf3"
+    },
+    {
+      "name": "Pickaxe_Down_3",
+      "source": "镐子.png",
+      "direction": "Down",
+      "frame": 3,
+      "crop": [
+        957,
+        61,
+        204,
+        254
+      ],
+      "sourceFoot": [
+        1044,
+        312
+      ],
+      "hitFrame": 2,
+      "sourceSHA256": "a66df269dcd87b2e7a1d72b4a6d4c1d2a0fc6f963a90be0e9c32e8f8c7fbebf3"
+    },
+    {
+      "name": "Pickaxe_Left_0",
+      "source": "镐子.png",
+      "direction": "Left",
+      "frame": 0,
+      "crop": [
+        67,
+        356,
+        237,
+        250
+      ],
+      "sourceFoot": [
+        202,
+        597
+      ],
+      "hitFrame": 2,
+      "sourceSHA256": "a66df269dcd87b2e7a1d72b4a6d4c1d2a0fc6f963a90be0e9c32e8f8c7fbebf3"
+    },
+    {
+      "name": "Pickaxe_Left_1",
+      "source": "镐子.png",
+      "direction": "Left",
+      "frame": 1,
+      "crop": [
+        392,
+        335,
+        222,
+        271
+      ],
+      "sourceFoot": [
+        506,
+        603
+      ],
+      "hitFrame": 2,
+      "sourceSHA256": "a66df269dcd87b2e7a1d72b4a6d4c1d2a0fc6f963a90be0e9c32e8f8c7fbebf3"
+    },
+    {
+      "name": "Pickaxe_Left_2",
+      "source": "镐子.png",
+      "direction": "Left",
+      "frame": 2,
+      "crop": [
+        664,
+        381,
+        269,
+        225
+      ],
+      "sourceFoot": [
+        756,
+        603
+      ],
+      "hitFrame": 2,
+      "sourceSHA256": "a66df269dcd87b2e7a1d72b4a6d4c1d2a0fc6f963a90be0e9c32e8f8c7fbebf3"
+    },
+    {
+      "name": "Pickaxe_Left_3",
+      "source": "镐子.png",
+      "direction": "Left",
+      "frame": 3,
+      "crop": [
+        950,
+        358,
+        223,
+        248
+      ],
+      "sourceFoot": [
+        1076,
+        603
+      ],
+      "hitFrame": 2,
+      "sourceSHA256": "a66df269dcd87b2e7a1d72b4a6d4c1d2a0fc6f963a90be0e9c32e8f8c7fbebf3"
+    },
+    {
+      "name": "Pickaxe_Right_0",
+      "source": "镐子.png",
+      "direction": "Right",
+      "frame": 0,
+      "crop": [
+        92,
+        641,
+        237,
+        251
+      ],
+      "sourceFoot": [
+        194,
+        889
+      ],
+      "hitFrame": 2,
+      "sourceSHA256": "a66df269dcd87b2e7a1d72b4a6d4c1d2a0fc6f963a90be0e9c32e8f8c7fbebf3"
+    },
+    {
+      "name": "Pickaxe_Right_1",
+      "source": "镐子.png",
+      "direction": "Right",
+      "frame": 1,
+      "crop": [
+        402,
+        622,
+        189,
+        274
+      ],
+      "sourceFoot": [
+        514,
+        893
+      ],
+      "hitFrame": 2,
+      "sourceSHA256": "a66df269dcd87b2e7a1d72b4a6d4c1d2a0fc6f963a90be0e9c32e8f8c7fbebf3"
+    },
+    {
+      "name": "Pickaxe_Right_2",
+      "source": "镐子.png",
+      "direction": "Right",
+      "frame": 2,
+      "crop": [
+        676,
+        660,
+        255,
+        235
+      ],
+      "sourceFoot": [
+        762,
+        892
+      ],
+      "hitFrame": 2,
+      "sourceSHA256": "a66df269dcd87b2e7a1d72b4a6d4c1d2a0fc6f963a90be0e9c32e8f8c7fbebf3"
+    },
+    {
+      "name": "Pickaxe_Right_3",
+      "source": "镐子.png",
+      "direction": "Right",
+      "frame": 3,
+      "crop": [
+        952,
+        641,
+        232,
+        254
+      ],
+      "sourceFoot": [
+        1054,
+        892
+      ],
+      "hitFrame": 2,
+      "sourceSHA256": "a66df269dcd87b2e7a1d72b4a6d4c1d2a0fc6f963a90be0e9c32e8f8c7fbebf3"
+    },
+    {
+      "name": "Pickaxe_Up_0",
+      "source": "镐子.png",
+      "direction": "Up",
+      "frame": 0,
+      "crop": [
+        79,
+        932,
+        203,
+        262
+      ],
+      "sourceFoot": [
+        190,
+        1191
+      ],
+      "hitFrame": 2,
+      "sourceSHA256": "a66df269dcd87b2e7a1d72b4a6d4c1d2a0fc6f963a90be0e9c32e8f8c7fbebf3"
+    },
+    {
+      "name": "Pickaxe_Up_1",
+      "source": "镐子.png",
+      "direction": "Up",
+      "frame": 1,
+      "crop": [
+        398,
+        902,
+        207,
+        307
+      ],
+      "sourceFoot": [
+        504,
+        1207
+      ],
+      "hitFrame": 2,
+      "sourceSHA256": "a66df269dcd87b2e7a1d72b4a6d4c1d2a0fc6f963a90be0e9c32e8f8c7fbebf3"
+    },
+    {
+      "name": "Pickaxe_Up_2",
+      "source": "镐子.png",
+      "direction": "Up",
+      "frame": 2,
+      "crop": [
+        671,
+        903,
+        187,
+        312
+      ],
+      "sourceFoot": [
+        766,
+        1210
+      ],
+      "hitFrame": 2,
+      "sourceSHA256": "a66df269dcd87b2e7a1d72b4a6d4c1d2a0fc6f963a90be0e9c32e8f8c7fbebf3"
+    },
+    {
+      "name": "Pickaxe_Up_3",
+      "source": "镐子.png",
+      "direction": "Up",
+      "frame": 3,
+      "crop": [
+        967,
+        932,
+        232,
+        262
+      ],
+      "sourceFoot": [
+        1063,
+        1191
+      ],
+      "hitFrame": 2,
+      "sourceSHA256": "a66df269dcd87b2e7a1d72b4a6d4c1d2a0fc6f963a90be0e9c32e8f8c7fbebf3"
+    },
+    {
+      "name": "Hoe_Down_0",
+      "source": "锄头.png",
+      "direction": "Down",
+      "frame": 0,
+      "crop": [
+        108,
+        61,
+        204,
+        264
+      ],
+      "sourceFoot": [
+        194,
+        322
+      ],
+      "hitFrame": 2,
+      "sourceSHA256": "bd4f88209dce4dc96e0a7077d8bb528f3621f4b720706010fa011c1b6c052804"
+    },
+    {
+      "name": "Hoe_Down_1",
+      "source": "锄头.png",
+      "direction": "Down",
+      "frame": 1,
+      "crop": [
+        388,
+        30,
+        205,
+        295
+      ],
+      "sourceFoot": [
+        501,
+        318
+      ],
+      "hitFrame": 2,
+      "sourceSHA256": "bd4f88209dce4dc96e0a7077d8bb528f3621f4b720706010fa011c1b6c052804"
+    },
+    {
+      "name": "Hoe_Down_2",
+      "source": "锄头.png",
+      "direction": "Down",
+      "frame": 2,
+      "crop": [
+        692,
+        76,
+        182,
+        270
+      ],
+      "sourceFoot": [
+        787,
+        322
+      ],
+      "hitFrame": 2,
+      "sourceSHA256": "bd4f88209dce4dc96e0a7077d8bb528f3621f4b720706010fa011c1b6c052804"
+    },
+    {
+      "name": "Hoe_Down_3",
+      "source": "锄头.png",
+      "direction": "Down",
+      "frame": 3,
+      "crop": [
+        975,
+        59,
+        221,
+        266
+      ],
+      "sourceFoot": [
+        1080,
+        322
+      ],
+      "hitFrame": 2,
+      "sourceSHA256": "bd4f88209dce4dc96e0a7077d8bb528f3621f4b720706010fa011c1b6c052804"
+    },
+    {
+      "name": "Hoe_Left_0",
+      "source": "锄头.png",
+      "direction": "Left",
+      "frame": 0,
+      "crop": [
+        77,
+        355,
+        208,
+        262
+      ],
+      "sourceFoot": [
+        173,
+        611
+      ],
+      "hitFrame": 2,
+      "sourceSHA256": "bd4f88209dce4dc96e0a7077d8bb528f3621f4b720706010fa011c1b6c052804"
+    },
+    {
+      "name": "Hoe_Left_1",
+      "source": "锄头.png",
+      "direction": "Left",
+      "frame": 1,
+      "crop": [
+        419,
+        331,
+        202,
+        283
+      ],
+      "sourceFoot": [
+        492,
+        611
+      ],
+      "hitFrame": 2,
+      "sourceSHA256": "bd4f88209dce4dc96e0a7077d8bb528f3621f4b720706010fa011c1b6c052804"
+    },
+    {
+      "name": "Hoe_Left_2",
+      "source": "锄头.png",
+      "direction": "Left",
+      "frame": 2,
+      "crop": [
+        653,
+        375,
+        226,
+        243
+      ],
+      "sourceFoot": [
+        757,
+        610
+      ],
+      "hitFrame": 2,
+      "sourceSHA256": "bd4f88209dce4dc96e0a7077d8bb528f3621f4b720706010fa011c1b6c052804"
+    },
+    {
+      "name": "Hoe_Left_3",
+      "source": "锄头.png",
+      "direction": "Left",
+      "frame": 3,
+      "crop": [
+        974,
+        355,
+        203,
+        262
+      ],
+      "sourceFoot": [
+        1072,
+        610
+      ],
+      "hitFrame": 2,
+      "sourceSHA256": "bd4f88209dce4dc96e0a7077d8bb528f3621f4b720706010fa011c1b6c052804"
+    },
+    {
+      "name": "Hoe_Right_0",
+      "source": "锄头.png",
+      "direction": "Right",
+      "frame": 0,
+      "crop": [
+        104,
+        646,
+        205,
+        261
+      ],
+      "sourceFoot": [
+        194,
+        899
+      ],
+      "hitFrame": 2,
+      "sourceSHA256": "bd4f88209dce4dc96e0a7077d8bb528f3621f4b720706010fa011c1b6c052804"
+    },
+    {
+      "name": "Hoe_Right_1",
+      "source": "锄头.png",
+      "direction": "Right",
+      "frame": 1,
+      "crop": [
+        370,
+        627,
+        214,
+        274
+      ],
+      "sourceFoot": [
+        504,
+        898
+      ],
+      "hitFrame": 2,
+      "sourceSHA256": "bd4f88209dce4dc96e0a7077d8bb528f3621f4b720706010fa011c1b6c052804"
+    },
+    {
+      "name": "Hoe_Right_2",
+      "source": "锄头.png",
+      "direction": "Right",
+      "frame": 2,
+      "crop": [
+        687,
+        659,
+        238,
+        248
+      ],
+      "sourceFoot": [
+        782,
+        900
+      ],
+      "hitFrame": 2,
+      "sourceSHA256": "bd4f88209dce4dc96e0a7077d8bb528f3621f4b720706010fa011c1b6c052804"
+    },
+    {
+      "name": "Hoe_Right_3",
+      "source": "锄头.png",
+      "direction": "Right",
+      "frame": 3,
+      "crop": [
+        968,
+        645,
+        216,
+        262
+      ],
+      "sourceFoot": [
+        1074,
+        904
+      ],
+      "hitFrame": 2,
+      "sourceSHA256": "bd4f88209dce4dc96e0a7077d8bb528f3621f4b720706010fa011c1b6c052804"
+    },
+    {
+      "name": "Hoe_Up_0",
+      "source": "锄头.png",
+      "direction": "Up",
+      "frame": 0,
+      "crop": [
+        97,
+        936,
+        231,
+        265
+      ],
+      "sourceFoot": [
+        193,
+        1198
+      ],
+      "hitFrame": 2,
+      "sourceSHA256": "bd4f88209dce4dc96e0a7077d8bb528f3621f4b720706010fa011c1b6c052804"
+    },
+    {
+      "name": "Hoe_Up_1",
+      "source": "锄头.png",
+      "direction": "Up",
+      "frame": 1,
+      "crop": [
+        388,
+        910,
+        210,
+        298
+      ],
+      "sourceFoot": [
+        494,
+        1205
+      ],
+      "hitFrame": 2,
+      "sourceSHA256": "bd4f88209dce4dc96e0a7077d8bb528f3621f4b720706010fa011c1b6c052804"
+    },
+    {
+      "name": "Hoe_Up_2",
+      "source": "锄头.png",
+      "direction": "Up",
+      "frame": 2,
+      "crop": [
+        663,
+        961,
+        226,
+        252
+      ],
+      "sourceFoot": [
+        763,
+        1210
+      ],
+      "hitFrame": 2,
+      "sourceSHA256": "bd4f88209dce4dc96e0a7077d8bb528f3621f4b720706010fa011c1b6c052804"
+    },
+    {
+      "name": "Hoe_Up_3",
+      "source": "锄头.png",
+      "direction": "Up",
+      "frame": 3,
+      "crop": [
+        977,
+        935,
+        229,
+        265
+      ],
+      "sourceFoot": [
+        1080,
+        1197
+      ],
+      "hitFrame": 2,
+      "sourceSHA256": "bd4f88209dce4dc96e0a7077d8bb528f3621f4b720706010fa011c1b6c052804"
+    },
+    {
+      "name": "WateringCan_Down_0",
+      "source": "水壶.png",
+      "direction": "Down",
+      "frame": 0,
+      "crop": [
+        97,
+        60,
+        198,
+        265
+      ],
+      "sourceFoot": [
+        193,
+        318
+      ],
+      "hitFrame": 2,
+      "sourceSHA256": "49de1d8cf59c441c683d3ef37cd92ed3742bbb76ac206158af14ed72e0cecf29"
+    },
+    {
+      "name": "WateringCan_Down_1",
+      "source": "水壶.png",
+      "direction": "Down",
+      "frame": 1,
+      "crop": [
+        383,
+        57,
+        197,
+        268
+      ],
+      "sourceFoot": [
+        482,
+        322
+      ],
+      "hitFrame": 2,
+      "sourceSHA256": "49de1d8cf59c441c683d3ef37cd92ed3742bbb76ac206158af14ed72e0cecf29"
+    },
+    {
+      "name": "WateringCan_Down_2",
+      "source": "水壶.png",
+      "direction": "Down",
+      "frame": 2,
+      "crop": [
+        671,
+        57,
+        197,
+        289
+      ],
+      "sourceFoot": [
+        768,
+        322
+      ],
+      "hitFrame": 2,
+      "sourceSHA256": "49de1d8cf59c441c683d3ef37cd92ed3742bbb76ac206158af14ed72e0cecf29"
+    },
+    {
+      "name": "WateringCan_Down_3",
+      "source": "水壶.png",
+      "direction": "Down",
+      "frame": 3,
+      "crop": [
+        960,
+        59,
+        197,
+        266
+      ],
+      "sourceFoot": [
+        1056,
+        318
+      ],
+      "hitFrame": 2,
+      "sourceSHA256": "49de1d8cf59c441c683d3ef37cd92ed3742bbb76ac206158af14ed72e0cecf29"
+    },
+    {
+      "name": "WateringCan_Left_0",
+      "source": "水壶.png",
+      "direction": "Left",
+      "frame": 0,
+      "crop": [
+        91,
+        345,
+        214,
+        263
+      ],
+      "sourceFoot": [
+        198,
+        604
+      ],
+      "hitFrame": 2,
+      "sourceSHA256": "49de1d8cf59c441c683d3ef37cd92ed3742bbb76ac206158af14ed72e0cecf29"
+    },
+    {
+      "name": "WateringCan_Left_1",
+      "source": "水壶.png",
+      "direction": "Left",
+      "frame": 1,
+      "crop": [
+        372,
+        345,
+        222,
+        264
+      ],
+      "sourceFoot": [
+        486,
+        606
+      ],
+      "hitFrame": 2,
+      "sourceSHA256": "49de1d8cf59c441c683d3ef37cd92ed3742bbb76ac206158af14ed72e0cecf29"
+    },
+    {
+      "name": "WateringCan_Left_2",
+      "source": "水壶.png",
+      "direction": "Left",
+      "frame": 2,
+      "crop": [
+        644,
+        345,
+        237,
+        264
+      ],
+      "sourceFoot": [
+        758,
+        606
+      ],
+      "hitFrame": 2,
+      "sourceSHA256": "49de1d8cf59c441c683d3ef37cd92ed3742bbb76ac206158af14ed72e0cecf29"
+    },
+    {
+      "name": "WateringCan_Left_3",
+      "source": "水壶.png",
+      "direction": "Left",
+      "frame": 3,
+      "crop": [
+        957,
+        345,
+        210,
+        264
+      ],
+      "sourceFoot": [
+        1064,
+        606
+      ],
+      "hitFrame": 2,
+      "sourceSHA256": "49de1d8cf59c441c683d3ef37cd92ed3742bbb76ac206158af14ed72e0cecf29"
+    },
+    {
+      "name": "WateringCan_Right_0",
+      "source": "水壶.png",
+      "direction": "Right",
+      "frame": 0,
+      "crop": [
+        87,
+        632,
+        223,
+        270
+      ],
+      "sourceFoot": [
+        196,
+        898
+      ],
+      "hitFrame": 2,
+      "sourceSHA256": "49de1d8cf59c441c683d3ef37cd92ed3742bbb76ac206158af14ed72e0cecf29"
+    },
+    {
+      "name": "WateringCan_Right_1",
+      "source": "水壶.png",
+      "direction": "Right",
+      "frame": 1,
+      "crop": [
+        372,
+        632,
+        234,
+        270
+      ],
+      "sourceFoot": [
+        484,
+        898
+      ],
+      "hitFrame": 2,
+      "sourceSHA256": "49de1d8cf59c441c683d3ef37cd92ed3742bbb76ac206158af14ed72e0cecf29"
+    },
+    {
+      "name": "WateringCan_Right_2",
+      "source": "水壶.png",
+      "direction": "Right",
+      "frame": 2,
+      "crop": [
+        663,
+        632,
+        257,
+        270
+      ],
+      "sourceFoot": [
+        774,
+        899
+      ],
+      "hitFrame": 2,
+      "sourceSHA256": "49de1d8cf59c441c683d3ef37cd92ed3742bbb76ac206158af14ed72e0cecf29"
+    },
+    {
+      "name": "WateringCan_Right_3",
+      "source": "水壶.png",
+      "direction": "Right",
+      "frame": 3,
+      "crop": [
+        960,
+        632,
+        215,
+        270
+      ],
+      "sourceFoot": [
+        1064,
+        898
+      ],
+      "hitFrame": 2,
+      "sourceSHA256": "49de1d8cf59c441c683d3ef37cd92ed3742bbb76ac206158af14ed72e0cecf29"
+    },
+    {
+      "name": "WateringCan_Up_0",
+      "source": "水壶.png",
+      "direction": "Up",
+      "frame": 0,
+      "crop": [
+        87,
+        924,
+        201,
+        274
+      ],
+      "sourceFoot": [
+        186,
+        1195
+      ],
+      "hitFrame": 2,
+      "sourceSHA256": "49de1d8cf59c441c683d3ef37cd92ed3742bbb76ac206158af14ed72e0cecf29"
+    },
+    {
+      "name": "WateringCan_Up_1",
+      "source": "水壶.png",
+      "direction": "Up",
+      "frame": 1,
+      "crop": [
+        378,
+        920,
+        232,
+        278
+      ],
+      "sourceFoot": [
+        478,
+        1195
+      ],
+      "hitFrame": 2,
+      "sourceSHA256": "49de1d8cf59c441c683d3ef37cd92ed3742bbb76ac206158af14ed72e0cecf29"
+    },
+    {
+      "name": "WateringCan_Up_2",
+      "source": "水壶.png",
+      "direction": "Up",
+      "frame": 2,
+      "crop": [
+        642,
+        918,
+        229,
+        280
+      ],
+      "sourceFoot": [
+        768,
+        1195
+      ],
+      "hitFrame": 2,
+      "sourceSHA256": "49de1d8cf59c441c683d3ef37cd92ed3742bbb76ac206158af14ed72e0cecf29"
+    },
+    {
+      "name": "WateringCan_Up_3",
+      "source": "水壶.png",
+      "direction": "Up",
+      "frame": 3,
+      "crop": [
+        961,
+        918,
+        205,
+        280
+      ],
+      "sourceFoot": [
+        1061,
+        1195
+      ],
+      "hitFrame": 2,
+      "sourceSHA256": "49de1d8cf59c441c683d3ef37cd92ed3742bbb76ac206158af14ed72e0cecf29"
+    }
+  ],
+  "icons": [
+    {
+      "id": "axe",
+      "x": 36,
+      "y": 158,
+      "w": 10,
+      "h": 18
+    },
+    {
+      "id": "pickaxe",
+      "x": 32,
+      "y": 92,
+      "w": 16,
+      "h": 20
+    },
+    {
+      "id": "hoe",
+      "x": 35,
+      "y": 29,
+      "w": 13,
+      "h": 19
+    },
+    {
+      "id": "watering_can",
+      "x": 32,
+      "y": 228,
+      "w": 16,
+      "h": 11
+    }
+  ]
+}

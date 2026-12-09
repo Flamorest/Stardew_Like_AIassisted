@@ -1,0 +1,50 @@
+// Temporary validation asset, copied only into .s15/Assets; excluded from delivered source Assets.
+#if FARM_LAB_SAVE_SMOKE
+using System;
+using System.Collections;
+using System.IO;
+using System.Linq;
+using UnityEngine;
+using UnityEngine.InputSystem;
+using UnityEngine.InputSystem.LowLevel;
+namespace FarmLab
+{
+    public sealed class Step15PlayerSmokeProbe : MonoBehaviour
+    {
+        void Update()
+        {
+            if(Time.realtimeSinceStartup<35)return;
+            File.WriteAllText(Arg("-step15-report"),"FAIL timeout\n");Application.Quit(1);
+        }
+        static string Arg(string name)
+        {var args=Environment.GetCommandLineArgs();int i=Array.IndexOf(args,name);return i>=0 && i+1<args.Length?args[i+1]:null;}
+        [RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.AfterSceneLoad)]
+        static void Init(){if(Arg("-step15-probe")!=null)new GameObject("Step15_WindowsProbe").AddComponent<Step15PlayerSmokeProbe>();}
+        IEnumerator Start()
+        {
+            Application.runInBackground=true;yield return null;var s=FindFirstObjectByType<SaveSystem>();s.TestDirectory=Arg("-step15-test-dir");
+            s.clock.IsPaused=true;foreach(var n in s.npcs)n.IsSuspended=true;
+            var keyboard=InputSystem.AddDevice<Keyboard>("Step15WindowsProbe");string mode=Arg("-step15-probe");
+            bool ok=false;
+            if(mode=="write")
+            {
+                s.wallet.RestoreCoins(1234);s.inventory.AddItem(s.Item("wood"),23);s.inventory.AddItem(s.Item("parsnip_seed"),3);
+                s.farm.Till(new Vector3Int(39,62));s.farm.TryPlant(new Vector3Int(39,62),s.Crop("parsnip_seed"));s.farm.Water(new Vector3Int(39,62));
+                s.quests.TryAccept("forest_trip",s.quests.givers[2],out _);s.quests.VisitArea("farm_forest");
+                InputSystem.QueueStateEvent(keyboard,new KeyboardState(Key.F5));yield return new WaitForSeconds(.15f);InputSystem.QueueStateEvent(keyboard,new KeyboardState());yield return null;
+                ok=s.LastMessage=="Saved" && File.Exists(s.SavePath) && s.TryRead(out var d,out _) && d.coins==1234 && d.inventory.Any(a=>a.itemId=="wood" && a.count==23) && d.farm.cells.Single(c=>c.x==39 && c.y==62).watered;
+            }
+            else
+            {
+                bool fresh=s.wallet.Coins==300 && Enumerable.Range(0,24).All(i=>s.inventory.GetSlot(i).IsEmpty);
+                InputSystem.QueueStateEvent(keyboard,new KeyboardState(Key.F9));yield return new WaitForSeconds(.15f);InputSystem.QueueStateEvent(keyboard,new KeyboardState());
+                float end=Time.realtimeSinceStartup+15;while(s.IsRestoring && Time.realtimeSinceStartup<end)yield return null;
+                s.farm.TryGetCell(new Vector3Int(39,62),out var crop);
+                ok=fresh && s.LastMessage=="Loaded" && !s.IsRestoring && s.wallet.Coins==1234 && s.inventory.GetSlot(0).Item==s.Item("wood") && s.inventory.GetSlot(0).Count==23 && crop.crop==s.Crop("parsnip_seed") && crop.watered && crop.growthDays==0 && s.quests.GetState("forest_trip")==QuestState.Active && s.quests.HasVisited("forest_trip") && !s.interiors.player.ActionLocked;
+            }
+            File.WriteAllText(Arg("-step15-report"),(ok?"PASS":"FAIL")+" mode="+mode+" message="+s.LastMessage+"\nslot="+s.SavePath+"\nUnity="+Application.unityVersion+"\n");
+            Debug.Log("STEP15_WINDOWS_"+mode.ToUpperInvariant()+"_"+(ok?"PASS":"FAIL"));Application.Quit(ok?0:1);
+        }
+    }
+}
+#endif

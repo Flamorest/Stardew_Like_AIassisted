@@ -1,0 +1,150 @@
+[
+  {
+    "name": "parsnip_0",
+    "pivotY": 0.09375
+  },
+  {
+    "name": "parsnip_1",
+    "pivotY": 0.09375
+  },
+  {
+    "name": "parsnip_2",
+    "pivotY": 0.09375
+  },
+  {
+    "name": "parsnip_3",
+    "pivotY": 0.09375
+  },
+  {
+    "name": "parsnip_4",
+    "pivotY": 0.09375
+  },
+  {
+    "name": "parsnip_5",
+    "pivotY": 0.09375
+  },
+  {
+    "name": "strawberry_0",
+    "pivotY": 0.03125
+  },
+  {
+    "name": "strawberry_1",
+    "pivotY": 0.03125
+  },
+  {
+    "name": "strawberry_2",
+    "pivotY": 0.03125
+  },
+  {
+    "name": "strawberry_3",
+    "pivotY": 0.03125
+  },
+  {
+    "name": "strawberry_4",
+    "pivotY": 0.03125
+  },
+  {
+    "name": "strawberry_5",
+    "pivotY": 0.03125
+  },
+  {
+    "name": "strawberry_6",
+    "pivotY": 0.03125
+  },
+  {
+    "name": "strawberry_regrow",
+    "pivotY": 0.03125
+  },
+  {
+    "name": "strawberry_seed_icon",
+    "pivotY": 0.5
+  },
+  {
+    "name": "strawberry_produce_placeholder",
+    "pivotY": 0.5
+  },
+  {
+    "name": "blueberry_0",
+    "pivotY": 0.125
+  },
+  {
+    "name": "blueberry_1",
+    "pivotY": 0.125
+  },
+  {
+    "name": "blueberry_2",
+    "pivotY": 0.125
+  },
+  {
+    "name": "blueberry_3",
+    "pivotY": 0.125
+  },
+  {
+    "name": "blueberry_4",
+    "pivotY": 0.125
+  },
+  {
+    "name": "blueberry_5",
+    "pivotY": 0.125
+  },
+  {
+    "name": "blueberry_6",
+    "pivotY": 0.125
+  },
+  {
+    "name": "blueberry_regrow",
+    "pivotY": 0.125
+  },
+  {
+    "name": "blueberry_seed_icon",
+    "pivotY": 0.5
+  },
+  {
+    "name": "blueberry_produce_placeholder",
+    "pivotY": 0.5
+  },
+  {
+    "name": "pumpkin_0",
+    "pivotY": 0.09375
+  },
+  {
+    "name": "pumpkin_1",
+    "pivotY": 0.09375
+  },
+  {
+    "name": "pumpkin_2",
+    "pivotY": 0.09375
+  },
+  {
+    "name": "pumpkin_3",
+    "pivotY": 0.09375
+  },
+  {
+    "name": "pumpkin_4",
+    "pivotY": 0.09375
+  },
+  {
+    "name": "pumpkin_5",
+    "pivotY": 0.09375
+  },
+  {
+    "name": "pumpkin_6",
+    "pivotY": 0.09375
+  },
+  {
+    "name": "pumpkin_seed_icon",
+    "pivotY": 0.5
+  },
+  {
+    "name": "pumpkin_produce_placeholder",
+    "pivotY": 0.5
+  },
+  {
+    "name": "Soil_Dry",
+    "pivotY": 0.5
+  },
+  {
+    "name": "Soil_Wet",
+    "pivotY": 0.5
+  }
+]

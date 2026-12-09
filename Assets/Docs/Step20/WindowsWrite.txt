@@ -1,0 +1,22 @@
+PASS mode=write
+PASS Non Development /49items /4 free distinct animals
+PASS Actual bounded autonomous animal movement
+FIXTURE: paused calendar, player positioning, original shop API hay purchase and direct calendar day entry. Animal feed/care/save inputs are actual Input System/uGUI; isolated slot.
+PASS Real E final Coop entrance
+PASS Original shop API buys5 hay25G
+PASS Real E feeder coop
+PASS Real click transfers one hay coop #0
+PASS Real E feeder barn
+PASS Real click transfers one hay barn #0
+PASS Real click transfers one hay barn #1
+PASS Real click transfers one hay barn #2
+PASS Real click transfers one hay barn #3
+PASS Each animal fed once /two independent troughs
+PASS Real day entry cow product/baby age1
+PASS Real E enters new Barn Additive room
+PASS Unfed indoor animals rest instead of replaying yesterday meal
+PASS Real E care/collect milk into original bag
+PASS F5 writes v1 animals/feed/IDs/room
+PASS Isolated test slot
+slot=C:\Users\sunsh\Desktop\Yan_SecondS\Portflio\StardewVal_Like\Logs\Step20\WindowsFixture\save_01.json
+Unity=6000.3.6f1

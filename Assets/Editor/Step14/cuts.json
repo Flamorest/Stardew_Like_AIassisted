@@ -1,0 +1,1182 @@
+{
+  "rows": [
+    {
+      "name": "Grass",
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "tile": true,
+      "variants": [
+        {
+          "season": "Spring",
+          "source": "Assets/素材/Outdoors (Spring).png",
+          "rect": [
+            0,
+            112,
+            16,
+            16
+          ],
+          "file": "Assets/Art/Seasons/Step14/Grass_Spring.png",
+          "note": "verified corresponding part",
+          "sourceSHA256": "ef25a73afa0ee5ef7391cbad0f283fd0926df6eda66c862fbb46e3e204f4f611"
+        },
+        {
+          "season": "Summer",
+          "source": "Assets/素材/Outdoors (Summer).png",
+          "rect": [
+            0,
+            112,
+            16,
+            16
+          ],
+          "file": "Assets/Art/Seasons/Step14/Grass_Summer.png",
+          "note": "verified corresponding part",
+          "sourceSHA256": "f9487fb7f3195480c36afc7fd7a80cf686f2151ae59a9202b60a7bb00ad3e7bf"
+        },
+        {
+          "season": "Fall",
+          "source": "Assets/素材/Outdoors (Fall).png",
+          "rect": [
+            0,
+            112,
+            16,
+            16
+          ],
+          "file": "Assets/Art/Seasons/Step14/Grass_Fall.png",
+          "note": "verified corresponding part",
+          "sourceSHA256": "1d323fbd85cda74b829d50e032f3c8a3298815a1e744d5227cc938ccb9f954f5"
+        },
+        {
+          "season": "Winter",
+          "source": "Assets/素材/Outdoors (Winter).png",
+          "rect": [
+            0,
+            112,
+            16,
+            16
+          ],
+          "file": "Assets/Art/Seasons/Step14/Grass_Winter.png",
+          "note": "verified corresponding part",
+          "sourceSHA256": "8b3df72486cd76e50e18664d482f2cb7b4c329b8251e7495d370a80f914e83de"
+        }
+      ]
+    },
+    {
+      "name": "GrassVariant",
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "tile": true,
+      "variants": [
+        {
+          "season": "Spring",
+          "source": "Assets/素材/Outdoors (Spring).png",
+          "rect": [
+            0,
+            208,
+            16,
+            16
+          ],
+          "file": "Assets/Art/Seasons/Step14/GrassVariant_Spring.png",
+          "note": "verified corresponding part",
+          "sourceSHA256": "ef25a73afa0ee5ef7391cbad0f283fd0926df6eda66c862fbb46e3e204f4f611"
+        },
+        {
+          "season": "Summer",
+          "source": "Assets/素材/Outdoors (Summer).png",
+          "rect": [
+            0,
+            208,
+            16,
+            16
+          ],
+          "file": "Assets/Art/Seasons/Step14/GrassVariant_Summer.png",
+          "note": "verified corresponding part",
+          "sourceSHA256": "f9487fb7f3195480c36afc7fd7a80cf686f2151ae59a9202b60a7bb00ad3e7bf"
+        },
+        {
+          "season": "Fall",
+          "source": "Assets/素材/Outdoors (Fall).png",
+          "rect": [
+            0,
+            208,
+            16,
+            16
+          ],
+          "file": "Assets/Art/Seasons/Step14/GrassVariant_Fall.png",
+          "note": "verified corresponding part",
+          "sourceSHA256": "1d323fbd85cda74b829d50e032f3c8a3298815a1e744d5227cc938ccb9f954f5"
+        },
+        {
+          "season": "Winter",
+          "source": "Assets/素材/Outdoors (Winter).png",
+          "rect": [
+            0,
+            208,
+            16,
+            16
+          ],
+          "file": "Assets/Art/Seasons/Step14/GrassVariant_Winter.png",
+          "note": "verified corresponding part",
+          "sourceSHA256": "8b3df72486cd76e50e18664d482f2cb7b4c329b8251e7495d370a80f914e83de"
+        }
+      ]
+    },
+    {
+      "name": "PathNW",
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "tile": true,
+      "variants": [
+        {
+          "season": "Spring",
+          "source": "Assets/素材/Outdoors (Spring).png",
+          "rect": [
+            0,
+            128,
+            16,
+            16
+          ],
+          "file": "Assets/Art/Seasons/Step14/PathNW_Spring.png",
+          "note": "verified corresponding part",
+          "sourceSHA256": "ef25a73afa0ee5ef7391cbad0f283fd0926df6eda66c862fbb46e3e204f4f611"
+        },
+        {
+          "season": "Summer",
+          "source": "Assets/素材/Outdoors (Summer).png",
+          "rect": [
+            0,
+            128,
+            16,
+            16
+          ],
+          "file": "Assets/Art/Seasons/Step14/PathNW_Summer.png",
+          "note": "verified corresponding part",
+          "sourceSHA256": "f9487fb7f3195480c36afc7fd7a80cf686f2151ae59a9202b60a7bb00ad3e7bf"
+        },
+        {
+          "season": "Fall",
+          "source": "Assets/素材/Outdoors (Fall).png",
+          "rect": [
+            0,
+            128,
+            16,
+            16
+          ],
+          "file": "Assets/Art/Seasons/Step14/PathNW_Fall.png",
+          "note": "verified corresponding part",
+          "sourceSHA256": "1d323fbd85cda74b829d50e032f3c8a3298815a1e744d5227cc938ccb9f954f5"
+        },
+        {
+          "season": "Winter",
+          "source": "Assets/素材/Outdoors (Winter).png",
+          "rect": [
+            0,
+            128,
+            16,
+            16
+          ],
+          "file": "Assets/Art/Seasons/Step14/PathNW_Winter.png",
+          "note": "verified corresponding part",
+          "sourceSHA256": "8b3df72486cd76e50e18664d482f2cb7b4c329b8251e7495d370a80f914e83de"
+        }
+      ]
+    },
+    {
+      "name": "PathN",
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "tile": true,
+      "variants": [
+        {
+          "season": "Spring",
+          "source": "Assets/素材/Outdoors (Spring).png",
+          "rect": [
+            16,
+            128,
+            16,
+            16
+          ],
+          "file": "Assets/Art/Seasons/Step14/PathN_Spring.png",
+          "note": "verified corresponding part",
+          "sourceSHA256": "ef25a73afa0ee5ef7391cbad0f283fd0926df6eda66c862fbb46e3e204f4f611"
+        },
+        {
+          "season": "Summer",
+          "source": "Assets/素材/Outdoors (Summer).png",
+          "rect": [
+            16,
+            128,
+            16,
+            16
+          ],
+          "file": "Assets/Art/Seasons/Step14/PathN_Summer.png",
+          "note": "verified corresponding part",
+          "sourceSHA256": "f9487fb7f3195480c36afc7fd7a80cf686f2151ae59a9202b60a7bb00ad3e7bf"
+        },
+        {
+          "season": "Fall",
+          "source": "Assets/素材/Outdoors (Fall).png",
+          "rect": [
+            16,
+            128,
+            16,
+            16
+          ],
+          "file": "Assets/Art/Seasons/Step14/PathN_Fall.png",
+          "note": "verified corresponding part",
+          "sourceSHA256": "1d323fbd85cda74b829d50e032f3c8a3298815a1e744d5227cc938ccb9f954f5"
+        },
+        {
+          "season": "Winter",
+          "source": "Assets/素材/Outdoors (Winter).png",
+          "rect": [
+            16,
+            128,
+            16,
+            16
+          ],
+          "file": "Assets/Art/Seasons/Step14/PathN_Winter.png",
+          "note": "verified corresponding part",
+          "sourceSHA256": "8b3df72486cd76e50e18664d482f2cb7b4c329b8251e7495d370a80f914e83de"
+        }
+      ]
+    },
+    {
+      "name": "PathNE",
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "tile": true,
+      "variants": [
+        {
+          "season": "Spring",
+          "source": "Assets/素材/Outdoors (Spring).png",
+          "rect": [
+            32,
+            128,
+            16,
+            16
+          ],
+          "file": "Assets/Art/Seasons/Step14/PathNE_Spring.png",
+          "note": "verified corresponding part",
+          "sourceSHA256": "ef25a73afa0ee5ef7391cbad0f283fd0926df6eda66c862fbb46e3e204f4f611"
+        },
+        {
+          "season": "Summer",
+          "source": "Assets/素材/Outdoors (Summer).png",
+          "rect": [
+            32,
+            128,
+            16,
+            16
+          ],
+          "file": "Assets/Art/Seasons/Step14/PathNE_Summer.png",
+          "note": "verified corresponding part",
+          "sourceSHA256": "f9487fb7f3195480c36afc7fd7a80cf686f2151ae59a9202b60a7bb00ad3e7bf"
+        },
+        {
+          "season": "Fall",
+          "source": "Assets/素材/Outdoors (Fall).png",
+          "rect": [
+            32,
+            128,
+            16,
+            16
+          ],
+          "file": "Assets/Art/Seasons/Step14/PathNE_Fall.png",
+          "note": "verified corresponding part",
+          "sourceSHA256": "1d323fbd85cda74b829d50e032f3c8a3298815a1e744d5227cc938ccb9f954f5"
+        },
+        {
+          "season": "Winter",
+          "source": "Assets/素材/Outdoors (Winter).png",
+          "rect": [
+            32,
+            128,
+            16,
+            16
+          ],
+          "file": "Assets/Art/Seasons/Step14/PathNE_Winter.png",
+          "note": "verified corresponding part",
+          "sourceSHA256": "8b3df72486cd76e50e18664d482f2cb7b4c329b8251e7495d370a80f914e83de"
+        }
+      ]
+    },
+    {
+      "name": "PathW",
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "tile": true,
+      "variants": [
+        {
+          "season": "Spring",
+          "source": "Assets/素材/Outdoors (Spring).png",
+          "rect": [
+            0,
+            144,
+            16,
+            16
+          ],
+          "file": "Assets/Art/Seasons/Step14/PathW_Spring.png",
+          "note": "verified corresponding part",
+          "sourceSHA256": "ef25a73afa0ee5ef7391cbad0f283fd0926df6eda66c862fbb46e3e204f4f611"
+        },
+        {
+          "season": "Summer",
+          "source": "Assets/素材/Outdoors (Summer).png",
+          "rect": [
+            0,
+            144,
+            16,
+            16
+          ],
+          "file": "Assets/Art/Seasons/Step14/PathW_Summer.png",
+          "note": "verified corresponding part",
+          "sourceSHA256": "f9487fb7f3195480c36afc7fd7a80cf686f2151ae59a9202b60a7bb00ad3e7bf"
+        },
+        {
+          "season": "Fall",
+          "source": "Assets/素材/Outdoors (Fall).png",
+          "rect": [
+            0,
+            144,
+            16,
+            16
+          ],
+          "file": "Assets/Art/Seasons/Step14/PathW_Fall.png",
+          "note": "verified corresponding part",
+          "sourceSHA256": "1d323fbd85cda74b829d50e032f3c8a3298815a1e744d5227cc938ccb9f954f5"
+        },
+        {
+          "season": "Winter",
+          "source": "Assets/素材/Outdoors (Winter).png",
+          "rect": [
+            0,
+            144,
+            16,
+            16
+          ],
+          "file": "Assets/Art/Seasons/Step14/PathW_Winter.png",
+          "note": "verified corresponding part",
+          "sourceSHA256": "8b3df72486cd76e50e18664d482f2cb7b4c329b8251e7495d370a80f914e83de"
+        }
+      ]
+    },
+    {
+      "name": "Path",
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "tile": true,
+      "variants": [
+        {
+          "season": "Spring",
+          "source": "Assets/素材/Outdoors (Spring).png",
+          "rect": [
+            16,
+            144,
+            16,
+            16
+          ],
+          "file": "Assets/Art/Seasons/Step14/Path_Spring.png",
+          "note": "verified corresponding part",
+          "sourceSHA256": "ef25a73afa0ee5ef7391cbad0f283fd0926df6eda66c862fbb46e3e204f4f611"
+        },
+        {
+          "season": "Summer",
+          "source": "Assets/素材/Outdoors (Summer).png",
+          "rect": [
+            16,
+            144,
+            16,
+            16
+          ],
+          "file": "Assets/Art/Seasons/Step14/Path_Summer.png",
+          "note": "verified corresponding part",
+          "sourceSHA256": "f9487fb7f3195480c36afc7fd7a80cf686f2151ae59a9202b60a7bb00ad3e7bf"
+        },
+        {
+          "season": "Fall",
+          "source": "Assets/素材/Outdoors (Fall).png",
+          "rect": [
+            16,
+            144,
+            16,
+            16
+          ],
+          "file": "Assets/Art/Seasons/Step14/Path_Fall.png",
+          "note": "verified corresponding part",
+          "sourceSHA256": "1d323fbd85cda74b829d50e032f3c8a3298815a1e744d5227cc938ccb9f954f5"
+        },
+        {
+          "season": "Winter",
+          "source": "Assets/素材/Outdoors (Winter).png",
+          "rect": [
+            16,
+            144,
+            16,
+            16
+          ],
+          "file": "Assets/Art/Seasons/Step14/Path_Winter.png",
+          "note": "verified corresponding part",
+          "sourceSHA256": "8b3df72486cd76e50e18664d482f2cb7b4c329b8251e7495d370a80f914e83de"
+        }
+      ]
+    },
+    {
+      "name": "PathE",
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "tile": true,
+      "variants": [
+        {
+          "season": "Spring",
+          "source": "Assets/素材/Outdoors (Spring).png",
+          "rect": [
+            32,
+            144,
+            16,
+            16
+          ],
+          "file": "Assets/Art/Seasons/Step14/PathE_Spring.png",
+          "note": "verified corresponding part",
+          "sourceSHA256": "ef25a73afa0ee5ef7391cbad0f283fd0926df6eda66c862fbb46e3e204f4f611"
+        },
+        {
+          "season": "Summer",
+          "source": "Assets/素材/Outdoors (Summer).png",
+          "rect": [
+            32,
+            144,
+            16,
+            16
+          ],
+          "file": "Assets/Art/Seasons/Step14/PathE_Summer.png",
+          "note": "verified corresponding part",
+          "sourceSHA256": "f9487fb7f3195480c36afc7fd7a80cf686f2151ae59a9202b60a7bb00ad3e7bf"
+        },
+        {
+          "season": "Fall",
+          "source": "Assets/素材/Outdoors (Fall).png",
+          "rect": [
+            32,
+            144,
+            16,
+            16
+          ],
+          "file": "Assets/Art/Seasons/Step14/PathE_Fall.png",
+          "note": "verified corresponding part",
+          "sourceSHA256": "1d323fbd85cda74b829d50e032f3c8a3298815a1e744d5227cc938ccb9f954f5"
+        },
+        {
+          "season": "Winter",
+          "source": "Assets/素材/Outdoors (Winter).png",
+          "rect": [
+            32,
+            144,
+            16,
+            16
+          ],
+          "file": "Assets/Art/Seasons/Step14/PathE_Winter.png",
+          "note": "verified corresponding part",
+          "sourceSHA256": "8b3df72486cd76e50e18664d482f2cb7b4c329b8251e7495d370a80f914e83de"
+        }
+      ]
+    },
+    {
+      "name": "PathSW",
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "tile": true,
+      "variants": [
+        {
+          "season": "Spring",
+          "source": "Assets/素材/Outdoors (Spring).png",
+          "rect": [
+            0,
+            160,
+            16,
+            16
+          ],
+          "file": "Assets/Art/Seasons/Step14/PathSW_Spring.png",
+          "note": "verified corresponding part",
+          "sourceSHA256": "ef25a73afa0ee5ef7391cbad0f283fd0926df6eda66c862fbb46e3e204f4f611"
+        },
+        {
+          "season": "Summer",
+          "source": "Assets/素材/Outdoors (Summer).png",
+          "rect": [
+            0,
+            160,
+            16,
+            16
+          ],
+          "file": "Assets/Art/Seasons/Step14/PathSW_Summer.png",
+          "note": "verified corresponding part",
+          "sourceSHA256": "f9487fb7f3195480c36afc7fd7a80cf686f2151ae59a9202b60a7bb00ad3e7bf"
+        },
+        {
+          "season": "Fall",
+          "source": "Assets/素材/Outdoors (Fall).png",
+          "rect": [
+            0,
+            160,
+            16,
+            16
+          ],
+          "file": "Assets/Art/Seasons/Step14/PathSW_Fall.png",
+          "note": "verified corresponding part",
+          "sourceSHA256": "1d323fbd85cda74b829d50e032f3c8a3298815a1e744d5227cc938ccb9f954f5"
+        },
+        {
+          "season": "Winter",
+          "source": "Assets/素材/Outdoors (Winter).png",
+          "rect": [
+            0,
+            160,
+            16,
+            16
+          ],
+          "file": "Assets/Art/Seasons/Step14/PathSW_Winter.png",
+          "note": "verified corresponding part",
+          "sourceSHA256": "8b3df72486cd76e50e18664d482f2cb7b4c329b8251e7495d370a80f914e83de"
+        }
+      ]
+    },
+    {
+      "name": "PathS",
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "tile": true,
+      "variants": [
+        {
+          "season": "Spring",
+          "source": "Assets/素材/Outdoors (Spring).png",
+          "rect": [
+            16,
+            160,
+            16,
+            16
+          ],
+          "file": "Assets/Art/Seasons/Step14/PathS_Spring.png",
+          "note": "verified corresponding part",
+          "sourceSHA256": "ef25a73afa0ee5ef7391cbad0f283fd0926df6eda66c862fbb46e3e204f4f611"
+        },
+        {
+          "season": "Summer",
+          "source": "Assets/素材/Outdoors (Summer).png",
+          "rect": [
+            16,
+            160,
+            16,
+            16
+          ],
+          "file": "Assets/Art/Seasons/Step14/PathS_Summer.png",
+          "note": "verified corresponding part",
+          "sourceSHA256": "f9487fb7f3195480c36afc7fd7a80cf686f2151ae59a9202b60a7bb00ad3e7bf"
+        },
+        {
+          "season": "Fall",
+          "source": "Assets/素材/Outdoors (Fall).png",
+          "rect": [
+            16,
+            160,
+            16,
+            16
+          ],
+          "file": "Assets/Art/Seasons/Step14/PathS_Fall.png",
+          "note": "verified corresponding part",
+          "sourceSHA256": "1d323fbd85cda74b829d50e032f3c8a3298815a1e744d5227cc938ccb9f954f5"
+        },
+        {
+          "season": "Winter",
+          "source": "Assets/素材/Outdoors (Winter).png",
+          "rect": [
+            16,
+            160,
+            16,
+            16
+          ],
+          "file": "Assets/Art/Seasons/Step14/PathS_Winter.png",
+          "note": "verified corresponding part",
+          "sourceSHA256": "8b3df72486cd76e50e18664d482f2cb7b4c329b8251e7495d370a80f914e83de"
+        }
+      ]
+    },
+    {
+      "name": "PathSE",
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "tile": true,
+      "variants": [
+        {
+          "season": "Spring",
+          "source": "Assets/素材/Outdoors (Spring).png",
+          "rect": [
+            32,
+            160,
+            16,
+            16
+          ],
+          "file": "Assets/Art/Seasons/Step14/PathSE_Spring.png",
+          "note": "verified corresponding part",
+          "sourceSHA256": "ef25a73afa0ee5ef7391cbad0f283fd0926df6eda66c862fbb46e3e204f4f611"
+        },
+        {
+          "season": "Summer",
+          "source": "Assets/素材/Outdoors (Summer).png",
+          "rect": [
+            32,
+            160,
+            16,
+            16
+          ],
+          "file": "Assets/Art/Seasons/Step14/PathSE_Summer.png",
+          "note": "verified corresponding part",
+          "sourceSHA256": "f9487fb7f3195480c36afc7fd7a80cf686f2151ae59a9202b60a7bb00ad3e7bf"
+        },
+        {
+          "season": "Fall",
+          "source": "Assets/素材/Outdoors (Fall).png",
+          "rect": [
+            32,
+            160,
+            16,
+            16
+          ],
+          "file": "Assets/Art/Seasons/Step14/PathSE_Fall.png",
+          "note": "verified corresponding part",
+          "sourceSHA256": "1d323fbd85cda74b829d50e032f3c8a3298815a1e744d5227cc938ccb9f954f5"
+        },
+        {
+          "season": "Winter",
+          "source": "Assets/素材/Outdoors (Winter).png",
+          "rect": [
+            32,
+            160,
+            16,
+            16
+          ],
+          "file": "Assets/Art/Seasons/Step14/PathSE_Winter.png",
+          "note": "verified corresponding part",
+          "sourceSHA256": "8b3df72486cd76e50e18664d482f2cb7b4c329b8251e7495d370a80f914e83de"
+        }
+      ]
+    },
+    {
+      "name": "Oak",
+      "pivot": [
+        0.5,
+        0.125
+      ],
+      "tile": false,
+      "variants": [
+        {
+          "season": "Spring",
+          "source": "Assets/素材/Trees.png",
+          "rect": [
+            0,
+            0,
+            48,
+            96
+          ],
+          "file": "Assets/Art/Seasons/Step14/Oak_Spring.png",
+          "note": "verified corresponding part",
+          "sourceSHA256": "e5239face1ceb39f4de27472d4c998429408776b086c2651851a5b7c3185bd19"
+        },
+        {
+          "season": "Summer",
+          "source": "Assets/素材/Trees.png",
+          "rect": [
+            144,
+            0,
+            48,
+            96
+          ],
+          "file": "Assets/Art/Seasons/Step14/Oak_Summer.png",
+          "note": "verified corresponding part",
+          "sourceSHA256": "e5239face1ceb39f4de27472d4c998429408776b086c2651851a5b7c3185bd19"
+        },
+        {
+          "season": "Fall",
+          "source": "Assets/素材/Trees.png",
+          "rect": [
+            288,
+            0,
+            48,
+            96
+          ],
+          "file": "Assets/Art/Seasons/Step14/Oak_Fall.png",
+          "note": "verified corresponding part",
+          "sourceSHA256": "e5239face1ceb39f4de27472d4c998429408776b086c2651851a5b7c3185bd19"
+        },
+        {
+          "season": "Winter",
+          "source": "Assets/素材/Trees.png",
+          "rect": [
+            438,
+            0,
+            48,
+            96
+          ],
+          "file": "Assets/Art/Seasons/Step14/Oak_Winter.png",
+          "note": "verified corresponding part",
+          "sourceSHA256": "e5239face1ceb39f4de27472d4c998429408776b086c2651851a5b7c3185bd19"
+        }
+      ]
+    },
+    {
+      "name": "OakStump",
+      "pivot": [
+        0.5,
+        0
+      ],
+      "tile": false,
+      "variants": [
+        {
+          "season": "Spring",
+          "source": "Assets/素材/Trees.png",
+          "rect": [
+            32,
+            96,
+            16,
+            32
+          ],
+          "file": "Assets/Art/Seasons/Step14/OakStump_Spring.png",
+          "note": "verified corresponding part",
+          "sourceSHA256": "e5239face1ceb39f4de27472d4c998429408776b086c2651851a5b7c3185bd19"
+        },
+        {
+          "season": "Summer",
+          "source": "Assets/素材/Trees.png",
+          "rect": [
+            176,
+            96,
+            16,
+            32
+          ],
+          "file": "Assets/Art/Seasons/Step14/OakStump_Summer.png",
+          "note": "verified corresponding part",
+          "sourceSHA256": "e5239face1ceb39f4de27472d4c998429408776b086c2651851a5b7c3185bd19"
+        },
+        {
+          "season": "Fall",
+          "source": "Assets/素材/Trees.png",
+          "rect": [
+            320,
+            96,
+            16,
+            32
+          ],
+          "file": "Assets/Art/Seasons/Step14/OakStump_Fall.png",
+          "note": "verified corresponding part",
+          "sourceSHA256": "e5239face1ceb39f4de27472d4c998429408776b086c2651851a5b7c3185bd19"
+        },
+        {
+          "season": "Winter",
+          "source": "Assets/素材/Trees.png",
+          "rect": [
+            470,
+            96,
+            16,
+            32
+          ],
+          "file": "Assets/Art/Seasons/Step14/OakStump_Winter.png",
+          "note": "verified corresponding part",
+          "sourceSHA256": "e5239face1ceb39f4de27472d4c998429408776b086c2651851a5b7c3185bd19"
+        }
+      ]
+    },
+    {
+      "name": "Pine",
+      "pivot": [
+        0.5,
+        0.08333333333333333
+      ],
+      "tile": false,
+      "variants": [
+        {
+          "season": "Spring",
+          "source": "Assets/素材/Trees.png",
+          "rect": [
+            0,
+            320,
+            48,
+            96
+          ],
+          "file": "Assets/Art/Seasons/Step14/Pine_Spring.png",
+          "note": "verified corresponding part",
+          "sourceSHA256": "e5239face1ceb39f4de27472d4c998429408776b086c2651851a5b7c3185bd19"
+        },
+        {
+          "season": "Summer",
+          "source": "Assets/素材/Trees.png",
+          "rect": [
+            0,
+            320,
+            48,
+            96
+          ],
+          "file": "Assets/Art/Seasons/Step14/Pine_Summer.png",
+          "note": "summer pine slot empty; retain the original spring pine/stump, no invented art",
+          "sourceSHA256": "e5239face1ceb39f4de27472d4c998429408776b086c2651851a5b7c3185bd19"
+        },
+        {
+          "season": "Fall",
+          "source": "Assets/素材/Trees.png",
+          "rect": [
+            288,
+            320,
+            48,
+            96
+          ],
+          "file": "Assets/Art/Seasons/Step14/Pine_Fall.png",
+          "note": "verified corresponding part",
+          "sourceSHA256": "e5239face1ceb39f4de27472d4c998429408776b086c2651851a5b7c3185bd19"
+        },
+        {
+          "season": "Winter",
+          "source": "Assets/素材/Trees.png",
+          "rect": [
+            438,
+            320,
+            48,
+            96
+          ],
+          "file": "Assets/Art/Seasons/Step14/Pine_Winter.png",
+          "note": "verified corresponding part",
+          "sourceSHA256": "e5239face1ceb39f4de27472d4c998429408776b086c2651851a5b7c3185bd19"
+        }
+      ]
+    },
+    {
+      "name": "PineStump",
+      "pivot": [
+        0.5,
+        0
+      ],
+      "tile": false,
+      "variants": [
+        {
+          "season": "Spring",
+          "source": "Assets/素材/Trees.png",
+          "rect": [
+            32,
+            416,
+            16,
+            32
+          ],
+          "file": "Assets/Art/Seasons/Step14/PineStump_Spring.png",
+          "note": "verified corresponding part",
+          "sourceSHA256": "e5239face1ceb39f4de27472d4c998429408776b086c2651851a5b7c3185bd19"
+        },
+        {
+          "season": "Summer",
+          "source": "Assets/素材/Trees.png",
+          "rect": [
+            32,
+            416,
+            16,
+            32
+          ],
+          "file": "Assets/Art/Seasons/Step14/PineStump_Summer.png",
+          "note": "summer pine slot empty; retain the original spring pine/stump, no invented art",
+          "sourceSHA256": "e5239face1ceb39f4de27472d4c998429408776b086c2651851a5b7c3185bd19"
+        },
+        {
+          "season": "Fall",
+          "source": "Assets/素材/Trees.png",
+          "rect": [
+            320,
+            416,
+            16,
+            32
+          ],
+          "file": "Assets/Art/Seasons/Step14/PineStump_Fall.png",
+          "note": "verified corresponding part",
+          "sourceSHA256": "e5239face1ceb39f4de27472d4c998429408776b086c2651851a5b7c3185bd19"
+        },
+        {
+          "season": "Winter",
+          "source": "Assets/素材/Trees.png",
+          "rect": [
+            470,
+            416,
+            16,
+            32
+          ],
+          "file": "Assets/Art/Seasons/Step14/PineStump_Winter.png",
+          "note": "verified corresponding part",
+          "sourceSHA256": "e5239face1ceb39f4de27472d4c998429408776b086c2651851a5b7c3185bd19"
+        }
+      ]
+    },
+    {
+      "name": "Bush",
+      "pivot": [
+        0.5,
+        0.125
+      ],
+      "tile": false,
+      "variants": [
+        {
+          "season": "Spring",
+          "source": "Assets/素材/Bushes.png",
+          "rect": [
+            0,
+            96,
+            32,
+            32
+          ],
+          "file": "Assets/Art/Seasons/Step14/Bush_Spring.png",
+          "note": "verified corresponding part",
+          "sourceSHA256": "7672bb0c688a97b53859ce8a0b1ef73c6a3b062b9a43638aa19c5190d55d8733"
+        },
+        {
+          "season": "Summer",
+          "source": "Assets/素材/Bushes.png",
+          "rect": [
+            32,
+            96,
+            32,
+            32
+          ],
+          "file": "Assets/Art/Seasons/Step14/Bush_Summer.png",
+          "note": "verified corresponding part",
+          "sourceSHA256": "7672bb0c688a97b53859ce8a0b1ef73c6a3b062b9a43638aa19c5190d55d8733"
+        },
+        {
+          "season": "Fall",
+          "source": "Assets/素材/Bushes.png",
+          "rect": [
+            64,
+            96,
+            32,
+            32
+          ],
+          "file": "Assets/Art/Seasons/Step14/Bush_Fall.png",
+          "note": "verified corresponding part",
+          "sourceSHA256": "7672bb0c688a97b53859ce8a0b1ef73c6a3b062b9a43638aa19c5190d55d8733"
+        },
+        {
+          "season": "Winter",
+          "source": "Assets/素材/Bushes.png",
+          "rect": [
+            96,
+            96,
+            32,
+            32
+          ],
+          "file": "Assets/Art/Seasons/Step14/Bush_Winter.png",
+          "note": "verified corresponding part",
+          "sourceSHA256": "7672bb0c688a97b53859ce8a0b1ef73c6a3b062b9a43638aa19c5190d55d8733"
+        }
+      ]
+    },
+    {
+      "name": "Farmhouse",
+      "pivot": [
+        0.5,
+        0.027777778
+      ],
+      "tile": false,
+      "variants": [
+        {
+          "season": "Spring",
+          "source": "Assets/素材/Pelican Town (Spring).png",
+          "rect": [
+            0,
+            0,
+            128,
+            144
+          ],
+          "file": "Assets/Art/Seasons/Step14/Farmhouse_Spring.png",
+          "note": "verified corresponding part",
+          "sourceSHA256": "1948794d60cf298ae879450e4b861858045204873ddd02be6da1c9b3a1d05d1a"
+        },
+        {
+          "season": "Summer",
+          "source": "Assets/素材/Pelican Town (Summer).png",
+          "rect": [
+            0,
+            0,
+            128,
+            144
+          ],
+          "file": "Assets/Art/Seasons/Step14/Farmhouse_Summer.png",
+          "note": "verified corresponding part",
+          "sourceSHA256": "e9d7ee6aa337610a652af97539a38e8377a1d733a0418014515a74f00b5d942c"
+        },
+        {
+          "season": "Fall",
+          "source": "Assets/素材/Pelican Town (Fall).png",
+          "rect": [
+            0,
+            0,
+            128,
+            144
+          ],
+          "file": "Assets/Art/Seasons/Step14/Farmhouse_Fall.png",
+          "note": "verified corresponding part",
+          "sourceSHA256": "f86cc5a63dfb8e9c44577f6743fcf11d7161e5d8580d7463d31560c60606cf15"
+        },
+        {
+          "season": "Winter",
+          "source": "Assets/素材/Pelican Town (Winter).png",
+          "rect": [
+            0,
+            0,
+            128,
+            144
+          ],
+          "file": "Assets/Art/Seasons/Step14/Farmhouse_Winter.png",
+          "note": "verified corresponding part",
+          "sourceSHA256": "1782182002565283b0c71b46461bace11814af1bc3cf7ccfa541207796b3ee72"
+        }
+      ]
+    },
+    {
+      "name": "BeachHome",
+      "pivot": [
+        0.5,
+        0.035714286
+      ],
+      "tile": false,
+      "variants": [
+        {
+          "season": "Spring",
+          "source": "Assets/素材/Beach (Spring).png",
+          "rect": [
+            0,
+            192,
+            80,
+            112
+          ],
+          "file": "Assets/Art/Seasons/Step14/BeachHome_Spring.png",
+          "note": "verified corresponding part",
+          "sourceSHA256": "4deee76e3b3ac5f09e580ad56b6e9cff42b219aaa9f3fb25a97dacd216fbfac5"
+        },
+        {
+          "season": "Summer",
+          "source": "Assets/素材/Beach (Summer).png",
+          "rect": [
+            0,
+            192,
+            80,
+            112
+          ],
+          "file": "Assets/Art/Seasons/Step14/BeachHome_Summer.png",
+          "note": "verified corresponding part",
+          "sourceSHA256": "089aac47fbe50e6961fea84948ed50af1297aa4d36cea669ed9226fbacbfeaa0"
+        },
+        {
+          "season": "Fall",
+          "source": "Assets/素材/Beach (Fall).png",
+          "rect": [
+            0,
+            192,
+            80,
+            112
+          ],
+          "file": "Assets/Art/Seasons/Step14/BeachHome_Fall.png",
+          "note": "verified corresponding part",
+          "sourceSHA256": "2aefe304e81d1c2791b1f9438a5d83514f7872911b044e02c5c10ad79c7ae32f"
+        },
+        {
+          "season": "Winter",
+          "source": "Assets/素材/Beach (Winter).png",
+          "rect": [
+            0,
+            192,
+            80,
+            112
+          ],
+          "file": "Assets/Art/Seasons/Step14/BeachHome_Winter.png",
+          "note": "verified corresponding part",
+          "sourceSHA256": "87cd0c86a3f56ad195df80f63758481f2492beb72cbf8b7736dae73e7dfd7b83"
+        }
+      ]
+    },
+    {
+      "name": "FishShop",
+      "pivot": [
+        0.5,
+        0.025
+      ],
+      "tile": false,
+      "variants": [
+        {
+          "season": "Spring",
+          "source": "Assets/素材/Beach (Spring).png",
+          "rect": [
+            0,
+            336,
+            160,
+            160
+          ],
+          "file": "Assets/Art/Seasons/Step14/FishShop_Spring.png",
+          "note": "verified corresponding part",
+          "sourceSHA256": "4deee76e3b3ac5f09e580ad56b6e9cff42b219aaa9f3fb25a97dacd216fbfac5"
+        },
+        {
+          "season": "Summer",
+          "source": "Assets/素材/Beach (Summer).png",
+          "rect": [
+            0,
+            336,
+            160,
+            160
+          ],
+          "file": "Assets/Art/Seasons/Step14/FishShop_Summer.png",
+          "note": "verified corresponding part",
+          "sourceSHA256": "089aac47fbe50e6961fea84948ed50af1297aa4d36cea669ed9226fbacbfeaa0"
+        },
+        {
+          "season": "Fall",
+          "source": "Assets/素材/Beach (Fall).png",
+          "rect": [
+            0,
+            336,
+            160,
+            160
+          ],
+          "file": "Assets/Art/Seasons/Step14/FishShop_Fall.png",
+          "note": "verified corresponding part",
+          "sourceSHA256": "2aefe304e81d1c2791b1f9438a5d83514f7872911b044e02c5c10ad79c7ae32f"
+        },
+        {
+          "season": "Winter",
+          "source": "Assets/素材/Beach (Winter).png",
+          "rect": [
+            0,
+            336,
+            160,
+            160
+          ],
+          "file": "Assets/Art/Seasons/Step14/FishShop_Winter.png",
+          "note": "verified corresponding part",
+          "sourceSHA256": "87cd0c86a3f56ad195df80f63758481f2492beb72cbf8b7736dae73e7dfd7b83"
+        }
+      ]
+    }
+  ]
+}

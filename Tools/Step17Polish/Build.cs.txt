@@ -1,0 +1,20 @@
+using System;
+using System.IO;
+using UnityEditor;
+using UnityEditor.Build.Reporting;
+using UnityEngine;
+namespace FarmLab.Editor
+{
+    public static class Step17PolishBuild
+    {
+        public static void Run()
+        {
+            string output=Path.GetFullPath("../Builds/Step17Polish-Windows/Step17Polish.exe");Directory.CreateDirectory(Path.GetDirectoryName(output));
+            var report=BuildPipeline.BuildPlayer(new BuildPlayerOptions{
+                scenes=new[]{Step17AnimationSetup.ScenePath,"Assets/Scenes/Interiors/Farmhouse_Interior.unity","Assets/Scenes/Interiors/BeachShop_Interior.unity","Assets/Scenes/Interiors/BeachFamily_Interior.unity"},
+                target=BuildTarget.StandaloneWindows64,locationPathName=output,options=BuildOptions.None,extraScriptingDefines=new[]{"FARM_LAB_SAVE_SMOKE"}});
+            File.WriteAllText("../Logs/Step17Polish/Build.txt",report.summary.result+"\nerrors="+report.summary.totalErrors+"\nBuildOptions=None\nbytes="+report.summary.totalSize+"\npath="+output+"\n");
+            if(report.summary.result!=BuildResult.Succeeded)throw new Exception("Rival walk build failed");Debug.Log("RIVAL_WALK_BUILD_COMPLETE");
+        }
+    }
+}

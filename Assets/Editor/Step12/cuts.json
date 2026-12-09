@@ -1,0 +1,347 @@
+[
+  {
+    "name": "Floor",
+    "source": "Assets/素材/Town Interiors.png",
+    "rect": [
+      128,
+      112,
+      16,
+      16
+    ],
+    "file": "Assets/Art/Interiors/Step12/Floor.png",
+    "pivot": "center",
+    "collider": "none",
+    "rooms": "all",
+    "sourceSHA256": "601c150e12e41c881f6a17a26403a49fc7d4b38b95cf752a4910f5975650e867"
+  },
+  {
+    "name": "WallUpper",
+    "source": "Assets/素材/Town Interiors.png",
+    "rect": [
+      112,
+      16,
+      16,
+      16
+    ],
+    "file": "Assets/Art/Interiors/Step12/WallUpper.png",
+    "pivot": "center",
+    "collider": "wall tile",
+    "rooms": "all",
+    "sourceSHA256": "601c150e12e41c881f6a17a26403a49fc7d4b38b95cf752a4910f5975650e867"
+  },
+  {
+    "name": "WallBase",
+    "source": "Assets/素材/Town Interiors.png",
+    "rect": [
+      112,
+      48,
+      16,
+      16
+    ],
+    "file": "Assets/Art/Interiors/Step12/WallBase.png",
+    "pivot": "center",
+    "collider": "wall tile",
+    "rooms": "all",
+    "sourceSHA256": "601c150e12e41c881f6a17a26403a49fc7d4b38b95cf752a4910f5975650e867"
+  },
+  {
+    "name": "Trim",
+    "source": "Assets/素材/Town Interiors.png",
+    "rect": [
+      64,
+      96,
+      16,
+      16
+    ],
+    "file": "Assets/Art/Interiors/Step12/Trim.png",
+    "pivot": "center",
+    "collider": "wall tile; side rotation +/-90",
+    "rooms": "all",
+    "sourceSHA256": "601c150e12e41c881f6a17a26403a49fc7d4b38b95cf752a4910f5975650e867"
+  },
+  {
+    "name": "Door",
+    "source": "Assets/素材/Town Interiors.png",
+    "rect": [
+      16,
+      96,
+      32,
+      16
+    ],
+    "file": "Assets/Art/Interiors/Step12/Door.png",
+    "pivot": "feet",
+    "collider": "trigger .3",
+    "rooms": "all",
+    "sourceSHA256": "601c150e12e41c881f6a17a26403a49fc7d4b38b95cf752a4910f5975650e867"
+  },
+  {
+    "name": "FarmBed",
+    "source": "Assets/素材/Farmhouse.png",
+    "rect": [
+      96,
+      0,
+      32,
+      48
+    ],
+    "file": "Assets/Art/Interiors/Step12/FarmBed.png",
+    "pivot": "feet",
+    "collider": "1.7 x 2.5 at y1.3",
+    "rooms": "farm",
+    "sourceSHA256": "81b56b9e81a86a7ba466169d77afb8b1e350a48eeeecb5d975f15d5161baa8c6"
+  },
+  {
+    "name": "FarmTable",
+    "source": "Assets/素材/Farmhouse.png",
+    "rect": [
+      0,
+      80,
+      48,
+      48
+    ],
+    "file": "Assets/Art/Interiors/Step12/FarmTable.png",
+    "pivot": "feet",
+    "collider": "2.5 x 1.7 at y1",
+    "rooms": "farm",
+    "sourceSHA256": "81b56b9e81a86a7ba466169d77afb8b1e350a48eeeecb5d975f15d5161baa8c6"
+  },
+  {
+    "name": "FarmBookcase",
+    "source": "Assets/素材/Farmhouse.png",
+    "rect": [
+      64,
+      32,
+      32,
+      48
+    ],
+    "file": "Assets/Art/Interiors/Step12/FarmBookcase.png",
+    "pivot": "feet",
+    "collider": "1.7 x .8 at y.5",
+    "rooms": "farm",
+    "sourceSHA256": "81b56b9e81a86a7ba466169d77afb8b1e350a48eeeecb5d975f15d5161baa8c6"
+  },
+  {
+    "name": "Stove",
+    "source": "Assets/素材/Town Interiors.png",
+    "rect": [
+      48,
+      1456,
+      16,
+      32
+    ],
+    "file": "Assets/Art/Interiors/Step12/Stove.png",
+    "pivot": "feet",
+    "collider": ".9 x 1.4 at y.8",
+    "rooms": "farm,family",
+    "sourceSHA256": "601c150e12e41c881f6a17a26403a49fc7d4b38b95cf752a4910f5975650e867"
+  },
+  {
+    "name": "Sink",
+    "source": "Assets/素材/Town Interiors.png",
+    "rect": [
+      64,
+      1456,
+      16,
+      32
+    ],
+    "file": "Assets/Art/Interiors/Step12/Sink.png",
+    "pivot": "feet",
+    "collider": ".9 x 1.4 at y.8",
+    "rooms": "farm,family",
+    "sourceSHA256": "601c150e12e41c881f6a17a26403a49fc7d4b38b95cf752a4910f5975650e867"
+  },
+  {
+    "name": "Cabinet",
+    "source": "Assets/素材/Town Interiors.png",
+    "rect": [
+      32,
+      1456,
+      16,
+      32
+    ],
+    "file": "Assets/Art/Interiors/Step12/Cabinet.png",
+    "pivot": "feet",
+    "collider": ".9 x 1.4 at y.8",
+    "rooms": "farm,family",
+    "sourceSHA256": "601c150e12e41c881f6a17a26403a49fc7d4b38b95cf752a4910f5975650e867"
+  },
+  {
+    "name": "Fridge",
+    "source": "Assets/素材/Town Interiors.png",
+    "rect": [
+      80,
+      1440,
+      16,
+      48
+    ],
+    "file": "Assets/Art/Interiors/Step12/Fridge.png",
+    "pivot": "feet",
+    "collider": ".9 x 1.2 at y.7",
+    "rooms": "family",
+    "sourceSHA256": "601c150e12e41c881f6a17a26403a49fc7d4b38b95cf752a4910f5975650e867"
+  },
+  {
+    "name": "DoubleBed",
+    "source": "Assets/素材/Furniture.png",
+    "rect": [
+      64,
+      1024,
+      48,
+      64
+    ],
+    "file": "Assets/Art/Interiors/Step12/DoubleBed.png",
+    "pivot": "feet",
+    "collider": "2.7 x 3.4 at y1.8",
+    "rooms": "family",
+    "sourceSHA256": "5016a03bc073935845600769381cec187e98aa3fbcfe8fcaa048b8aa540b6011"
+  },
+  {
+    "name": "SingleBed",
+    "source": "Assets/素材/Furniture.png",
+    "rect": [
+      0,
+      1024,
+      32,
+      64
+    ],
+    "file": "Assets/Art/Interiors/Step12/SingleBed.png",
+    "pivot": "feet",
+    "collider": "1.7 x 3.4 at y1.8",
+    "rooms": "family",
+    "sourceSHA256": "5016a03bc073935845600769381cec187e98aa3fbcfe8fcaa048b8aa540b6011"
+  },
+  {
+    "name": "Sofa",
+    "source": "Assets/素材/Furniture.png",
+    "rect": [
+      0,
+      208,
+      48,
+      32
+    ],
+    "file": "Assets/Art/Interiors/Step12/Sofa.png",
+    "pivot": "feet",
+    "collider": "2.7 x 1.2 at y.7",
+    "rooms": "family",
+    "sourceSHA256": "5016a03bc073935845600769381cec187e98aa3fbcfe8fcaa048b8aa540b6011"
+  },
+  {
+    "name": "Table",
+    "source": "Assets/素材/Furniture.png",
+    "rect": [
+      0,
+      576,
+      32,
+      32
+    ],
+    "file": "Assets/Art/Interiors/Step12/Table.png",
+    "pivot": "feet",
+    "collider": "1.8 x 1.2 at y.7",
+    "rooms": "family",
+    "sourceSHA256": "5016a03bc073935845600769381cec187e98aa3fbcfe8fcaa048b8aa540b6011"
+  },
+  {
+    "name": "DiningTable",
+    "source": "Assets/素材/Furniture.png",
+    "rect": [
+      224,
+      416,
+      64,
+      48
+    ],
+    "file": "Assets/Art/Interiors/Step12/DiningTable.png",
+    "pivot": "feet",
+    "collider": "3.7 x 2 at y1.1",
+    "rooms": "family",
+    "sourceSHA256": "5016a03bc073935845600769381cec187e98aa3fbcfe8fcaa048b8aa540b6011"
+  },
+  {
+    "name": "Chair",
+    "source": "Assets/素材/Furniture.png",
+    "rect": [
+      0,
+      0,
+      16,
+      32
+    ],
+    "file": "Assets/Art/Interiors/Step12/Chair.png",
+    "pivot": "feet",
+    "collider": ".8 x .7 at y.4",
+    "rooms": "family",
+    "sourceSHA256": "5016a03bc073935845600769381cec187e98aa3fbcfe8fcaa048b8aa540b6011"
+  },
+  {
+    "name": "Bookcase",
+    "source": "Assets/素材/Furniture.png",
+    "rect": [
+      80,
+      640,
+      32,
+      48
+    ],
+    "file": "Assets/Art/Interiors/Step12/Bookcase.png",
+    "pivot": "feet",
+    "collider": "1.7 x .8 at y.5",
+    "rooms": "family,shop",
+    "sourceSHA256": "5016a03bc073935845600769381cec187e98aa3fbcfe8fcaa048b8aa540b6011"
+  },
+  {
+    "name": "Plant",
+    "source": "Assets/素材/Furniture.png",
+    "rect": [
+      0,
+      688,
+      16,
+      32
+    ],
+    "file": "Assets/Art/Interiors/Step12/Plant.png",
+    "pivot": "feet",
+    "collider": ".65 x .65 at y.4",
+    "rooms": "all",
+    "sourceSHA256": "5016a03bc073935845600769381cec187e98aa3fbcfe8fcaa048b8aa540b6011"
+  },
+  {
+    "name": "Counter",
+    "source": "Assets/素材/Town Interiors.png",
+    "rect": [
+      208,
+      416,
+      128,
+      64
+    ],
+    "file": "Assets/Art/Interiors/Step12/Counter.png",
+    "pivot": "feet",
+    "collider": "7.7 x 1.5 at y.8",
+    "rooms": "shop",
+    "sourceSHA256": "601c150e12e41c881f6a17a26403a49fc7d4b38b95cf752a4910f5975650e867"
+  },
+  {
+    "name": "Shelf",
+    "source": "Assets/素材/Furniture.png",
+    "rect": [
+      80,
+      640,
+      32,
+      48
+    ],
+    "file": "Assets/Art/Interiors/Step12/Shelf.png",
+    "pivot": "feet",
+    "collider": "1.7 x .8 at y.5",
+    "rooms": "shop",
+    "sourceSHA256": "5016a03bc073935845600769381cec187e98aa3fbcfe8fcaa048b8aa540b6011"
+  },
+  {
+    "name": "Goods",
+    "source": "Assets/素材/Town Interiors.png",
+    "rect": [
+      416,
+      416,
+      32,
+      48
+    ],
+    "file": "Assets/Art/Interiors/Step12/Goods.png",
+    "pivot": "feet",
+    "collider": "1.7 x 1.5 at y.8",
+    "rooms": "shop",
+    "sourceSHA256": "601c150e12e41c881f6a17a26403a49fc7d4b38b95cf752a4910f5975650e867"
+  }
+]

@@ -1,0 +1,49 @@
+#if FARM_LAB_SAVE_SMOKE
+using System;
+using System.Collections;
+using System.IO;
+using System.Linq;
+using System.Collections.Generic;
+using UnityEngine;
+using UnityEngine.EventSystems;
+using UnityEngine.InputSystem;
+using UnityEngine.InputSystem.LowLevel;
+using UnityEngine.UI;
+namespace FarmLab
+{
+    public sealed class Step18ReleaseProbe:MonoBehaviour
+    {
+        SaveSystem game;PlacementController p;Keyboard keyboard;Mouse mouse;string report="";int failures;float began;
+        static string Arg(string name){var a=Environment.GetCommandLineArgs();int i=Array.IndexOf(a,name);return i>=0&&i+1<a.Length?a[i+1]:null;}
+        [RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.AfterSceneLoad)]static void Init(){if(Arg("-step18-probe")!=null)new GameObject("Step18_ReleaseQA").AddComponent<Step18ReleaseProbe>();}
+        void Check(string label,bool ok){report+=(ok?"PASS ":"FAIL ")+label+"\n";if(!ok)failures++;Debug.Log("STEP18_RELEASE "+(ok?"PASS ":"FAIL ")+label);}
+        void Update(){if(Time.realtimeSinceStartup-began>100){File.WriteAllText(Arg("-step18-report"),"FAIL timeout\n"+report);Application.Quit(1);}}
+        IEnumerator Key(Key key){InputSystem.QueueStateEvent(keyboard,new KeyboardState(key));yield return new WaitForSecondsRealtime(.1f);InputSystem.QueueStateEvent(keyboard,new KeyboardState());yield return new WaitForSecondsRealtime(.1f);}
+        void At(Vector2 position,int direction){var b=game.inventory.GetComponent<Rigidbody2D>();b.position=position;b.linearVelocity=Vector2.zero;game.inventory.transform.position=position;game.interiors.player.SetFacing(direction);Physics2D.SyncTransforms();}
+        IEnumerator MouseAt(Vector2 point,bool click=false,bool shift=false){InputSystem.QueueStateEvent(mouse,new MouseState{position=point});InputSystem.QueueStateEvent(keyboard,shift?new KeyboardState(UnityEngine.InputSystem.Key.LeftShift):new KeyboardState());yield return new WaitForSecondsRealtime(.1f);if(click){InputSystem.QueueStateEvent(mouse,new MouseState{position=point}.WithButton(MouseButton.Left));yield return new WaitForSecondsRealtime(.1f);InputSystem.QueueStateEvent(mouse,new MouseState{position=point});InputSystem.QueueStateEvent(keyboard,new KeyboardState());yield return new WaitForSecondsRealtime(.1f);}}
+        IEnumerator Click(Button button){Canvas.ForceUpdateCanvases();var r=(RectTransform)button.transform;yield return MouseAt(RectTransformUtility.WorldToScreenPoint(null,r.TransformPoint(r.rect.center)),true);}
+        Vector2 Screen(Vector3Int cell)=>game.interiors.cameraFollow.GetComponent<Camera>().WorldToScreenPoint(p.CurrentGrid.GetCellCenterWorld(cell));
+        int Count(string id)=>Enumerable.Range(0,24).Where(i=>game.inventory.GetSlot(i).Item==game.Item(id)).Sum(i=>game.inventory.GetSlot(i).Count);
+        IEnumerator Photo(string suffix){ScreenCapture.CaptureScreenshot(Arg("-step18-report")+"-"+suffix+".png");yield return new WaitForSecondsRealtime(.15f);}
+        IEnumerator Start()
+        {
+            began=Time.realtimeSinceStartup;Application.runInBackground=true;InputSystem.settings.backgroundBehavior=InputSettings.BackgroundBehavior.IgnoreFocus;yield return null;game=FindFirstObjectByType<SaveSystem>();p=game.placement;game.TestDirectory=Arg("-step18-test-dir");game.clock.IsPaused=true;keyboard=InputSystem.AddDevice<Keyboard>("Step18Keys");mouse=InputSystem.AddDevice<Mouse>("Step18Mouse");
+            Check("Non Development /43 IDs /default300G empty",!Debug.isDebugBuild&&game.items.Length==43&&game.wallet.Coins==300&&Enumerable.Range(0,24).All(i=>game.inventory.GetSlot(i).IsEmpty));report+="FIXTURE: positioning at shop/counter/farm and paused calendar; no item/material/coin injection. Real Input System/uGUI and save file.\n";
+            if(Arg("-step18-probe")=="write")
+            {
+                At(new Vector2(73.5f,24),2);yield return Key(UnityEngine.InputSystem.Key.E);while(game.interiors.IsTransitioning)yield return null;At(new Vector2(235,9.9f),2);yield return Key(UnityEngine.InputSystem.Key.E);Check("Real E enters existing shop",game.inventoryUI.shopUI.IsOpen);
+                var shop=game.inventoryUI.shopUI;int page=0;while(!shop.rowIcons.Any(i=>i.gameObject.activeInHierarchy&&i.sprite==game.Item("wood_fence").icon)){if(page++>10)throw new Exception("Missing fence product");yield return Click(shop.nextPage);}int row=Array.FindIndex(shop.rowIcons,i=>i.gameObject.activeInHierarchy&&i.sprite==game.Item("wood_fence").icon);yield return Click(shop.rowButtons[row]);yield return Click(shop.tradeOne);Check("Ordinary fence purchase10G",Count("wood_fence")==1&&game.wallet.Coins==290);yield return Key(UnityEngine.InputSystem.Key.Escape);
+                At(new Vector2(235,1.7f),0);yield return Key(UnityEngine.InputSystem.Key.E);while(game.interiors.IsTransitioning)yield return null;At(new Vector2(30.5f,66.5f),0);yield return Key(UnityEngine.InputSystem.Key.Digit1);yield return Key(UnityEngine.InputSystem.Key.B);
+                Vector3Int selected=default;bool found=false;var cam=game.interiors.cameraFollow.GetComponent<Camera>();foreach(var c in p.zones[0].bounds.allPositionsWithin){var cell=(Vector3Int)c;var point=Screen(cell);var hits=new List<RaycastResult>();EventSystem.current.RaycastAll(new PointerEventData(EventSystem.current){position=point},hits);if(p.CanPlace(p.Definition("wood_fence"),"",cell,out _)&&cam.pixelRect.Contains(point)&&hits.Count==0){selected=cell;found=true;break;}}
+                Check("Real B enables legal farm preview candidate",p.IsBuilding&&found);yield return MouseAt(Screen(selected));Check("Preview green and full footprint",p.ghost.enabled&&p.ghost.color.g>p.ghost.color.r&&p.footprint.positionCount==4);yield return Photo("Green");yield return MouseAt(Screen(selected),true);Check("Actual left click consumes1 and creates1",p.Objects.Count==1&&Count("wood_fence")==0);yield return Key(UnityEngine.InputSystem.Key.F5);Check("Actual F5 writes placement v1",game.LastMessage=="Saved"&&game.TryRead(out var data,out _)&&data.version==1&&data.placedRecords.Count==1);yield return Photo("Saved");
+            }
+            else
+            {
+                yield return Key(UnityEngine.InputSystem.Key.F9);while(game.IsRestoring)yield return null;Check("Fresh-process F9 restores one fence and290G",game.LastMessage=="Loaded"&&p.Objects.Count==1&&Count("wood_fence")==0&&game.wallet.Coins==290);yield return Photo("Loaded");var original=p.Objects[0].cell;yield return Key(UnityEngine.InputSystem.Key.A);Check("Movement works after load",!game.interiors.player.ActionLocked);
+                yield return Key(UnityEngine.InputSystem.Key.F9);while(game.IsRestoring)yield return null;Check("Repeat F9 no duplication/refund",p.Objects.Count==1&&p.Objects[0].cell==original&&Count("wood_fence")==0);yield return Key(UnityEngine.InputSystem.Key.B);yield return MouseAt(Screen(original),true,true);Check("Actual Shift click recovers1",p.Objects.Count==0&&Count("wood_fence")==1);yield return Key(UnityEngine.InputSystem.Key.F5);Check("Post-removal F5 writes empty placement set",game.LastMessage=="Saved"&&game.TryRead(out var data,out _)&&data.placedRecords.Count==0);yield return Photo("Recovered");
+            }
+            Check("Original2 fixed chests and2 AudioSources",game.chests.Length==2&&FindObjectsByType<AudioSource>(FindObjectsSortMode.None).Length==2);File.WriteAllText(Arg("-step18-report"),(failures==0?"PASS":"FAIL")+" mode="+Arg("-step18-probe")+"\n"+report+"slot="+game.SavePath+"\nUnity="+Application.unityVersion+"\n");Application.Quit(failures==0?0:1);
+        }
+    }
+}
+#endif

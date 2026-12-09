@@ -1,0 +1,52 @@
+#if FARM_LAB_SAVE_SMOKE
+using System;
+using System.Collections;
+using System.IO;
+using System.Linq;
+using UnityEngine;
+using UnityEngine.InputSystem;
+using UnityEngine.InputSystem.LowLevel;
+using UnityEngine.UI;
+namespace FarmLab
+{
+    public sealed class Step19ReleaseProbe:MonoBehaviour
+    {
+        SaveSystem game;GridPathfinder nav;Keyboard keyboard;Mouse mouse;string report="";int failures;float began;
+        static string Arg(string name){var a=Environment.GetCommandLineArgs();int i=Array.IndexOf(a,name);return i>=0&&i+1<a.Length?a[i+1]:null;}
+        [RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.AfterSceneLoad)]static void Init(){if(Arg("-step19-probe")!=null)new GameObject("Step19_ReleaseQA").AddComponent<Step19ReleaseProbe>();}
+        void Check(string label,bool ok){report+=(ok?"PASS ":"FAIL ")+label+"\n";if(!ok)failures++;Debug.Log("STEP19_RELEASE "+(ok?"PASS ":"FAIL ")+label);}
+        void Update(){if(Time.realtimeSinceStartup-began>100){File.WriteAllText(Arg("-step19-report"),"FAIL timeout\n"+report);Application.Quit(1);}}
+        IEnumerator Key(Key key){InputSystem.QueueStateEvent(keyboard,new KeyboardState(key));yield return new WaitForSecondsRealtime(.1f);InputSystem.QueueStateEvent(keyboard,new KeyboardState());yield return new WaitForSecondsRealtime(.1f);}
+        void At(Vector2 position,int direction){var b=game.inventory.GetComponent<Rigidbody2D>();b.position=position;b.linearVelocity=Vector2.zero;game.inventory.transform.position=position;game.interiors.player.SetFacing(direction);Physics2D.SyncTransforms();}
+        IEnumerator Click(Button button){Canvas.ForceUpdateCanvases();var r=(RectTransform)button.transform;var p=RectTransformUtility.WorldToScreenPoint(null,r.TransformPoint(r.rect.center));InputSystem.QueueStateEvent(mouse,new MouseState{position=p});yield return new WaitForSecondsRealtime(.1f);InputSystem.QueueStateEvent(mouse,new MouseState{position=p}.WithButton(MouseButton.Left));yield return new WaitForSecondsRealtime(.1f);InputSystem.QueueStateEvent(mouse,new MouseState{position=p});yield return new WaitForSecondsRealtime(.1f);}
+        IEnumerator Loaded(){while(game.IsRestoring)yield return null;Check("Load finishes",game.LastMessage=="Loaded");}
+        IEnumerator Photo(string suffix){ScreenCapture.CaptureScreenshot(Arg("-step19-report")+"-"+suffix+".png");yield return new WaitForSecondsRealtime(.2f);}
+        IEnumerator Start()
+        {
+            began=Time.realtimeSinceStartup;Application.runInBackground=true;InputSystem.settings.backgroundBehavior=InputSettings.BackgroundBehavior.IgnoreFocus;yield return null;
+            game=FindFirstObjectByType<SaveSystem>();nav=game.npcs[0].navigation;game.TestDirectory=Arg("-step19-test-dir");Directory.CreateDirectory(game.TestDirectory);game.clock.IsPaused=true;keyboard=InputSystem.AddDevice<Keyboard>("Step19Keys");mouse=InputSystem.AddDevice<Mouse>("Step19Mouse");
+            var m=game.npcs[0];var body=m.GetComponent<Rigidbody2D>();var ids=game.npcs.Select(n=>n.GetInstanceID()).ToArray();
+            Check("Non Development/one shared nav/original4",!Debug.isDebugBuild&&FindObjectsByType<GridPathfinder>(FindObjectsSortMode.None).Length==1&&game.npcs.Length==4&&game.npcs.All(n=>n.navigation==nav));
+            Check("Default300G empty43item registry",game.wallet.Coins==300&&game.items.Length==43&&Enumerable.Range(0,24).All(i=>game.inventory.GetSlot(i).IsEmpty));
+            var initial=body.position;yield return new WaitForSecondsRealtime(.5f);Check("Actual autonomous A* movement",m.State==NpcMotionState.Moving&&Vector2.Distance(initial,body.position)>.2f&&nav.CanStand(body.position));
+            if(Arg("-step19-probe")=="write")
+            {
+                report+="FIXTURE: player farm staging and one fence API supply to test restored occupancy; original NPC schedule/positions never teleported.\n";
+                At(new Vector2(30.5f,61.5f),0);game.inventory.AddItem(game.Item("wood_fence"),1);Vector3Int c=default;foreach(var cell in game.placement.zones[0].bounds.allPositionsWithin)if(game.placement.CanPlace(game.placement.Definition("wood_fence"),"",(Vector3Int)cell,out _)){c=(Vector3Int)cell;break;}Check("Legal farm fence commit updates navigation",game.placement.TryPlace(game.placement.Definition("wood_fence"),"",c)&&!nav.CanWalk(c));
+                yield return Key(UnityEngine.InputSystem.Key.F5);Check("Real F5 writes v1/middle NPC/fence",game.TryRead(out var d,out _)&&d.version==1&&d.placedRecords.Count==1&&Vector2.Distance(d.npcs[0].position,m.grid.GetCellCenterWorld(m.TargetCell))>1);
+                game.placement.Remove("",c);Check("Removed obstacle immediately walkable",nav.CanWalk(c));yield return Key(UnityEngine.InputSystem.Key.F9);yield return Loaded();Check("F9 rebuilds saved outdoor obstruction",game.placement.Objects.Count==1&&!nav.CanWalk(c));yield return Photo("Restored");
+            }
+            else
+            {
+                yield return Key(UnityEngine.InputSystem.Key.F9);yield return Loaded();var d=JsonUtility.FromJson<SaveData>(File.ReadAllText(game.SavePath));var position=d.npcs.First(n=>n.id==m.npc.profile.id).position;
+                Check("Fresh-process F9 middle feet not schedule teleport",Vector2.Distance(body.position,position)<.7f&&Vector2.Distance(body.position,m.grid.GetCellCenterWorld(m.TargetCell))>1);Check("Fresh-process restores fence before routing",game.placement.Objects.Count==1&&!nav.CanWalk(new Vector3Int(d.placedRecords[0].cellX,d.placedRecords[0].cellY)));
+                At(body.position+Vector2.down*1.05f,2);yield return Key(UnityEngine.InputSystem.Key.E);var talk=game.inventoryUI.dialogueUI;Check("Actual E pauses original NPC",talk.IsOpen&&talk.Current==m.npc&&m.State==NpcMotionState.Talking);var held=body.position;yield return new WaitForSecondsRealtime(.4f);Check("Conversation feet remain still",Vector2.Distance(held,body.position)<.005f);yield return Photo("Talking");
+                yield return Click(talk.topicButtons[0]);Check("Original topic UI",talk.bodyText.text==m.npc.profile.topics[0].response);yield return Key(UnityEngine.InputSystem.Key.Escape);At(new Vector2(42.5f,65.5f),0);yield return new WaitForSecondsRealtime(.4f);Check("Close resumes physical route",m.State==NpcMotionState.Moving&&Vector2.Distance(held,body.position)>.2f);
+                int builds=nav.StaticBuilds;yield return Key(UnityEngine.InputSystem.Key.F9);yield return Loaded();Check("Repeat load one rebuild/no duplicate NPC/nav",nav.StaticBuilds==builds+1&&game.npcs.Select(n=>n.GetInstanceID()).SequenceEqual(ids)&&FindObjectsByType<NpcScheduleMover>(FindObjectsSortMode.None).Length==4&&FindObjectsByType<GridPathfinder>(FindObjectsSortMode.None).Length==1);yield return Photo("Loaded");
+            }
+            Check("Isolated slot",game.SavePath.Contains("Step19")&&!game.SavePath.Contains("LocalLow"));
+            File.WriteAllText(Arg("-step19-report"),(failures==0?"PASS":"FAIL")+" mode="+Arg("-step19-probe")+"\n"+report+$"NPCs=4 queries={nav.Queries} worstMs={nav.WorstQueryMilliseconds:F3}\nslot={game.SavePath}\nUnity={Application.unityVersion}\n");Application.Quit(failures==0?0:1);
+        }
+    }
+}
+#endif

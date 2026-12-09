@@ -1,0 +1,288 @@
+[
+  {
+    "file": "1.png",
+    "width": 680,
+    "height": 696,
+    "mode": "RGB",
+    "alpha_range": [
+      255,
+      255
+    ],
+    "sha256": "5e2dbac2965106a3c854c9cfe30f13f2d8492bb4229e9f0282a8f2c29a305155"
+  },
+  {
+    "file": "Beach (Fall).png",
+    "width": 272,
+    "height": 496,
+    "mode": "RGBA",
+    "alpha_range": [
+      0,
+      255
+    ],
+    "sha256": "2aefe304e81d1c2791b1f9438a5d83514f7872911b044e02c5c10ad79c7ae32f"
+  },
+  {
+    "file": "Beach (Spring).png",
+    "width": 272,
+    "height": 496,
+    "mode": "RGBA",
+    "alpha_range": [
+      0,
+      255
+    ],
+    "sha256": "4deee76e3b3ac5f09e580ad56b6e9cff42b219aaa9f3fb25a97dacd216fbfac5"
+  },
+  {
+    "file": "Beach (Summer).png",
+    "width": 272,
+    "height": 496,
+    "mode": "RGBA",
+    "alpha_range": [
+      0,
+      255
+    ],
+    "sha256": "089aac47fbe50e6961fea84948ed50af1297aa4d36cea669ed9226fbacbfeaa0"
+  },
+  {
+    "file": "Beach (Winter).png",
+    "width": 272,
+    "height": 496,
+    "mode": "RGBA",
+    "alpha_range": [
+      0,
+      255
+    ],
+    "sha256": "87cd0c86a3f56ad195df80f63758481f2492beb72cbf8b7736dae73e7dfd7b83"
+  },
+  {
+    "file": "Bushes.png",
+    "width": 128,
+    "height": 352,
+    "mode": "RGBA",
+    "alpha_range": [
+      0,
+      255
+    ],
+    "sha256": "7672bb0c688a97b53859ce8a0b1ef73c6a3b062b9a43638aa19c5190d55d8733"
+  },
+  {
+    "file": "Clock.png",
+    "width": 131,
+    "height": 59,
+    "mode": "P",
+    "alpha_range": [
+      0,
+      255
+    ],
+    "sha256": "987ee20222c38e6c215c5e94a2e601e136d90acd9da197f18dd77d5ab91b32ea"
+  },
+  {
+    "file": "Crops.png",
+    "width": 256,
+    "height": 832,
+    "mode": "RGBA",
+    "alpha_range": [
+      0,
+      255
+    ],
+    "sha256": "c5df0c994a740dfb952f609b1054dfaf24b12b113d27d798fec14dabf448f6c4"
+  },
+  {
+    "file": "Dirt (Hoed).png",
+    "width": 192,
+    "height": 192,
+    "mode": "RGBA",
+    "alpha_range": [
+      0,
+      255
+    ],
+    "sha256": "ba0bcb877bdde5661b02f397d4fcd86d41f413fb8cc4539d2f17223b3d249263"
+  },
+  {
+    "file": "Forage.png",
+    "width": 160,
+    "height": 220,
+    "mode": "RGBA",
+    "alpha_range": [
+      0,
+      255
+    ],
+    "sha256": "3961ba9bfe88db0a8e1d98956b8883ec1fbed4aae55317b201aaf5f1c7a4ae95"
+  },
+  {
+    "file": "Fruit Trees.png",
+    "width": 432,
+    "height": 720,
+    "mode": "RGBA",
+    "alpha_range": [
+      0,
+      255
+    ],
+    "sha256": "6b52d00d998ff735ed2bf9c50ff9fcade2820ebf23afca0c47c3f13a7acb9da5"
+  },
+  {
+    "file": "Grass.png",
+    "width": 66,
+    "height": 240,
+    "mode": "RGBA",
+    "alpha_range": [
+      0,
+      255
+    ],
+    "sha256": "7d4c3f3bbf5643ec79bb668ece903f4ad21b7fcbe1ec39fe0a60ee337c6732a0"
+  },
+  {
+    "file": "Jas.png",
+    "width": 384,
+    "height": 224,
+    "mode": "RGBA",
+    "alpha_range": [
+      0,
+      255
+    ],
+    "sha256": "0bafdfa960cbb90a50c2fad04461a54a03b8e70a1c3598c0c1e362849aaf62d9"
+  },
+  {
+    "file": "Lewis.png",
+    "width": 448,
+    "height": 256,
+    "mode": "RGBA",
+    "alpha_range": [
+      0,
+      255
+    ],
+    "sha256": "15924b0a0834891119a50419c18c859fde3dd1c82f094242746127880314a7af"
+  },
+  {
+    "file": "Marnie.png",
+    "width": 576,
+    "height": 288,
+    "mode": "RGBA",
+    "alpha_range": [
+      0,
+      255
+    ],
+    "sha256": "4409cacdf02ea325e87262075a1f4c57c6a1eead463a1cf13260499fb17f9116"
+  },
+  {
+    "file": "Mines.png",
+    "width": 384,
+    "height": 482,
+    "mode": "RGBA",
+    "alpha_range": [
+      0,
+      255
+    ],
+    "sha256": "ffab67411771823829162b5dc159be0d0778941729e81f5f63467547492acc11"
+  },
+  {
+    "file": "Outdoors (Fall).png",
+    "width": 656,
+    "height": 1664,
+    "mode": "RGBA",
+    "alpha_range": [
+      0,
+      255
+    ],
+    "sha256": "1d323fbd85cda74b829d50e032f3c8a3298815a1e744d5227cc938ccb9f954f5"
+  },
+  {
+    "file": "Outdoors (Spring).png",
+    "width": 656,
+    "height": 1664,
+    "mode": "RGBA",
+    "alpha_range": [
+      0,
+      255
+    ],
+    "sha256": "ef25a73afa0ee5ef7391cbad0f283fd0926df6eda66c862fbb46e3e204f4f611"
+  },
+  {
+    "file": "Outdoors (Summer).png",
+    "width": 656,
+    "height": 1664,
+    "mode": "RGBA",
+    "alpha_range": [
+      0,
+      255
+    ],
+    "sha256": "f9487fb7f3195480c36afc7fd7a80cf686f2151ae59a9202b60a7bb00ad3e7bf"
+  },
+  {
+    "file": "Outdoors (Winter).png",
+    "width": 656,
+    "height": 1664,
+    "mode": "RGBA",
+    "alpha_range": [
+      0,
+      255
+    ],
+    "sha256": "8b3df72486cd76e50e18664d482f2cb7b4c329b8251e7495d370a80f914e83de"
+  },
+  {
+    "file": "Pelican Town (Fall).png",
+    "width": 512,
+    "height": 1152,
+    "mode": "RGBA",
+    "alpha_range": [
+      0,
+      255
+    ],
+    "sha256": "f86cc5a63dfb8e9c44577f6743fcf11d7161e5d8580d7463d31560c60606cf15"
+  },
+  {
+    "file": "Pelican Town (Spring).png",
+    "width": 512,
+    "height": 1152,
+    "mode": "RGBA",
+    "alpha_range": [
+      0,
+      255
+    ],
+    "sha256": "1948794d60cf298ae879450e4b861858045204873ddd02be6da1c9b3a1d05d1a"
+  },
+  {
+    "file": "Pelican Town (Summer).png",
+    "width": 512,
+    "height": 1152,
+    "mode": "RGBA",
+    "alpha_range": [
+      0,
+      255
+    ],
+    "sha256": "e9d7ee6aa337610a652af97539a38e8377a1d733a0418014515a74f00b5d942c"
+  },
+  {
+    "file": "Pelican Town (Winter).png",
+    "width": 512,
+    "height": 1152,
+    "mode": "RGBA",
+    "alpha_range": [
+      0,
+      255
+    ],
+    "sha256": "1782182002565283b0c71b46461bace11814af1bc3cf7ccfa541207796b3ee72"
+  },
+  {
+    "file": "Rival.png",
+    "width": 512,
+    "height": 640,
+    "mode": "RGBA",
+    "alpha_range": [
+      0,
+      255
+    ],
+    "sha256": "8df1316ca44fb55d043df21576fb916bd8b54f41c9bd4f6cb239c4e8f12d96a0"
+  },
+  {
+    "file": "Trees.png",
+    "width": 486,
+    "height": 1280,
+    "mode": "RGBA",
+    "alpha_range": [
+      0,
+      255
+    ],
+    "sha256": "e5239face1ceb39f4de27472d4c998429408776b086c2651851a5b7c3185bd19"
+  }
+]

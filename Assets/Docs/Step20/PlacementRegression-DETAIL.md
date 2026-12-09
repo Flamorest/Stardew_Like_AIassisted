@@ -1,0 +1,46 @@
+# Step20 placement regression
+
+## Additional real-input regression (API staging/materials explicitly used)
+
+- PASS: Actual walking collides with placed fence
+- PASS: Modal immediately cancels construction /bag
+- PASS: Modal click cannot place /bag
+- PASS: Modal immediately cancels construction /chest
+- PASS: Modal click cannot place /chest
+- PASS: Modal immediately cancels construction /craft
+- PASS: Modal click cannot place /craft
+- PASS: Modal immediately cancels construction /shop
+- PASS: Modal click cannot place /shop
+- PASS: Modal immediately cancels construction /talk
+- PASS: Modal click cannot place /talk
+- PASS: Modal immediately cancels construction /journal
+- PASS: Modal click cannot place /journal
+- PASS: Dynamic chest fixture placed
+- PASS: Actual Shift click stores into placed chest
+- PASS: Actual Shift click withdraws from placed chest
+- PASS: Actual craft at placed bench uses original transaction/audio event
+- PASS: Ground overlay leaves original terrain /stone_path
+- PASS: Ground removal restores exact original appearance /stone_path
+- PASS: Ground overlay leaves original terrain /wood_path
+- PASS: Ground removal restores exact original appearance /wood_path
+- PASS: Actual B toggles on
+- PASS: Actual RMB cancels world preview
+- PASS: Actual Esc cancels preview
+- PASS: Extreme saved coordinates rejected before enumeration
+- PASS: API extra object after snapshot
+- PASS: F9 removes post-snapshot addition without refund
+- PASS: Multi-cell partial overlap rejected
+- PASS: B cannot interrupt0.8s watering
+- PASS: Polished watering releases normally
+- PASS: Original fishing starts outside construction
+- PASS: B cannot interrupt fishing
+- PASS: Fishing F5 still Busy
+- PASS: Scene build permission /Farmhouse_Interior
+- PASS: Scene build permission /BeachShop_Interior
+- PASS: Scene build permission /BeachFamily_Interior
+- PASS: Scene build permission /Coop_Interior
+- PASS: Scene build permission /Barn_Interior
+- PASS: Legacy validation /../Logs/Step15-SaveFixture/ApiSnapshot.json
+- PASS: Legacy complete business state exact /../Logs/Step15-SaveFixture/ApiSnapshot.json
+- PASS: Legacy validation /../Logs/Step17Polish/WindowsFixture/save_01.json
+- PASS: Legacy complete business state exact /../Logs/Step17Polish/WindowsFixture/save_01.json

@@ -1,0 +1,150 @@
+[
+  {
+    "id": "fish_sea_blue",
+    "name": "Bluefin",
+    "source": "Assets/\u7d20\u6750/Aquarium Fishes.png",
+    "crop": [
+      27,
+      7,
+      18,
+      11
+    ],
+    "region": "Sea",
+    "price": 25,
+    "difficulty": "Easy",
+    "style": "Steady"
+  },
+  {
+    "id": "fish_sea_silver",
+    "name": "Silver Scale",
+    "source": "Assets/\u7d20\u6750/Aquarium Fishes.png",
+    "crop": [
+      194,
+      5,
+      21,
+      13
+    ],
+    "region": "Sea",
+    "price": 35,
+    "difficulty": "Easy",
+    "style": "Steady"
+  },
+  {
+    "id": "fish_sea_gold",
+    "name": "Golden Stripe",
+    "source": "Assets/\u7d20\u6750/Aquarium Fishes.png",
+    "crop": [
+      217,
+      7,
+      21,
+      12
+    ],
+    "region": "Sea",
+    "price": 45,
+    "difficulty": "Medium",
+    "style": "Endurance"
+  },
+  {
+    "id": "fish_sea_orange",
+    "name": "Orangefin",
+    "source": "Assets/\u7d20\u6750/Aquarium Fishes.png",
+    "crop": [
+      170,
+      6,
+      20,
+      14
+    ],
+    "region": "Sea",
+    "price": 60,
+    "difficulty": "Medium",
+    "style": "Sprint"
+  },
+  {
+    "id": "fish_sea_red",
+    "name": "Redtail",
+    "source": "Assets/\u7d20\u6750/Aquarium Fishes.png",
+    "crop": [
+      363,
+      6,
+      19,
+      13
+    ],
+    "region": "Sea",
+    "price": 80,
+    "difficulty": "Hard",
+    "style": "Sprint"
+  },
+  {
+    "id": "fish_sea_purple",
+    "name": "Violet Fish",
+    "source": "Assets/\u7d20\u6750/Aquarium Fishes.png",
+    "crop": [
+      387,
+      6,
+      18,
+      11
+    ],
+    "region": "Sea",
+    "price": 120,
+    "difficulty": "Hard",
+    "style": "Endurance"
+  },
+  {
+    "id": "fish_fresh_brown",
+    "name": "Brown Riverfish",
+    "source": "Assets/\u7d20\u6750/Aquarium Fishes.png",
+    "crop": [
+      147,
+      6,
+      18,
+      13
+    ],
+    "region": "Freshwater",
+    "price": 20,
+    "difficulty": "Easy",
+    "style": "Steady"
+  },
+  {
+    "id": "fish_fresh_green",
+    "name": "Green Streamfish",
+    "source": "Assets/\u7d20\u6750/Aquarium Fishes.png",
+    "crop": [
+      121,
+      5,
+      21,
+      13
+    ],
+    "region": "Freshwater",
+    "price": 35,
+    "difficulty": "Medium",
+    "style": "Sprint"
+  },
+  {
+    "id": "fish_fresh_jade",
+    "name": "Jadefin",
+    "source": "Assets/\u7d20\u6750/Aquarium Fishes.png",
+    "crop": [
+      171,
+      101,
+      21,
+      12
+    ],
+    "region": "Freshwater",
+    "price": 60,
+    "difficulty": "Hard",
+    "style": "Endurance"
+  },
+  {
+    "id": "fishing_rod",
+    "name": "Wooden Rod",
+    "source": "Assets/\u7d20\u6750/tools2.png",
+    "crop": [
+      128,
+      0,
+      16,
+      16
+    ],
+    "price": 100,
+    "region": "None"
+  }
+]

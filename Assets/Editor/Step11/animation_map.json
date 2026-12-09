@@ -1,0 +1,642 @@
+[
+  {
+    "npc": "Grandpa",
+    "source": "Assets/\u7d20\u6750/Lewis.png",
+    "direction": "Down",
+    "rectsTopLeft": [
+      [
+        0,
+        0,
+        16,
+        32
+      ],
+      [
+        16,
+        0,
+        16,
+        32
+      ],
+      [
+        32,
+        0,
+        16,
+        32
+      ],
+      [
+        48,
+        0,
+        16,
+        32
+      ]
+    ],
+    "frames": 4,
+    "distinctFrames": 4,
+    "alphaBottoms": [
+      32,
+      32,
+      32,
+      32
+    ],
+    "sourceSHA256": "15924b0a0834891119a50419c18c859fde3dd1c82f094242746127880314a7af"
+  },
+  {
+    "npc": "Grandpa",
+    "source": "Assets/\u7d20\u6750/Lewis.png",
+    "direction": "Right",
+    "rectsTopLeft": [
+      [
+        0,
+        32,
+        16,
+        32
+      ],
+      [
+        16,
+        32,
+        16,
+        32
+      ],
+      [
+        32,
+        32,
+        16,
+        32
+      ],
+      [
+        48,
+        32,
+        16,
+        32
+      ]
+    ],
+    "frames": 4,
+    "distinctFrames": 4,
+    "alphaBottoms": [
+      32,
+      32,
+      32,
+      32
+    ],
+    "sourceSHA256": "15924b0a0834891119a50419c18c859fde3dd1c82f094242746127880314a7af"
+  },
+  {
+    "npc": "Grandpa",
+    "source": "Assets/\u7d20\u6750/Lewis.png",
+    "direction": "Up",
+    "rectsTopLeft": [
+      [
+        0,
+        64,
+        16,
+        32
+      ],
+      [
+        16,
+        64,
+        16,
+        32
+      ],
+      [
+        32,
+        64,
+        16,
+        32
+      ],
+      [
+        48,
+        64,
+        16,
+        32
+      ]
+    ],
+    "frames": 4,
+    "distinctFrames": 4,
+    "alphaBottoms": [
+      32,
+      32,
+      32,
+      32
+    ],
+    "sourceSHA256": "15924b0a0834891119a50419c18c859fde3dd1c82f094242746127880314a7af"
+  },
+  {
+    "npc": "Grandpa",
+    "source": "Assets/\u7d20\u6750/Lewis.png",
+    "direction": "Left",
+    "rectsTopLeft": [
+      [
+        0,
+        96,
+        16,
+        32
+      ],
+      [
+        16,
+        96,
+        16,
+        32
+      ],
+      [
+        32,
+        96,
+        16,
+        32
+      ],
+      [
+        48,
+        96,
+        16,
+        32
+      ]
+    ],
+    "frames": 4,
+    "distinctFrames": 4,
+    "alphaBottoms": [
+      32,
+      32,
+      32,
+      32
+    ],
+    "sourceSHA256": "15924b0a0834891119a50419c18c859fde3dd1c82f094242746127880314a7af"
+  },
+  {
+    "npc": "Grandma",
+    "source": "Assets/\u7d20\u6750/Marnie.png",
+    "direction": "Down",
+    "rectsTopLeft": [
+      [
+        0,
+        0,
+        16,
+        32
+      ],
+      [
+        16,
+        0,
+        16,
+        32
+      ],
+      [
+        32,
+        0,
+        16,
+        32
+      ],
+      [
+        48,
+        0,
+        16,
+        32
+      ]
+    ],
+    "frames": 4,
+    "distinctFrames": 4,
+    "alphaBottoms": [
+      32,
+      32,
+      32,
+      32
+    ],
+    "sourceSHA256": "4409cacdf02ea325e87262075a1f4c57c6a1eead463a1cf13260499fb17f9116"
+  },
+  {
+    "npc": "Grandma",
+    "source": "Assets/\u7d20\u6750/Marnie.png",
+    "direction": "Right",
+    "rectsTopLeft": [
+      [
+        0,
+        32,
+        16,
+        32
+      ],
+      [
+        16,
+        32,
+        16,
+        32
+      ],
+      [
+        32,
+        32,
+        16,
+        32
+      ],
+      [
+        48,
+        32,
+        16,
+        32
+      ]
+    ],
+    "frames": 4,
+    "distinctFrames": 3,
+    "alphaBottoms": [
+      32,
+      32,
+      32,
+      32
+    ],
+    "sourceSHA256": "4409cacdf02ea325e87262075a1f4c57c6a1eead463a1cf13260499fb17f9116"
+  },
+  {
+    "npc": "Grandma",
+    "source": "Assets/\u7d20\u6750/Marnie.png",
+    "direction": "Up",
+    "rectsTopLeft": [
+      [
+        0,
+        64,
+        16,
+        32
+      ],
+      [
+        16,
+        64,
+        16,
+        32
+      ],
+      [
+        32,
+        64,
+        16,
+        32
+      ],
+      [
+        48,
+        64,
+        16,
+        32
+      ]
+    ],
+    "frames": 4,
+    "distinctFrames": 4,
+    "alphaBottoms": [
+      32,
+      32,
+      32,
+      32
+    ],
+    "sourceSHA256": "4409cacdf02ea325e87262075a1f4c57c6a1eead463a1cf13260499fb17f9116"
+  },
+  {
+    "npc": "Grandma",
+    "source": "Assets/\u7d20\u6750/Marnie.png",
+    "direction": "Left",
+    "rectsTopLeft": [
+      [
+        0,
+        96,
+        16,
+        32
+      ],
+      [
+        16,
+        96,
+        16,
+        32
+      ],
+      [
+        32,
+        96,
+        16,
+        32
+      ],
+      [
+        48,
+        96,
+        16,
+        32
+      ]
+    ],
+    "frames": 4,
+    "distinctFrames": 3,
+    "alphaBottoms": [
+      32,
+      32,
+      32,
+      32
+    ],
+    "sourceSHA256": "4409cacdf02ea325e87262075a1f4c57c6a1eead463a1cf13260499fb17f9116"
+  },
+  {
+    "npc": "GranddaughterA",
+    "source": "Assets/\u7d20\u6750/Jas.png",
+    "direction": "Down",
+    "rectsTopLeft": [
+      [
+        0,
+        0,
+        16,
+        32
+      ],
+      [
+        16,
+        0,
+        16,
+        32
+      ],
+      [
+        32,
+        0,
+        16,
+        32
+      ],
+      [
+        48,
+        0,
+        16,
+        32
+      ]
+    ],
+    "frames": 4,
+    "distinctFrames": 3,
+    "alphaBottoms": [
+      32,
+      32,
+      32,
+      32
+    ],
+    "sourceSHA256": "0bafdfa960cbb90a50c2fad04461a54a03b8e70a1c3598c0c1e362849aaf62d9"
+  },
+  {
+    "npc": "GranddaughterA",
+    "source": "Assets/\u7d20\u6750/Jas.png",
+    "direction": "Right",
+    "rectsTopLeft": [
+      [
+        0,
+        32,
+        16,
+        32
+      ],
+      [
+        16,
+        32,
+        16,
+        32
+      ],
+      [
+        32,
+        32,
+        16,
+        32
+      ],
+      [
+        48,
+        32,
+        16,
+        32
+      ]
+    ],
+    "frames": 4,
+    "distinctFrames": 4,
+    "alphaBottoms": [
+      32,
+      32,
+      32,
+      32
+    ],
+    "sourceSHA256": "0bafdfa960cbb90a50c2fad04461a54a03b8e70a1c3598c0c1e362849aaf62d9"
+  },
+  {
+    "npc": "GranddaughterA",
+    "source": "Assets/\u7d20\u6750/Jas.png",
+    "direction": "Up",
+    "rectsTopLeft": [
+      [
+        0,
+        64,
+        16,
+        32
+      ],
+      [
+        16,
+        64,
+        16,
+        32
+      ],
+      [
+        32,
+        64,
+        16,
+        32
+      ],
+      [
+        48,
+        64,
+        16,
+        32
+      ]
+    ],
+    "frames": 4,
+    "distinctFrames": 3,
+    "alphaBottoms": [
+      32,
+      32,
+      32,
+      32
+    ],
+    "sourceSHA256": "0bafdfa960cbb90a50c2fad04461a54a03b8e70a1c3598c0c1e362849aaf62d9"
+  },
+  {
+    "npc": "GranddaughterA",
+    "source": "Assets/\u7d20\u6750/Jas.png",
+    "direction": "Left",
+    "rectsTopLeft": [
+      [
+        0,
+        96,
+        16,
+        32
+      ],
+      [
+        16,
+        96,
+        16,
+        32
+      ],
+      [
+        32,
+        96,
+        16,
+        32
+      ],
+      [
+        48,
+        96,
+        16,
+        32
+      ]
+    ],
+    "frames": 4,
+    "distinctFrames": 4,
+    "alphaBottoms": [
+      32,
+      32,
+      32,
+      32
+    ],
+    "sourceSHA256": "0bafdfa960cbb90a50c2fad04461a54a03b8e70a1c3598c0c1e362849aaf62d9"
+  },
+  {
+    "npc": "GranddaughterB",
+    "source": "Assets/\u7d20\u6750/Jas.png",
+    "direction": "Down",
+    "rectsTopLeft": [
+      [
+        192,
+        0,
+        16,
+        32
+      ],
+      [
+        208,
+        0,
+        16,
+        32
+      ],
+      [
+        224,
+        0,
+        16,
+        32
+      ],
+      [
+        240,
+        0,
+        16,
+        32
+      ]
+    ],
+    "frames": 4,
+    "distinctFrames": 3,
+    "alphaBottoms": [
+      32,
+      32,
+      32,
+      32
+    ],
+    "sourceSHA256": "0bafdfa960cbb90a50c2fad04461a54a03b8e70a1c3598c0c1e362849aaf62d9"
+  },
+  {
+    "npc": "GranddaughterB",
+    "source": "Assets/\u7d20\u6750/Jas.png",
+    "direction": "Right",
+    "rectsTopLeft": [
+      [
+        192,
+        32,
+        16,
+        32
+      ],
+      [
+        208,
+        32,
+        16,
+        32
+      ],
+      [
+        224,
+        32,
+        16,
+        32
+      ],
+      [
+        240,
+        32,
+        16,
+        32
+      ]
+    ],
+    "frames": 4,
+    "distinctFrames": 3,
+    "alphaBottoms": [
+      32,
+      32,
+      32,
+      32
+    ],
+    "sourceSHA256": "0bafdfa960cbb90a50c2fad04461a54a03b8e70a1c3598c0c1e362849aaf62d9"
+  },
+  {
+    "npc": "GranddaughterB",
+    "source": "Assets/\u7d20\u6750/Jas.png",
+    "direction": "Up",
+    "rectsTopLeft": [
+      [
+        192,
+        64,
+        16,
+        32
+      ],
+      [
+        208,
+        64,
+        16,
+        32
+      ],
+      [
+        224,
+        64,
+        16,
+        32
+      ],
+      [
+        240,
+        64,
+        16,
+        32
+      ]
+    ],
+    "frames": 4,
+    "distinctFrames": 3,
+    "alphaBottoms": [
+      32,
+      32,
+      32,
+      32
+    ],
+    "sourceSHA256": "0bafdfa960cbb90a50c2fad04461a54a03b8e70a1c3598c0c1e362849aaf62d9"
+  },
+  {
+    "npc": "GranddaughterB",
+    "source": "Assets/\u7d20\u6750/Jas.png",
+    "direction": "Left",
+    "rectsTopLeft": [
+      [
+        192,
+        96,
+        16,
+        32
+      ],
+      [
+        208,
+        96,
+        16,
+        32
+      ],
+      [
+        224,
+        96,
+        16,
+        32
+      ],
+      [
+        240,
+        96,
+        16,
+        32
+      ]
+    ],
+    "frames": 4,
+    "distinctFrames": 3,
+    "alphaBottoms": [
+      32,
+      32,
+      32,
+      32
+    ],
+    "sourceSHA256": "0bafdfa960cbb90a50c2fad04461a54a03b8e70a1c3598c0c1e362849aaf62d9"
+  }
+]

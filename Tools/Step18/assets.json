@@ -1,0 +1,242 @@
+[
+  {
+    "id": "stone_path",
+    "title": "Stone Slabs",
+    "source": "Assets/\u7d20\u6750/Walls & Floors.png",
+    "rect": [
+      192,
+      640,
+      16,
+      16
+    ],
+    "footprint": [
+      1,
+      1
+    ],
+    "kind": 0,
+    "price": 5,
+    "wood": 1,
+    "stone": 1,
+    "scene": "Farm"
+  },
+  {
+    "id": "wood_path",
+    "title": "Wood Planks",
+    "source": "Assets/\u7d20\u6750/Walls & Floors.png",
+    "rect": [
+      16,
+      432,
+      16,
+      16
+    ],
+    "footprint": [
+      1,
+      1
+    ],
+    "kind": 0,
+    "price": 5,
+    "wood": 1,
+    "stone": 0,
+    "scene": "Farm"
+  },
+  {
+    "id": "wood_fence",
+    "title": "Wooden Fence",
+    "source": "Assets/\u7d20\u6750/Outdoors (Spring).png",
+    "rect": [
+      128,
+      224,
+      16,
+      32
+    ],
+    "footprint": [
+      1,
+      1
+    ],
+    "kind": 1,
+    "price": 10,
+    "wood": 2,
+    "stone": 0,
+    "scene": "Farm"
+  },
+  {
+    "id": "flower_pot",
+    "title": "Flower Pot",
+    "source": "Assets/\u7d20\u6750/Furniture.png",
+    "rect": [
+      0,
+      688,
+      16,
+      32
+    ],
+    "footprint": [
+      1,
+      1
+    ],
+    "kind": 1,
+    "price": 15,
+    "wood": 2,
+    "stone": 1,
+    "scene": "Farm"
+  },
+  {
+    "id": "placed_chest",
+    "title": "Storage Chest",
+    "source": "Assets/\u7d20\u6750/Outdoors (Spring).png",
+    "rect": [
+      192,
+      224,
+      32,
+      32
+    ],
+    "footprint": [
+      1,
+      1
+    ],
+    "kind": 1,
+    "price": 30,
+    "wood": 6,
+    "stone": 1,
+    "scene": "Farm"
+  },
+  {
+    "id": "placed_workbench",
+    "title": "Workbench",
+    "source": "Assets/\u7d20\u6750/Outdoors (Spring).png",
+    "rect": [
+      192,
+      224,
+      32,
+      32
+    ],
+    "footprint": [
+      2,
+      1
+    ],
+    "kind": 1,
+    "price": 40,
+    "wood": 8,
+    "stone": 2,
+    "scene": "Farm"
+  },
+  {
+    "id": "wood_table",
+    "title": "Wood Table",
+    "source": "Assets/\u7d20\u6750/Furniture.png",
+    "rect": [
+      0,
+      576,
+      32,
+      32
+    ],
+    "footprint": [
+      2,
+      1
+    ],
+    "kind": 1,
+    "price": 30,
+    "wood": 4,
+    "stone": 0,
+    "scene": "Farmhouse"
+  },
+  {
+    "id": "wood_chair",
+    "title": "Wood Chair",
+    "source": "Assets/\u7d20\u6750/Furniture.png",
+    "rect": [
+      0,
+      0,
+      16,
+      32
+    ],
+    "footprint": [
+      1,
+      1
+    ],
+    "kind": 1,
+    "price": 10,
+    "wood": 2,
+    "stone": 0,
+    "scene": "Farmhouse"
+  },
+  {
+    "id": "sofa",
+    "title": "Blue Sofa",
+    "source": "Assets/\u7d20\u6750/Furniture.png",
+    "rect": [
+      0,
+      208,
+      48,
+      32
+    ],
+    "footprint": [
+      3,
+      1
+    ],
+    "kind": 1,
+    "price": 40,
+    "wood": 6,
+    "stone": 0,
+    "scene": "Farmhouse"
+  },
+  {
+    "id": "bookshelf",
+    "title": "Bookcase",
+    "source": "Assets/\u7d20\u6750/Furniture.png",
+    "rect": [
+      80,
+      640,
+      32,
+      48
+    ],
+    "footprint": [
+      2,
+      1
+    ],
+    "kind": 1,
+    "price": 35,
+    "wood": 5,
+    "stone": 0,
+    "scene": "Farmhouse"
+  },
+  {
+    "id": "rug",
+    "title": "Green Rug",
+    "source": "Assets/\u7d20\u6750/Furniture.png",
+    "rect": [
+      0,
+      1392,
+      64,
+      48
+    ],
+    "footprint": [
+      4,
+      3
+    ],
+    "kind": 0,
+    "price": 20,
+    "wood": 2,
+    "stone": 0,
+    "scene": "Farmhouse"
+  },
+  {
+    "id": "indoor_plant",
+    "title": "House Plant",
+    "source": "Assets/\u7d20\u6750/Furniture.png",
+    "rect": [
+      0,
+      688,
+      16,
+      32
+    ],
+    "footprint": [
+      1,
+      1
+    ],
+    "kind": 1,
+    "price": 15,
+    "wood": 2,
+    "stone": 1,
+    "scene": "Farmhouse"
+  }
+]

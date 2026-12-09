@@ -1,0 +1,13 @@
+PASS
+FIXTURE: player positioning, isolated enemy targets and fixed seed, replenished HP between isolated attack samples; shop Buy uses original transaction API. Tool/sword left clicks, entrance/stairs E, F5/F9 use real Input System. Not human play.
+PASS 65 items /6 rooms /4 NPC /4 animals /no duplicate player
+PASS Non Development
+PASS F9 completes
+PASS Cross process floor5 HP75 changes retained
+PASS F9 completes
+PASS Repeat load no duplicate enemies or position drift
+PASS Fifth floor E completes and returns
+PASS F9 completes
+PASS Death returns home with inventory/coins and healed HP
+PASS Real E farm mine entry /single player
+PASS Real entrance E returns farm

@@ -1,0 +1,28 @@
+PASS
+FIXTURE: player positioning, isolated enemy targets and fixed seed, replenished HP between isolated attack samples; shop Buy uses original transaction API. Tool/sword left clicks, entrance/stairs E, F5/F9 use real Input System. Not human play.
+PASS 65 items /6 rooms /4 NPC /4 animals /no duplicate player
+PASS Non Development
+PASS Official shop buys sword and pickaxe
+PASS Real E farm mine entry /single player
+PASS Actual pickaxe animation contact destroys once
+PASS World drops use original pickup bag
+PASS Real stairs E advances floor 2
+PASS Real stairs E advances floor 3
+PASS Real stairs E advances floor 4
+PASS Real stairs E advances floor 5
+PASS Three actual enemy types in deep floor
+PASS Enemy FSM activates type 0
+PASS Directional sword animation kills once type 0
+PASS Enemy FSM activates type 1
+PASS Directional sword animation kills once type 1
+PASS Enemy FSM activates type 2
+PASS Directional sword animation kills once type 2
+PASS Four directional sword animations exercised
+PASS Invulnerability blocks immediate duplicate damage
+PASS Mine F5 saves current run
+PASS F9 completes
+PASS Unpicked drops restore once
+PASS HP and changes exact on F9
+PASS Real entrance E returns farm
+PASS F9 completes
+PASS Return then F9 restores same run

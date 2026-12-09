@@ -1,0 +1,173 @@
+# Step17 A native Play verification
+
+Synthetic Input System/uGUI and physics; staging/tools/temporary targets are explicit fixtures, not human play.
+
+- PASS: New four-direction Walk 0
+- PASS: New Idle retains facing 0
+- PASS: New action locks position/facing 0/0
+- PASS: New valid hit once 0/0
+- PASS: New action ends/unlocks 0/0
+- PASS: No target/invalid farm gives no success sound 0/0
+- PASS: New action locks position/facing 1/0
+- PASS: New valid hit once 1/0
+- PASS: New action ends/unlocks 1/0
+- PASS: No target/invalid farm gives no success sound 1/0
+- PASS: New action locks position/facing 2/0
+- PASS: New valid hit once 2/0
+- PASS: New action ends/unlocks 2/0
+- PASS: No target/invalid farm gives no success sound 2/0
+- PASS: New action locks position/facing 3/0
+- PASS: New valid hit once 3/0
+- PASS: New action ends/unlocks 3/0
+- PASS: No target/invalid farm gives no success sound 3/0
+- PASS: New four-direction Walk 1
+- PASS: New Idle retains facing 1
+- PASS: New action locks position/facing 0/1
+- PASS: New valid hit once 0/1
+- PASS: New action ends/unlocks 0/1
+- PASS: No target/invalid farm gives no success sound 0/1
+- PASS: New action locks position/facing 1/1
+- PASS: New valid hit once 1/1
+- PASS: New action ends/unlocks 1/1
+- PASS: No target/invalid farm gives no success sound 1/1
+- PASS: New action locks position/facing 2/1
+- PASS: New valid hit once 2/1
+- PASS: New action ends/unlocks 2/1
+- PASS: No target/invalid farm gives no success sound 2/1
+- PASS: New action locks position/facing 3/1
+- PASS: New valid hit once 3/1
+- PASS: New action ends/unlocks 3/1
+- PASS: No target/invalid farm gives no success sound 3/1
+- PASS: New four-direction Walk 2
+- PASS: New Idle retains facing 2
+- PASS: New action locks position/facing 0/2
+- PASS: New valid hit once 0/2
+- PASS: New action ends/unlocks 0/2
+- PASS: No target/invalid farm gives no success sound 0/2
+- PASS: New action locks position/facing 1/2
+- PASS: New valid hit once 1/2
+- PASS: New action ends/unlocks 1/2
+- PASS: No target/invalid farm gives no success sound 1/2
+- PASS: New action locks position/facing 2/2
+- PASS: New valid hit once 2/2
+- PASS: New action ends/unlocks 2/2
+- PASS: No target/invalid farm gives no success sound 2/2
+- PASS: New action locks position/facing 3/2
+- PASS: New valid hit once 3/2
+- PASS: New action ends/unlocks 3/2
+- PASS: No target/invalid farm gives no success sound 3/2
+- PASS: New four-direction Walk 3
+- PASS: New Idle retains facing 3
+- PASS: New action locks position/facing 0/3
+- PASS: New valid hit once 0/3
+- PASS: New action ends/unlocks 0/3
+- PASS: No target/invalid farm gives no success sound 0/3
+- PASS: New action locks position/facing 1/3
+- PASS: New valid hit once 1/3
+- PASS: New action ends/unlocks 1/3
+- PASS: No target/invalid farm gives no success sound 1/3
+- PASS: New action locks position/facing 2/3
+- PASS: New valid hit once 2/3
+- PASS: New action ends/unlocks 2/3
+- PASS: No target/invalid farm gives no success sound 2/3
+- PASS: New action locks position/facing 3/3
+- PASS: New valid hit once 3/3
+- PASS: New action ends/unlocks 3/3
+- PASS: No target/invalid farm gives no success sound 3/3
+- PASS: Production clip uses only Step17 frames Idle_Down
+- PASS: Production clip uses only Step17 frames Walk_Down
+- PASS: Production clip uses only Step17 frames Axe_Down
+- PASS: Production clip uses only Step17 frames Pickaxe_Down
+- PASS: Production clip uses only Step17 frames Hoe_Down
+- PASS: Production clip uses only Step17 frames WateringCan_Down
+- PASS: Production clip uses only Step17 frames Casting_Down
+- PASS: Production clip uses only Step17 frames Waiting_Down
+- PASS: Production clip uses only Step17 frames Reeling_Down
+- PASS: Production clip uses only Step17 frames Catch_Down
+- PASS: Production clip uses only Step17 frames Idle_Right
+- PASS: Production clip uses only Step17 frames Walk_Right
+- PASS: Production clip uses only Step17 frames Axe_Right
+- PASS: Production clip uses only Step17 frames Pickaxe_Right
+- PASS: Production clip uses only Step17 frames Hoe_Right
+- PASS: Production clip uses only Step17 frames WateringCan_Right
+- PASS: Production clip uses only Step17 frames Casting_Right
+- PASS: Production clip uses only Step17 frames Waiting_Right
+- PASS: Production clip uses only Step17 frames Reeling_Right
+- PASS: Production clip uses only Step17 frames Catch_Right
+- PASS: Production clip uses only Step17 frames Idle_Up
+- PASS: Production clip uses only Step17 frames Walk_Up
+- PASS: Production clip uses only Step17 frames Axe_Up
+- PASS: Production clip uses only Step17 frames Pickaxe_Up
+- PASS: Production clip uses only Step17 frames Hoe_Up
+- PASS: Production clip uses only Step17 frames WateringCan_Up
+- PASS: Production clip uses only Step17 frames Casting_Up
+- PASS: Production clip uses only Step17 frames Waiting_Up
+- PASS: Production clip uses only Step17 frames Reeling_Up
+- PASS: Production clip uses only Step17 frames Catch_Up
+- PASS: Production clip uses only Step17 frames Idle_Left
+- PASS: Production clip uses only Step17 frames Walk_Left
+- PASS: Production clip uses only Step17 frames Axe_Left
+- PASS: Production clip uses only Step17 frames Pickaxe_Left
+- PASS: Production clip uses only Step17 frames Hoe_Left
+- PASS: Production clip uses only Step17 frames WateringCan_Left
+- PASS: Production clip uses only Step17 frames Casting_Left
+- PASS: Production clip uses only Step17 frames Waiting_Left
+- PASS: Production clip uses only Step17 frames Reeling_Left
+- PASS: Production clip uses only Step17 frames Catch_Left
+
+Fishing stage pictures below are Animator-only fixtures, before fishing gameplay is attached.
+
+- PASS: Native fishing-stage pose Casting/0
+- PASS: Native fishing-stage pose Waiting/0
+- PASS: Native fishing-stage pose Reeling/0
+- PASS: Native fishing-stage pose Catch/0
+- PASS: Native fishing-stage pose Casting/1
+- PASS: Native fishing-stage pose Waiting/1
+- PASS: Native fishing-stage pose Reeling/1
+- PASS: Native fishing-stage pose Catch/1
+- PASS: Native fishing-stage pose Casting/2
+- PASS: Native fishing-stage pose Waiting/2
+- PASS: Native fishing-stage pose Reeling/2
+- PASS: Native fishing-stage pose Catch/2
+- PASS: Native fishing-stage pose Casting/3
+- PASS: Native fishing-stage pose Waiting/3
+- PASS: Native fishing-stage pose Reeling/3
+- PASS: Native fishing-stage pose Catch/3
+- PASS: Original resource HP decrements once with new clip Oak
+- PASS: Original resource HP decrements once with new clip Stone
+
+## Fishing native configuration / pure API
+
+- PASS: Original unique player/4NPC/58resource/2chest/2canvas/1EventSystem
+- PASS: 31 legal items preserve original21 and add exactly9fish +rod
+- PASS: Enum ordinal0-4 unchanged; rod5/max1; fishmax99
+- PASS: Single fishing FSM/UI/water and existing two AudioSources
+- PASS: Explicit shared input/audio/save wiring +transient blocked inputs
+- PASS: Nine complete profiles,6sea/3fresh,positive weights/durations
+- PASS: Original16 shop entries retain order; rod buy100 and all9 sell
+- PASS: Deterministic5000 weighted draws cover correct region only Sea
+- PASS: Deterministic5000 weighted draws cover correct region only Freshwater
+- PASS: Repeat Setup preserves unsaved weight/volume/UI/IDs/three interiors
+- PASS: Native real tiles/solids yield reachable casting shores Sea
+- PASS: Native real tiles/solids yield reachable casting shores Freshwater
+- PASS: Inland farm rejects all four casting directions
+
+## Final production import and contact timing
+
+- PASS: Exactly176 production frames have Point/noMips/uncompressed/180PPU/640canvas/footPivot320,160
+- PASS: Axe_Down exact single contact frame2 /0.4s end
+- PASS: Axe_Right exact single contact frame3 /0.4s end
+- PASS: Axe_Up exact single contact frame3 /0.4s end
+- PASS: Axe_Left exact single contact frame3 /0.4s end
+- PASS: Pickaxe_Down exact single contact frame2 /0.4s end
+- PASS: Pickaxe_Right exact single contact frame3 /0.4s end
+- PASS: Pickaxe_Up exact single contact frame3 /0.4s end
+- PASS: Pickaxe_Left exact single contact frame3 /0.4s end
+- PASS: Hoe_Down exact single contact frame2 /0.4s end
+- PASS: Hoe_Right exact single contact frame3 /0.4s end
+- PASS: Hoe_Up exact single contact frame3 /0.4s end
+- PASS: Hoe_Left exact single contact frame3 /0.4s end
+- PASS: WateringCan_Down exact single contact frame2 /0.4s end
+- PASS: WateringCan_Right exact single contact frame2 /0.4s end
+- PASS: WateringCan_Up exact single contact frame2 /0.4s end
+- PASS: WateringCan_Left exact single contact frame2 /0.4s end

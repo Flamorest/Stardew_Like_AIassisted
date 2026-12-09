@@ -1,0 +1,652 @@
+{
+  "sheets": [
+    {
+      "file": "Outdoors (Spring).png",
+      "ppu": 16,
+      "slices": [
+        {
+          "name": "Grass",
+          "x": 0,
+          "y": 112,
+          "w": 16,
+          "h": 16,
+          "use": "基础草地",
+          "pivotX": 0.5,
+          "pivotY": 0.5
+        },
+        {
+          "name": "GrassVariant",
+          "x": 0,
+          "y": 208,
+          "w": 16,
+          "h": 16,
+          "use": "稀疏草地变化",
+          "pivotX": 0.5,
+          "pivotY": 0.5
+        },
+        {
+          "name": "PathNW",
+          "x": 0,
+          "y": 128,
+          "w": 16,
+          "h": 16,
+          "use": "路边左上",
+          "pivotX": 0.5,
+          "pivotY": 0.5
+        },
+        {
+          "name": "PathN",
+          "x": 16,
+          "y": 128,
+          "w": 16,
+          "h": 16,
+          "use": "路边上",
+          "pivotX": 0.5,
+          "pivotY": 0.5
+        },
+        {
+          "name": "PathNE",
+          "x": 32,
+          "y": 128,
+          "w": 16,
+          "h": 16,
+          "use": "路边右上",
+          "pivotX": 0.5,
+          "pivotY": 0.5
+        },
+        {
+          "name": "PathW",
+          "x": 0,
+          "y": 144,
+          "w": 16,
+          "h": 16,
+          "use": "路边左",
+          "pivotX": 0.5,
+          "pivotY": 0.5
+        },
+        {
+          "name": "Path",
+          "x": 16,
+          "y": 144,
+          "w": 16,
+          "h": 16,
+          "use": "道路/留白土地区",
+          "pivotX": 0.5,
+          "pivotY": 0.5
+        },
+        {
+          "name": "PathE",
+          "x": 32,
+          "y": 144,
+          "w": 16,
+          "h": 16,
+          "use": "路边右",
+          "pivotX": 0.5,
+          "pivotY": 0.5
+        },
+        {
+          "name": "PathSW",
+          "x": 0,
+          "y": 160,
+          "w": 16,
+          "h": 16,
+          "use": "路边左下",
+          "pivotX": 0.5,
+          "pivotY": 0.5
+        },
+        {
+          "name": "PathS",
+          "x": 16,
+          "y": 160,
+          "w": 16,
+          "h": 16,
+          "use": "路边下",
+          "pivotX": 0.5,
+          "pivotY": 0.5
+        },
+        {
+          "name": "PathSE",
+          "x": 32,
+          "y": 160,
+          "w": 16,
+          "h": 16,
+          "use": "路边右下",
+          "pivotX": 0.5,
+          "pivotY": 0.5
+        },
+        {
+          "name": "WoodSign",
+          "x": 144,
+          "y": 256,
+          "w": 32,
+          "h": 32,
+          "use": "可删除告示牌",
+          "pivotX": 0.5,
+          "pivotY": 0.125
+        },
+        {
+          "name": "Crate",
+          "x": 192,
+          "y": 224,
+          "w": 32,
+          "h": 32,
+          "use": "农场箱子",
+          "pivotX": 0.5,
+          "pivotY": 0.125
+        },
+        {
+          "name": "Fence",
+          "x": 128,
+          "y": 224,
+          "w": 16,
+          "h": 32,
+          "use": "木栅栏",
+          "pivotX": 0.5,
+          "pivotY": 0.125
+        }
+      ]
+    },
+    {
+      "file": "Beach (Spring).png",
+      "ppu": 16,
+      "slices": [
+        {
+          "name": "Sand",
+          "x": 112,
+          "y": 16,
+          "w": 16,
+          "h": 16,
+          "use": "沙地",
+          "pivotX": 0.5,
+          "pivotY": 0.5
+        },
+        {
+          "name": "SandSpeckles",
+          "x": 112,
+          "y": 16,
+          "w": 16,
+          "h": 16,
+          "use": "稀疏沙地变化",
+          "pivotX": 0.5,
+          "pivotY": 0.5
+        },
+        {
+          "name": "Sea",
+          "x": 0,
+          "y": 0,
+          "w": 16,
+          "h": 16,
+          "use": "海水",
+          "pivotX": 0.5,
+          "pivotY": 0.5
+        },
+        {
+          "name": "Surf",
+          "x": 96,
+          "y": 128,
+          "w": 16,
+          "h": 16,
+          "use": "沙滩到水线；旋转适配岸线",
+          "pivotX": 0.5,
+          "pivotY": 0.5
+        },
+        {
+          "name": "Board",
+          "x": 128,
+          "y": 272,
+          "w": 16,
+          "h": 16,
+          "use": "码头木板",
+          "pivotX": 0.5,
+          "pivotY": 0.5
+        },
+        {
+          "name": "BeachHome",
+          "x": 0,
+          "y": 192,
+          "w": 80,
+          "h": 112,
+          "use": "海边家庭住宅",
+          "pivotX": 0.5,
+          "pivotY": 0.035714286
+        },
+        {
+          "name": "FishShop",
+          "x": 0,
+          "y": 336,
+          "w": 160,
+          "h": 160,
+          "use": "鱼店完整外观",
+          "pivotX": 0.5,
+          "pivotY": 0.025
+        },
+        {
+          "name": "BeachRock",
+          "x": 192,
+          "y": 160,
+          "w": 48,
+          "h": 48,
+          "use": "海滩礁石",
+          "pivotX": 0.5,
+          "pivotY": 0.125
+        },
+        {
+          "name": "ShallowSea",
+          "x": 80,
+          "y": 80,
+          "w": 16,
+          "h": 16,
+          "use": "一格近岸浅海",
+          "pivotX": 0.5,
+          "pivotY": 0.5
+        }
+      ]
+    },
+    {
+      "file": "Pelican Town (Spring).png",
+      "ppu": 16,
+      "slices": [
+        {
+          "name": "Farmhouse",
+          "x": 0,
+          "y": 0,
+          "w": 128,
+          "h": 144,
+          "use": "农舍完整外观",
+          "pivotX": 0.5,
+          "pivotY": 0.027777778
+        }
+      ]
+    },
+    {
+      "file": "Trees.png",
+      "ppu": 16,
+      "slices": [
+        {
+          "name": "Oak",
+          "x": 0,
+          "y": 0,
+          "w": 48,
+          "h": 96,
+          "use": "春季阔叶树",
+          "pivotX": 0.5,
+          "pivotY": 0.125
+        },
+        {
+          "name": "OakStump",
+          "x": 32,
+          "y": 96,
+          "w": 16,
+          "h": 32,
+          "use": "阔叶树桩",
+          "pivotX": 0.5,
+          "pivotY": 0
+        },
+        {
+          "name": "Pine",
+          "x": 0,
+          "y": 320,
+          "w": 48,
+          "h": 96,
+          "use": "春季松树",
+          "pivotX": 0.5,
+          "pivotY": 0.08333333333333333
+        },
+        {
+          "name": "PineStump",
+          "x": 32,
+          "y": 416,
+          "w": 16,
+          "h": 32,
+          "use": "松树桩",
+          "pivotX": 0.5,
+          "pivotY": 0
+        }
+      ]
+    },
+    {
+      "file": "Mines.png",
+      "ppu": 16,
+      "slices": [
+        {
+          "name": "Stone",
+          "x": 32,
+          "y": 16,
+          "w": 16,
+          "h": 16,
+          "use": "普通石头",
+          "pivotX": 0.5,
+          "pivotY": 0.125
+        },
+        {
+          "name": "Ore",
+          "x": 0,
+          "y": 0,
+          "w": 16,
+          "h": 16,
+          "use": "浅蓝矿石",
+          "pivotX": 0.5,
+          "pivotY": 0.125
+        }
+      ]
+    },
+    {
+      "file": "Bushes.png",
+      "ppu": 16,
+      "slices": [
+        {
+          "name": "Bush",
+          "x": 0,
+          "y": 96,
+          "w": 32,
+          "h": 32,
+          "use": "春季灌木",
+          "pivotX": 0.5,
+          "pivotY": 0.125
+        }
+      ]
+    },
+    {
+      "file": "Grass.png",
+      "ppu": 16,
+      "slices": [
+        {
+          "name": "Weed",
+          "x": 0,
+          "y": 0,
+          "w": 16,
+          "h": 20,
+          "use": "春季杂草",
+          "pivotX": 0.5,
+          "pivotY": 0.1
+        }
+      ]
+    },
+    {
+      "file": "Rival.png",
+      "ppu": 64,
+      "slices": [
+        {
+          "name": "Player_Down_0",
+          "x": 0,
+          "y": 0,
+          "w": 64,
+          "h": 128,
+          "use": "金发玩家 Down 动作帧 0",
+          "pivotX": 0.5,
+          "pivotY": 0
+        },
+        {
+          "name": "Player_Down_1",
+          "x": 64,
+          "y": 0,
+          "w": 64,
+          "h": 128,
+          "use": "金发玩家 Down 动作帧 1",
+          "pivotX": 0.5,
+          "pivotY": 0
+        },
+        {
+          "name": "Player_Down_2",
+          "x": 128,
+          "y": 0,
+          "w": 64,
+          "h": 128,
+          "use": "金发玩家 Down 动作帧 2",
+          "pivotX": 0.5,
+          "pivotY": 0
+        },
+        {
+          "name": "Player_Down_3",
+          "x": 192,
+          "y": 0,
+          "w": 64,
+          "h": 128,
+          "use": "金发玩家 Down 动作帧 3",
+          "pivotX": 0.5,
+          "pivotY": 0
+        },
+        {
+          "name": "Player_Right_0",
+          "x": 0,
+          "y": 128,
+          "w": 64,
+          "h": 128,
+          "use": "金发玩家 Right 动作帧 0",
+          "pivotX": 0.5,
+          "pivotY": 0
+        },
+        {
+          "name": "Player_Right_1",
+          "x": 64,
+          "y": 128,
+          "w": 64,
+          "h": 128,
+          "use": "金发玩家 Right 动作帧 1",
+          "pivotX": 0.5,
+          "pivotY": 0
+        },
+        {
+          "name": "Player_Right_2",
+          "x": 128,
+          "y": 128,
+          "w": 64,
+          "h": 128,
+          "use": "金发玩家 Right 动作帧 2",
+          "pivotX": 0.5,
+          "pivotY": 0
+        },
+        {
+          "name": "Player_Right_3",
+          "x": 192,
+          "y": 128,
+          "w": 64,
+          "h": 128,
+          "use": "金发玩家 Right 动作帧 3",
+          "pivotX": 0.5,
+          "pivotY": 0
+        },
+        {
+          "name": "Player_Up_0",
+          "x": 0,
+          "y": 256,
+          "w": 64,
+          "h": 128,
+          "use": "金发玩家 Up 动作帧 0",
+          "pivotX": 0.5,
+          "pivotY": 0
+        },
+        {
+          "name": "Player_Up_1",
+          "x": 64,
+          "y": 256,
+          "w": 64,
+          "h": 128,
+          "use": "金发玩家 Up 动作帧 1",
+          "pivotX": 0.5,
+          "pivotY": 0
+        },
+        {
+          "name": "Player_Up_2",
+          "x": 128,
+          "y": 256,
+          "w": 64,
+          "h": 128,
+          "use": "金发玩家 Up 动作帧 2",
+          "pivotX": 0.5,
+          "pivotY": 0
+        },
+        {
+          "name": "Player_Up_3",
+          "x": 192,
+          "y": 256,
+          "w": 64,
+          "h": 128,
+          "use": "金发玩家 Up 动作帧 3",
+          "pivotX": 0.5,
+          "pivotY": 0
+        },
+        {
+          "name": "Player_Left_0",
+          "x": 0,
+          "y": 384,
+          "w": 64,
+          "h": 128,
+          "use": "金发玩家 Left 动作帧 0",
+          "pivotX": 0.5,
+          "pivotY": 0
+        },
+        {
+          "name": "Player_Left_1",
+          "x": 64,
+          "y": 384,
+          "w": 64,
+          "h": 128,
+          "use": "金发玩家 Left 动作帧 1",
+          "pivotX": 0.5,
+          "pivotY": 0
+        },
+        {
+          "name": "Player_Left_2",
+          "x": 128,
+          "y": 384,
+          "w": 64,
+          "h": 128,
+          "use": "金发玩家 Left 动作帧 2",
+          "pivotX": 0.5,
+          "pivotY": 0
+        },
+        {
+          "name": "Player_Left_3",
+          "x": 192,
+          "y": 384,
+          "w": 64,
+          "h": 128,
+          "use": "金发玩家 Left 动作帧 3",
+          "pivotX": 0.5,
+          "pivotY": 0
+        }
+      ]
+    },
+    {
+      "file": "Lewis.png",
+      "ppu": 16,
+      "slices": [
+        {
+          "name": "Grandpa",
+          "x": 0,
+          "y": 0,
+          "w": 16,
+          "h": 32,
+          "use": "爷爷正面",
+          "pivotX": 0.5,
+          "pivotY": 0
+        }
+      ]
+    },
+    {
+      "file": "Marnie.png",
+      "ppu": 16,
+      "slices": [
+        {
+          "name": "Grandma",
+          "x": 0,
+          "y": 0,
+          "w": 16,
+          "h": 32,
+          "use": "奶奶正面",
+          "pivotX": 0.5,
+          "pivotY": 0
+        }
+      ]
+    },
+    {
+      "file": "Jas.png",
+      "ppu": 16,
+      "slices": [
+        {
+          "name": "GranddaughterA",
+          "x": 0,
+          "y": 0,
+          "w": 16,
+          "h": 32,
+          "use": "孙女 A 紫色蝴蝶结",
+          "pivotX": 0.5,
+          "pivotY": 0
+        },
+        {
+          "name": "GranddaughterB",
+          "x": 192,
+          "y": 0,
+          "w": 16,
+          "h": 32,
+          "use": "孙女 B 蓝帽造型",
+          "pivotX": 0.5,
+          "pivotY": 0
+        }
+      ]
+    },
+    {
+      "file": "Crops.png",
+      "ppu": 16,
+      "slices": [
+        {
+          "name": "Crop_Parsnip",
+          "x": 80,
+          "y": 0,
+          "w": 16,
+          "h": 32,
+          "use": "防风草成熟外观预留",
+          "pivotX": 0.5,
+          "pivotY": 0
+        },
+        {
+          "name": "Crop_Strawberry_Candidate",
+          "x": 96,
+          "y": 576,
+          "w": 16,
+          "h": 32,
+          "use": "红果植株预留；草莓物种待人工确认",
+          "pivotX": 0.5,
+          "pivotY": 0
+        },
+        {
+          "name": "Crop_Blueberry_Candidate",
+          "x": 80,
+          "y": 320,
+          "w": 16,
+          "h": 32,
+          "use": "蓝果植株预留；蓝莓物种待人工确认",
+          "pivotX": 0.5,
+          "pivotY": 0
+        },
+        {
+          "name": "Crop_Pumpkin",
+          "x": 96,
+          "y": 288,
+          "w": 16,
+          "h": 32,
+          "use": "南瓜成熟外观预留",
+          "pivotX": 0.5,
+          "pivotY": 0
+        }
+      ]
+    },
+    {
+      "file": "Forage.png",
+      "ppu": 16,
+      "slices": [
+        {
+          "name": "Item_Example",
+          "x": 0,
+          "y": 0,
+          "w": 16,
+          "h": 16,
+          "use": "物品图标引用示例；语义待 Step01 定义",
+          "pivotX": 0.5,
+          "pivotY": 0.5
+        }
+      ]
+    }
+  ]
+}

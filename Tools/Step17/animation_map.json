@@ -1,0 +1,5670 @@
+{
+  "canvas": [
+    640,
+    640
+  ],
+  "footTopLeft": [
+    320,
+    480
+  ],
+  "ppu": 180,
+  "sheets": [
+    {
+      "action": "Walk",
+      "source": "行走.png",
+      "scale": 1,
+      "standingBodyHeights": [
+        249,
+        252,
+        255,
+        259
+      ]
+    },
+    {
+      "action": "Axe",
+      "source": "斧头.png",
+      "scale": 1.3941018766756033,
+      "standingBodyHeights": [
+        188,
+        188,
+        181,
+        183,
+        185,
+        185,
+        189,
+        188
+      ]
+    },
+    {
+      "action": "Pickaxe",
+      "source": "镐子.png",
+      "scale": 1.3829787234042554,
+      "standingBodyHeights": [
+        189,
+        188,
+        186,
+        188,
+        188,
+        189,
+        183,
+        183
+      ]
+    },
+    {
+      "action": "Hoe",
+      "source": "锄头.png",
+      "scale": 1.3164556962025316,
+      "standingBodyHeights": [
+        199,
+        198,
+        197,
+        199,
+        195,
+        199,
+        187,
+        187
+      ]
+    },
+    {
+      "action": "WateringCan",
+      "source": "水壶.png",
+      "scale": 1.1378555798687089,
+      "standingBodyHeights": [
+        229,
+        229,
+        228,
+        228,
+        234,
+        234,
+        217,
+        217
+      ]
+    },
+    {
+      "action": "Casting",
+      "source": "钓鱼_起钩.png",
+      "scale": 1.4054054054054055,
+      "standingBodyHeights": [
+        179,
+        179,
+        194,
+        197,
+        186,
+        186,
+        183,
+        184
+      ]
+    },
+    {
+      "action": "Waiting",
+      "source": "钓鱼_中.png",
+      "scale": 1.5522388059701493,
+      "standingBodyHeights": [
+        166,
+        166,
+        169,
+        169,
+        175,
+        175,
+        164,
+        164
+      ]
+    },
+    {
+      "action": "Reeling",
+      "source": "钓鱼_拉扯中.png",
+      "scale": 1.4016172506738545,
+      "standingBodyHeights": [
+        180,
+        181,
+        191,
+        192,
+        197,
+        190,
+        175,
+        171
+      ]
+    },
+    {
+      "action": "Catch",
+      "source": "钓鱼_钓起.png",
+      "scale": 1.5116279069767442,
+      "standingBodyHeights": [
+        169,
+        173,
+        173,
+        174,
+        170,
+        176,
+        171,
+        171
+      ]
+    }
+  ],
+  "frames": [
+    {
+      "name": "Walk_Down_0",
+      "source": "Assets/素材/行走.png",
+      "direction": "Down",
+      "index": 0,
+      "crop": [
+        99,
+        60,
+        189,
+        264
+      ],
+      "sourceFoot": [
+        190,
+        321
+      ],
+      "scale": 1,
+      "output": [
+        640,
+        640
+      ],
+      "ppu": 180,
+      "pivot": [
+        0.5,
+        0.25
+      ],
+      "hitFrame": -1,
+      "hitTime": null,
+      "edit": null,
+      "sourceSHA256": "d40e914c3ba3fa68f78be9b4e901628696f56a64973e72477363c36a9953d5ee",
+      "outputSHA256": "2bcb88c2d1c3656d5ec942adc79c628d02a930f5c354f2854e4b07e1ffad5b7e"
+    },
+    {
+      "name": "Walk_Down_1",
+      "source": "Assets/素材/行走.png",
+      "direction": "Down",
+      "index": 1,
+      "crop": [
+        390,
+        58,
+        186,
+        266
+      ],
+      "sourceFoot": [
+        467,
+        321
+      ],
+      "scale": 1,
+      "output": [
+        640,
+        640
+      ],
+      "ppu": 180,
+      "pivot": [
+        0.5,
+        0.25
+      ],
+      "hitFrame": -1,
+      "hitTime": null,
+      "edit": null,
+      "sourceSHA256": "d40e914c3ba3fa68f78be9b4e901628696f56a64973e72477363c36a9953d5ee",
+      "outputSHA256": "370850470e268566cc780e3d99980dcddeb7a61c6c0ea38d6f248be2513ac402"
+    },
+    {
+      "name": "Walk_Down_2",
+      "source": "Assets/素材/行走.png",
+      "direction": "Down",
+      "index": 2,
+      "crop": [
+        681,
+        58,
+        183,
+        266
+      ],
+      "sourceFoot": [
+        766,
+        321
+      ],
+      "scale": 1,
+      "output": [
+        640,
+        640
+      ],
+      "ppu": 180,
+      "pivot": [
+        0.5,
+        0.25
+      ],
+      "hitFrame": -1,
+      "hitTime": null,
+      "edit": null,
+      "sourceSHA256": "d40e914c3ba3fa68f78be9b4e901628696f56a64973e72477363c36a9953d5ee",
+      "outputSHA256": "e34f790d0e64d78843d8e6b112fcc1e7e7b222c115ec7ec613c032bda97e625b"
+    },
+    {
+      "name": "Walk_Down_3",
+      "source": "Assets/素材/行走.png",
+      "direction": "Down",
+      "index": 3,
+      "crop": [
+        970,
+        58,
+        186,
+        266
+      ],
+      "sourceFoot": [
+        1066,
+        321
+      ],
+      "scale": 1,
+      "output": [
+        640,
+        640
+      ],
+      "ppu": 180,
+      "pivot": [
+        0.5,
+        0.25
+      ],
+      "hitFrame": -1,
+      "hitTime": null,
+      "edit": null,
+      "sourceSHA256": "d40e914c3ba3fa68f78be9b4e901628696f56a64973e72477363c36a9953d5ee",
+      "outputSHA256": "cdec733bfe12bb3aef5eef2e962cc350483e70f362f7e246b20420d4492145a2"
+    },
+    {
+      "name": "Walk_Left_0",
+      "source": "Assets/素材/行走.png",
+      "direction": "Left",
+      "index": 0,
+      "crop": [
+        108,
+        344,
+        178,
+        268
+      ],
+      "sourceFoot": [
+        182,
+        609
+      ],
+      "scale": 1,
+      "output": [
+        640,
+        640
+      ],
+      "ppu": 180,
+      "pivot": [
+        0.5,
+        0.25
+      ],
+      "hitFrame": -1,
+      "hitTime": null,
+      "edit": {
+        "approved": "User explicitly approved non-AI existing-pixel closed-leg frames",
+        "cutY": 567,
+        "leftSource": [
+          120,
+          567,
+          62,
+          45
+        ],
+        "leftDeltaX": 18,
+        "rightSource": [
+          182,
+          567,
+          62,
+          45
+        ],
+        "rightDeltaX": -18
+      },
+      "sourceSHA256": "d40e914c3ba3fa68f78be9b4e901628696f56a64973e72477363c36a9953d5ee",
+      "outputSHA256": "bd36306551dd4cc0aa10c02cf6e5e476c0224843cb980e0475fcef16c2056cad"
+    },
+    {
+      "name": "Walk_Left_1",
+      "source": "Assets/素材/行走.png",
+      "direction": "Left",
+      "index": 1,
+      "crop": [
+        397,
+        344,
+        182,
+        268
+      ],
+      "sourceFoot": [
+        475,
+        608
+      ],
+      "scale": 1,
+      "output": [
+        640,
+        640
+      ],
+      "ppu": 180,
+      "pivot": [
+        0.5,
+        0.25
+      ],
+      "hitFrame": -1,
+      "hitTime": null,
+      "edit": null,
+      "sourceSHA256": "d40e914c3ba3fa68f78be9b4e901628696f56a64973e72477363c36a9953d5ee",
+      "outputSHA256": "c916ef9a87e4caecdfae6108d23cab00cb924591e7d65817f41b3af23c470229"
+    },
+    {
+      "name": "Walk_Left_2",
+      "source": "Assets/素材/行走.png",
+      "direction": "Left",
+      "index": 2,
+      "crop": [
+        689,
+        344,
+        182,
+        268
+      ],
+      "sourceFoot": [
+        762,
+        608
+      ],
+      "scale": 1,
+      "output": [
+        640,
+        640
+      ],
+      "ppu": 180,
+      "pivot": [
+        0.5,
+        0.25
+      ],
+      "hitFrame": -1,
+      "hitTime": null,
+      "edit": {
+        "approved": "User explicitly approved non-AI existing-pixel closed-leg frames",
+        "cutY": 566,
+        "leftSource": [
+          703,
+          566,
+          59,
+          46
+        ],
+        "leftDeltaX": 18,
+        "rightSource": [
+          762,
+          566,
+          69,
+          46
+        ],
+        "rightDeltaX": -18
+      },
+      "sourceSHA256": "d40e914c3ba3fa68f78be9b4e901628696f56a64973e72477363c36a9953d5ee",
+      "outputSHA256": "1442c27b0f6d4d7e5863bea59ad63af87e11c8cfa041093341a53ad9d05c13b3"
+    },
+    {
+      "name": "Walk_Left_3",
+      "source": "Assets/素材/行走.png",
+      "direction": "Left",
+      "index": 3,
+      "crop": [
+        989,
+        343,
+        187,
+        269
+      ],
+      "sourceFoot": [
+        1052,
+        608
+      ],
+      "scale": 1,
+      "output": [
+        640,
+        640
+      ],
+      "ppu": 180,
+      "pivot": [
+        0.5,
+        0.25
+      ],
+      "hitFrame": -1,
+      "hitTime": null,
+      "edit": null,
+      "sourceSHA256": "d40e914c3ba3fa68f78be9b4e901628696f56a64973e72477363c36a9953d5ee",
+      "outputSHA256": "5de5673a2b4bf5bd4593fd6f4490a0f01903300d9f1287c444709ece3fd4de07"
+    },
+    {
+      "name": "Walk_Right_0",
+      "source": "Assets/素材/行走.png",
+      "direction": "Right",
+      "index": 0,
+      "crop": [
+        89,
+        631,
+        190,
+        271
+      ],
+      "sourceFoot": [
+        206,
+        899
+      ],
+      "scale": 1,
+      "output": [
+        640,
+        640
+      ],
+      "ppu": 180,
+      "pivot": [
+        0.5,
+        0.25
+      ],
+      "hitFrame": -1,
+      "hitTime": null,
+      "edit": {
+        "approved": "User explicitly approved non-AI existing-pixel closed-leg frames",
+        "cutY": 857,
+        "leftSource": [
+          135,
+          857,
+          71,
+          38
+        ],
+        "leftDeltaX": 18,
+        "rightSource": [
+          206,
+          857,
+          63,
+          45
+        ],
+        "rightDeltaX": -18
+      },
+      "sourceSHA256": "d40e914c3ba3fa68f78be9b4e901628696f56a64973e72477363c36a9953d5ee",
+      "outputSHA256": "761a753818093183b657a723faeccf2949fb763b7229c2714332563efc14393a"
+    },
+    {
+      "name": "Walk_Right_1",
+      "source": "Assets/素材/行走.png",
+      "direction": "Right",
+      "index": 1,
+      "crop": [
+        377,
+        631,
+        191,
+        271
+      ],
+      "sourceFoot": [
+        492,
+        898
+      ],
+      "scale": 1,
+      "output": [
+        640,
+        640
+      ],
+      "ppu": 180,
+      "pivot": [
+        0.5,
+        0.25
+      ],
+      "hitFrame": -1,
+      "hitTime": null,
+      "edit": null,
+      "sourceSHA256": "d40e914c3ba3fa68f78be9b4e901628696f56a64973e72477363c36a9953d5ee",
+      "outputSHA256": "2edcb70662595bc020eff8b27de70d8a372b59e61aa6ebe236ccdf844cff5398"
+    },
+    {
+      "name": "Walk_Right_2",
+      "source": "Assets/素材/行走.png",
+      "direction": "Right",
+      "index": 2,
+      "crop": [
+        667,
+        631,
+        191,
+        271
+      ],
+      "sourceFoot": [
+        774,
+        899
+      ],
+      "scale": 1,
+      "output": [
+        640,
+        640
+      ],
+      "ppu": 180,
+      "pivot": [
+        0.5,
+        0.25
+      ],
+      "hitFrame": -1,
+      "hitTime": null,
+      "edit": {
+        "approved": "User explicitly approved non-AI existing-pixel closed-leg frames",
+        "cutY": 857,
+        "leftSource": [
+          710,
+          857,
+          64,
+          45
+        ],
+        "leftDeltaX": 18,
+        "rightSource": [
+          774,
+          857,
+          66,
+          45
+        ],
+        "rightDeltaX": -18
+      },
+      "sourceSHA256": "d40e914c3ba3fa68f78be9b4e901628696f56a64973e72477363c36a9953d5ee",
+      "outputSHA256": "9b2e3c4e2ed88e542c90febde2a9f0f301f1da4f5dbc9ebde77f165126f0b70e"
+    },
+    {
+      "name": "Walk_Right_3",
+      "source": "Assets/素材/行走.png",
+      "direction": "Right",
+      "index": 3,
+      "crop": [
+        960,
+        631,
+        190,
+        271
+      ],
+      "sourceFoot": [
+        1071,
+        899
+      ],
+      "scale": 1,
+      "output": [
+        640,
+        640
+      ],
+      "ppu": 180,
+      "pivot": [
+        0.5,
+        0.25
+      ],
+      "hitFrame": -1,
+      "hitTime": null,
+      "edit": null,
+      "sourceSHA256": "d40e914c3ba3fa68f78be9b4e901628696f56a64973e72477363c36a9953d5ee",
+      "outputSHA256": "6c1a6276e6323730df3409e7037605bd7a6da8ac3a57104d10f213885de0c6d2"
+    },
+    {
+      "name": "Walk_Up_0",
+      "source": "Assets/素材/行走.png",
+      "direction": "Up",
+      "index": 0,
+      "crop": [
+        91,
+        923,
+        187,
+        276
+      ],
+      "sourceFoot": [
+        188,
+        1196
+      ],
+      "scale": 1,
+      "output": [
+        640,
+        640
+      ],
+      "ppu": 180,
+      "pivot": [
+        0.5,
+        0.25
+      ],
+      "hitFrame": -1,
+      "hitTime": null,
+      "edit": null,
+      "sourceSHA256": "d40e914c3ba3fa68f78be9b4e901628696f56a64973e72477363c36a9953d5ee",
+      "outputSHA256": "59afdc31bd7ff08d95cfcd34102aaa8f5b4b18ec2d2319ca325171891cde5857"
+    },
+    {
+      "name": "Walk_Up_1",
+      "source": "Assets/素材/行走.png",
+      "direction": "Up",
+      "index": 1,
+      "crop": [
+        387,
+        918,
+        191,
+        280
+      ],
+      "sourceFoot": [
+        482,
+        1195
+      ],
+      "scale": 1,
+      "output": [
+        640,
+        640
+      ],
+      "ppu": 180,
+      "pivot": [
+        0.5,
+        0.25
+      ],
+      "hitFrame": -1,
+      "hitTime": null,
+      "edit": null,
+      "sourceSHA256": "d40e914c3ba3fa68f78be9b4e901628696f56a64973e72477363c36a9953d5ee",
+      "outputSHA256": "0ff6acdcc1f17e2cba5f35aa06019a318eda9cb17606dd93d651048e9eed33c4"
+    },
+    {
+      "name": "Walk_Up_2",
+      "source": "Assets/素材/行走.png",
+      "direction": "Up",
+      "index": 2,
+      "crop": [
+        674,
+        918,
+        190,
+        277
+      ],
+      "sourceFoot": [
+        766,
+        1192
+      ],
+      "scale": 1,
+      "output": [
+        640,
+        640
+      ],
+      "ppu": 180,
+      "pivot": [
+        0.5,
+        0.25
+      ],
+      "hitFrame": -1,
+      "hitTime": null,
+      "edit": null,
+      "sourceSHA256": "d40e914c3ba3fa68f78be9b4e901628696f56a64973e72477363c36a9953d5ee",
+      "outputSHA256": "d804d51dfd5af58938737a46786fb1cc0d947bd0608a739eeda0199a7498a556"
+    },
+    {
+      "name": "Walk_Up_3",
+      "source": "Assets/素材/行走.png",
+      "direction": "Up",
+      "index": 3,
+      "crop": [
+        963,
+        918,
+        195,
+        277
+      ],
+      "sourceFoot": [
+        1058,
+        1192
+      ],
+      "scale": 1,
+      "output": [
+        640,
+        640
+      ],
+      "ppu": 180,
+      "pivot": [
+        0.5,
+        0.25
+      ],
+      "hitFrame": -1,
+      "hitTime": null,
+      "edit": null,
+      "sourceSHA256": "d40e914c3ba3fa68f78be9b4e901628696f56a64973e72477363c36a9953d5ee",
+      "outputSHA256": "b03636706fbafd54e96a47818c867d02e4d7ad83407d8da48d4fd8f588f3e11c"
+    },
+    {
+      "name": "Axe_Down_0",
+      "source": "Assets/素材/斧头.png",
+      "direction": "Down",
+      "index": 0,
+      "crop": [
+        56,
+        76,
+        158,
+        203
+      ],
+      "sourceFoot": [
+        158,
+        275
+      ],
+      "scale": 1.3941018766756033,
+      "output": [
+        640,
+        640
+      ],
+      "ppu": 180,
+      "pivot": [
+        0.5,
+        0.25
+      ],
+      "hitFrame": 2,
+      "hitTime": 0.16,
+      "edit": null,
+      "sourceSHA256": "f02650223cc53e0db6b19875865d79804db8375ae84104df388f128047e0f69a",
+      "outputSHA256": "800ee532747d899c04d0488fd4d10f16b50940101fe47deac26f75a53a42a1d4"
+    },
+    {
+      "name": "Axe_Down_1",
+      "source": "Assets/素材/斧头.png",
+      "direction": "Down",
+      "index": 1,
+      "crop": [
+        360,
+        19,
+        128,
+        256
+      ],
+      "sourceFoot": [
+        431,
+        272
+      ],
+      "scale": 1.3941018766756033,
+      "output": [
+        640,
+        640
+      ],
+      "ppu": 180,
+      "pivot": [
+        0.5,
+        0.25
+      ],
+      "hitFrame": 2,
+      "hitTime": 0.16,
+      "edit": null,
+      "sourceSHA256": "f02650223cc53e0db6b19875865d79804db8375ae84104df388f128047e0f69a",
+      "outputSHA256": "d587eaade6472e15f334f73db07a3d75f7f72efbb4932223de758e63159d0700"
+    },
+    {
+      "name": "Axe_Down_2",
+      "source": "Assets/素材/斧头.png",
+      "direction": "Down",
+      "index": 2,
+      "crop": [
+        635,
+        78,
+        126,
+        216
+      ],
+      "sourceFoot": [
+        701,
+        287
+      ],
+      "scale": 1.3941018766756033,
+      "output": [
+        640,
+        640
+      ],
+      "ppu": 180,
+      "pivot": [
+        0.5,
+        0.25
+      ],
+      "hitFrame": 2,
+      "hitTime": 0.16,
+      "edit": null,
+      "sourceSHA256": "f02650223cc53e0db6b19875865d79804db8375ae84104df388f128047e0f69a",
+      "outputSHA256": "0cc7bc732a25c75d6dba381dcf98e4fdd8bf0ef24e92021540736960c48c827c"
+    },
+    {
+      "name": "Axe_Down_3",
+      "source": "Assets/素材/斧头.png",
+      "direction": "Down",
+      "index": 3,
+      "crop": [
+        866,
+        101,
+        175,
+        187
+      ],
+      "sourceFoot": [
+        952,
+        275
+      ],
+      "scale": 1.3941018766756033,
+      "output": [
+        640,
+        640
+      ],
+      "ppu": 180,
+      "pivot": [
+        0.5,
+        0.25
+      ],
+      "hitFrame": 2,
+      "hitTime": 0.16,
+      "edit": null,
+      "sourceSHA256": "f02650223cc53e0db6b19875865d79804db8375ae84104df388f128047e0f69a",
+      "outputSHA256": "5184aeb845f9d8672d4a4fd0f851e840f3bb179e8403918a14e51e4b43adfd01"
+    },
+    {
+      "name": "Axe_Down_4",
+      "source": "Assets/素材/斧头.png",
+      "direction": "Down",
+      "index": 4,
+      "crop": [
+        1189,
+        77,
+        146,
+        202
+      ],
+      "sourceFoot": [
+        1243,
+        275
+      ],
+      "scale": 1.3941018766756033,
+      "output": [
+        640,
+        640
+      ],
+      "ppu": 180,
+      "pivot": [
+        0.5,
+        0.25
+      ],
+      "hitFrame": 2,
+      "hitTime": 0.16,
+      "edit": null,
+      "sourceSHA256": "f02650223cc53e0db6b19875865d79804db8375ae84104df388f128047e0f69a",
+      "outputSHA256": "ae4fa966343de02944d5845d31ae859250f1db4c10eb11b624ff715117671526"
+    },
+    {
+      "name": "Axe_Left_0",
+      "source": "Assets/素材/斧头.png",
+      "direction": "Left",
+      "index": 0,
+      "crop": [
+        53,
+        343,
+        162,
+        196
+      ],
+      "sourceFoot": [
+        157,
+        535
+      ],
+      "scale": 1.3941018766756033,
+      "output": [
+        640,
+        640
+      ],
+      "ppu": 180,
+      "pivot": [
+        0.5,
+        0.25
+      ],
+      "hitFrame": 3,
+      "hitTime": 0.24,
+      "edit": null,
+      "sourceSHA256": "f02650223cc53e0db6b19875865d79804db8375ae84104df388f128047e0f69a",
+      "outputSHA256": "38f2163b87d14be6d23fe792a25dfb775008a616923d4eccdbfb20cf91a82b75"
+    },
+    {
+      "name": "Axe_Left_1",
+      "source": "Assets/素材/斧头.png",
+      "direction": "Left",
+      "index": 1,
+      "crop": [
+        355,
+        273,
+        140,
+        266
+      ],
+      "sourceFoot": [
+        424,
+        535
+      ],
+      "scale": 1.3941018766756033,
+      "output": [
+        640,
+        640
+      ],
+      "ppu": 180,
+      "pivot": [
+        0.5,
+        0.25
+      ],
+      "hitFrame": 3,
+      "hitTime": 0.24,
+      "edit": null,
+      "sourceSHA256": "f02650223cc53e0db6b19875865d79804db8375ae84104df388f128047e0f69a",
+      "outputSHA256": "9f54f2a0370f0048f5d0316394d28f2a9a4e4e3fa4dd15bf055e3611a2bbfbe1"
+    },
+    {
+      "name": "Axe_Left_2",
+      "source": "Assets/素材/斧头.png",
+      "direction": "Left",
+      "index": 2,
+      "crop": [
+        604,
+        343,
+        154,
+        211
+      ],
+      "sourceFoot": [
+        680,
+        532
+      ],
+      "scale": 1.3941018766756033,
+      "output": [
+        640,
+        640
+      ],
+      "ppu": 180,
+      "pivot": [
+        0.5,
+        0.25
+      ],
+      "hitFrame": 3,
+      "hitTime": 0.24,
+      "edit": null,
+      "sourceSHA256": "f02650223cc53e0db6b19875865d79804db8375ae84104df388f128047e0f69a",
+      "outputSHA256": "9da2b9e52635278f73d0e669bdbfdd0cf4ec86512baccf86dc9e2340b160a6a1"
+    },
+    {
+      "name": "Axe_Left_3",
+      "source": "Assets/素材/斧头.png",
+      "direction": "Left",
+      "index": 3,
+      "crop": [
+        860,
+        360,
+        199,
+        179
+      ],
+      "sourceFoot": [
+        958,
+        535
+      ],
+      "scale": 1.3941018766756033,
+      "output": [
+        640,
+        640
+      ],
+      "ppu": 180,
+      "pivot": [
+        0.5,
+        0.25
+      ],
+      "hitFrame": 3,
+      "hitTime": 0.24,
+      "edit": null,
+      "sourceSHA256": "f02650223cc53e0db6b19875865d79804db8375ae84104df388f128047e0f69a",
+      "outputSHA256": "a448168aedbcfeef273d6460a4243e111f8447e2665e602375f525b2a2e65999"
+    },
+    {
+      "name": "Axe_Left_4",
+      "source": "Assets/素材/斧头.png",
+      "direction": "Left",
+      "index": 4,
+      "crop": [
+        1189,
+        341,
+        144,
+        198
+      ],
+      "sourceFoot": [
+        1245,
+        536
+      ],
+      "scale": 1.3941018766756033,
+      "output": [
+        640,
+        640
+      ],
+      "ppu": 180,
+      "pivot": [
+        0.5,
+        0.25
+      ],
+      "hitFrame": 3,
+      "hitTime": 0.24,
+      "edit": null,
+      "sourceSHA256": "f02650223cc53e0db6b19875865d79804db8375ae84104df388f128047e0f69a",
+      "outputSHA256": "e26d428861fba7f95e3df950dbb7b29fdf161501e22f5e239664aac905818c57"
+    },
+    {
+      "name": "Axe_Right_0",
+      "source": "Assets/素材/斧头.png",
+      "direction": "Right",
+      "index": 0,
+      "crop": [
+        91,
+        598,
+        164,
+        200
+      ],
+      "sourceFoot": [
+        152,
+        794
+      ],
+      "scale": 1.3941018766756033,
+      "output": [
+        640,
+        640
+      ],
+      "ppu": 180,
+      "pivot": [
+        0.5,
+        0.25
+      ],
+      "hitFrame": 3,
+      "hitTime": 0.24,
+      "edit": null,
+      "sourceSHA256": "f02650223cc53e0db6b19875865d79804db8375ae84104df388f128047e0f69a",
+      "outputSHA256": "a3620d6d932557a4cd66504d15ecdc1b0439c2f1e9fb2407c23f2779b3c91b57"
+    },
+    {
+      "name": "Axe_Right_1",
+      "source": "Assets/素材/斧头.png",
+      "direction": "Right",
+      "index": 1,
+      "crop": [
+        382,
+        549,
+        131,
+        250
+      ],
+      "sourceFoot": [
+        440,
+        795
+      ],
+      "scale": 1.3941018766756033,
+      "output": [
+        640,
+        640
+      ],
+      "ppu": 180,
+      "pivot": [
+        0.5,
+        0.25
+      ],
+      "hitFrame": 3,
+      "hitTime": 0.24,
+      "edit": null,
+      "sourceSHA256": "f02650223cc53e0db6b19875865d79804db8375ae84104df388f128047e0f69a",
+      "outputSHA256": "2d00619ea79d28952866509afbc04ee2793df2705c4c8af6fe4033baafef0b2a"
+    },
+    {
+      "name": "Axe_Right_2",
+      "source": "Assets/素材/斧头.png",
+      "direction": "Right",
+      "index": 2,
+      "crop": [
+        629,
+        599,
+        154,
+        212
+      ],
+      "sourceFoot": [
+        704,
+        794
+      ],
+      "scale": 1.3941018766756033,
+      "output": [
+        640,
+        640
+      ],
+      "ppu": 180,
+      "pivot": [
+        0.5,
+        0.25
+      ],
+      "hitFrame": 3,
+      "hitTime": 0.24,
+      "edit": null,
+      "sourceSHA256": "f02650223cc53e0db6b19875865d79804db8375ae84104df388f128047e0f69a",
+      "outputSHA256": "9c2aacad8dac597c1809af3ef6e7b944cf36b79aa71f37ad74aee90601a955cf"
+    },
+    {
+      "name": "Axe_Right_3",
+      "source": "Assets/素材/斧头.png",
+      "direction": "Right",
+      "index": 3,
+      "crop": [
+        908,
+        620,
+        199,
+        179
+      ],
+      "sourceFoot": [
+        1004,
+        796
+      ],
+      "scale": 1.3941018766756033,
+      "output": [
+        640,
+        640
+      ],
+      "ppu": 180,
+      "pivot": [
+        0.5,
+        0.25
+      ],
+      "hitFrame": 3,
+      "hitTime": 0.24,
+      "edit": null,
+      "sourceSHA256": "f02650223cc53e0db6b19875865d79804db8375ae84104df388f128047e0f69a",
+      "outputSHA256": "cf6782bac2a74cd09c0f02d226807c91f686239cd0fb66c5c4f60f0c81c950f4"
+    },
+    {
+      "name": "Axe_Right_4",
+      "source": "Assets/素材/斧头.png",
+      "direction": "Right",
+      "index": 4,
+      "crop": [
+        1175,
+        599,
+        143,
+        199
+      ],
+      "sourceFoot": [
+        1264,
+        795
+      ],
+      "scale": 1.3941018766756033,
+      "output": [
+        640,
+        640
+      ],
+      "ppu": 180,
+      "pivot": [
+        0.5,
+        0.25
+      ],
+      "hitFrame": 3,
+      "hitTime": 0.24,
+      "edit": null,
+      "sourceSHA256": "f02650223cc53e0db6b19875865d79804db8375ae84104df388f128047e0f69a",
+      "outputSHA256": "0e6a309096b65a30ae3ed3138da473ab39c17f9987f909390aa8109839836372"
+    },
+    {
+      "name": "Axe_Up_0",
+      "source": "Assets/素材/斧头.png",
+      "direction": "Up",
+      "index": 0,
+      "crop": [
+        93,
+        860,
+        163,
+        204
+      ],
+      "sourceFoot": [
+        158,
+        1060
+      ],
+      "scale": 1.3941018766756033,
+      "output": [
+        640,
+        640
+      ],
+      "ppu": 180,
+      "pivot": [
+        0.5,
+        0.25
+      ],
+      "hitFrame": 3,
+      "hitTime": 0.24,
+      "edit": null,
+      "sourceSHA256": "f02650223cc53e0db6b19875865d79804db8375ae84104df388f128047e0f69a",
+      "outputSHA256": "29d6e46140bee05be5833308c88ec20aaa3f940dd4f942e5f641dcf144920c6a"
+    },
+    {
+      "name": "Axe_Up_1",
+      "source": "Assets/素材/斧头.png",
+      "direction": "Up",
+      "index": 1,
+      "crop": [
+        361,
+        836,
+        136,
+        226
+      ],
+      "sourceFoot": [
+        423,
+        1059
+      ],
+      "scale": 1.3941018766756033,
+      "output": [
+        640,
+        640
+      ],
+      "ppu": 180,
+      "pivot": [
+        0.5,
+        0.25
+      ],
+      "hitFrame": 3,
+      "hitTime": 0.24,
+      "edit": null,
+      "sourceSHA256": "f02650223cc53e0db6b19875865d79804db8375ae84104df388f128047e0f69a",
+      "outputSHA256": "90d07d5440de9afb67ab3d357aac0479a402efe37af27fed88090ce7d52f1dff"
+    },
+    {
+      "name": "Axe_Up_2",
+      "source": "Assets/素材/斧头.png",
+      "direction": "Up",
+      "index": 2,
+      "crop": [
+        641,
+        863,
+        181,
+        207
+      ],
+      "sourceFoot": [
+        732,
+        1064
+      ],
+      "scale": 1.3941018766756033,
+      "output": [
+        640,
+        640
+      ],
+      "ppu": 180,
+      "pivot": [
+        0.5,
+        0.25
+      ],
+      "hitFrame": 3,
+      "hitTime": 0.24,
+      "edit": null,
+      "sourceSHA256": "f02650223cc53e0db6b19875865d79804db8375ae84104df388f128047e0f69a",
+      "outputSHA256": "966a6fe59eacd06af7d00b680ca680df59faec234286f5f32c1b59f855932b06"
+    },
+    {
+      "name": "Axe_Up_3",
+      "source": "Assets/素材/斧头.png",
+      "direction": "Up",
+      "index": 3,
+      "crop": [
+        911,
+        886,
+        196,
+        182
+      ],
+      "sourceFoot": [
+        1011,
+        1065
+      ],
+      "scale": 1.3941018766756033,
+      "output": [
+        640,
+        640
+      ],
+      "ppu": 180,
+      "pivot": [
+        0.5,
+        0.25
+      ],
+      "hitFrame": 3,
+      "hitTime": 0.24,
+      "edit": null,
+      "sourceSHA256": "f02650223cc53e0db6b19875865d79804db8375ae84104df388f128047e0f69a",
+      "outputSHA256": "2a55737cf8c1c6126da82ef577dcf85ef0ce5965c97a037ecaa1008cbad2edad"
+    },
+    {
+      "name": "Axe_Up_4",
+      "source": "Assets/素材/斧头.png",
+      "direction": "Up",
+      "index": 4,
+      "crop": [
+        1187,
+        859,
+        161,
+        203
+      ],
+      "sourceFoot": [
+        1243,
+        1059
+      ],
+      "scale": 1.3941018766756033,
+      "output": [
+        640,
+        640
+      ],
+      "ppu": 180,
+      "pivot": [
+        0.5,
+        0.25
+      ],
+      "hitFrame": 3,
+      "hitTime": 0.24,
+      "edit": null,
+      "sourceSHA256": "f02650223cc53e0db6b19875865d79804db8375ae84104df388f128047e0f69a",
+      "outputSHA256": "b779d1dc43b23653d7e272eb0521352d684031eaf9063f5b504b91e43fcd1e53"
+    },
+    {
+      "name": "Pickaxe_Down_0",
+      "source": "Assets/素材/镐子.png",
+      "direction": "Down",
+      "index": 0,
+      "crop": [
+        105,
+        100,
+        170,
+        205
+      ],
+      "sourceFoot": [
+        192,
+        302
+      ],
+      "scale": 1.3829787234042554,
+      "output": [
+        640,
+        640
+      ],
+      "ppu": 180,
+      "pivot": [
+        0.5,
+        0.25
+      ],
+      "hitFrame": 2,
+      "hitTime": 0.16,
+      "edit": null,
+      "sourceSHA256": "4b56ebd0ff20fd6de37bcb32baeb1d28b46dca78c1fa487da29c33dd525e2774",
+      "outputSHA256": "bb81b82e734a6b09e261e96f9873809d0735a82991d11a36aa70a2ef32204b44"
+    },
+    {
+      "name": "Pickaxe_Down_1",
+      "source": "Assets/素材/镐子.png",
+      "direction": "Down",
+      "index": 1,
+      "crop": [
+        384,
+        67,
+        132,
+        238
+      ],
+      "sourceFoot": [
+        454,
+        302
+      ],
+      "scale": 1.3829787234042554,
+      "output": [
+        640,
+        640
+      ],
+      "ppu": 180,
+      "pivot": [
+        0.5,
+        0.25
+      ],
+      "hitFrame": 2,
+      "hitTime": 0.16,
+      "edit": null,
+      "sourceSHA256": "4b56ebd0ff20fd6de37bcb32baeb1d28b46dca78c1fa487da29c33dd525e2774",
+      "outputSHA256": "371ec8b13eb3899c43b3f2ffd65ce47d40fd3aa71e912052e31b0902632911ce"
+    },
+    {
+      "name": "Pickaxe_Down_2",
+      "source": "Assets/素材/镐子.png",
+      "direction": "Down",
+      "index": 2,
+      "crop": [
+        631,
+        102,
+        128,
+        231
+      ],
+      "sourceFoot": [
+        696,
+        315
+      ],
+      "scale": 1.3829787234042554,
+      "output": [
+        640,
+        640
+      ],
+      "ppu": 180,
+      "pivot": [
+        0.5,
+        0.25
+      ],
+      "hitFrame": 2,
+      "hitTime": 0.16,
+      "edit": null,
+      "sourceSHA256": "4b56ebd0ff20fd6de37bcb32baeb1d28b46dca78c1fa487da29c33dd525e2774",
+      "outputSHA256": "edf75345c5153d2d3aeb737ae0896cd39271f799b9ffb7308e10a2137e312b97"
+    },
+    {
+      "name": "Pickaxe_Down_3",
+      "source": "Assets/素材/镐子.png",
+      "direction": "Down",
+      "index": 3,
+      "crop": [
+        878,
+        115,
+        132,
+        218
+      ],
+      "sourceFoot": [
+        942,
+        328
+      ],
+      "scale": 1.3829787234042554,
+      "output": [
+        640,
+        640
+      ],
+      "ppu": 180,
+      "pivot": [
+        0.5,
+        0.25
+      ],
+      "hitFrame": 2,
+      "hitTime": 0.16,
+      "edit": null,
+      "sourceSHA256": "4b56ebd0ff20fd6de37bcb32baeb1d28b46dca78c1fa487da29c33dd525e2774",
+      "outputSHA256": "bac394dbf3c339d527bbb7248ebf29ffb43135c5af36e3096b81c206a26ac87a"
+    },
+    {
+      "name": "Pickaxe_Down_4",
+      "source": "Assets/素材/镐子.png",
+      "direction": "Down",
+      "index": 4,
+      "crop": [
+        1124,
+        101,
+        172,
+        205
+      ],
+      "sourceFoot": [
+        1207,
+        302
+      ],
+      "scale": 1.3829787234042554,
+      "output": [
+        640,
+        640
+      ],
+      "ppu": 180,
+      "pivot": [
+        0.5,
+        0.25
+      ],
+      "hitFrame": 2,
+      "hitTime": 0.16,
+      "edit": null,
+      "sourceSHA256": "4b56ebd0ff20fd6de37bcb32baeb1d28b46dca78c1fa487da29c33dd525e2774",
+      "outputSHA256": "0a25e49ecdc0aef54c08702c3c5ad078369753af6957144aef37a4f7d4981d5c"
+    },
+    {
+      "name": "Pickaxe_Left_0",
+      "source": "Assets/素材/镐子.png",
+      "direction": "Left",
+      "index": 0,
+      "crop": [
+        115,
+        363,
+        168,
+        203
+      ],
+      "sourceFoot": [
+        198,
+        563
+      ],
+      "scale": 1.3829787234042554,
+      "output": [
+        640,
+        640
+      ],
+      "ppu": 180,
+      "pivot": [
+        0.5,
+        0.25
+      ],
+      "hitFrame": 3,
+      "hitTime": 0.24,
+      "edit": null,
+      "sourceSHA256": "4b56ebd0ff20fd6de37bcb32baeb1d28b46dca78c1fa487da29c33dd525e2774",
+      "outputSHA256": "74d52b9a26d3b696ada05d5269593285f0db6aec8e17f690b76c915a403b252d"
+    },
+    {
+      "name": "Pickaxe_Left_1",
+      "source": "Assets/素材/镐子.png",
+      "direction": "Left",
+      "index": 1,
+      "crop": [
+        367,
+        317,
+        166,
+        249
+      ],
+      "sourceFoot": [
+        466,
+        563
+      ],
+      "scale": 1.3829787234042554,
+      "output": [
+        640,
+        640
+      ],
+      "ppu": 180,
+      "pivot": [
+        0.5,
+        0.25
+      ],
+      "hitFrame": 3,
+      "hitTime": 0.24,
+      "edit": null,
+      "sourceSHA256": "4b56ebd0ff20fd6de37bcb32baeb1d28b46dca78c1fa487da29c33dd525e2774",
+      "outputSHA256": "033a7d0510b9b305ab382d949ab98f5c04c408c6a94ac8b4a5a67143800df267"
+    },
+    {
+      "name": "Pickaxe_Left_2",
+      "source": "Assets/素材/镐子.png",
+      "direction": "Left",
+      "index": 2,
+      "crop": [
+        607,
+        362,
+        166,
+        211
+      ],
+      "sourceFoot": [
+        696,
+        566
+      ],
+      "scale": 1.3829787234042554,
+      "output": [
+        640,
+        640
+      ],
+      "ppu": 180,
+      "pivot": [
+        0.5,
+        0.25
+      ],
+      "hitFrame": 3,
+      "hitTime": 0.24,
+      "edit": null,
+      "sourceSHA256": "4b56ebd0ff20fd6de37bcb32baeb1d28b46dca78c1fa487da29c33dd525e2774",
+      "outputSHA256": "3fa1b604aeb6bb451e5091ffd0ddf0de1d7923e15ebd3d00197aee8a8ec5cf9f"
+    },
+    {
+      "name": "Pickaxe_Left_3",
+      "source": "Assets/素材/镐子.png",
+      "direction": "Left",
+      "index": 3,
+      "crop": [
+        825,
+        387,
+        208,
+        179
+      ],
+      "sourceFoot": [
+        931,
+        563
+      ],
+      "scale": 1.3829787234042554,
+      "output": [
+        640,
+        640
+      ],
+      "ppu": 180,
+      "pivot": [
+        0.5,
+        0.25
+      ],
+      "hitFrame": 3,
+      "hitTime": 0.24,
+      "edit": null,
+      "sourceSHA256": "4b56ebd0ff20fd6de37bcb32baeb1d28b46dca78c1fa487da29c33dd525e2774",
+      "outputSHA256": "9e32f5819558ac4ecd88e241e3f7ad671fba0579b9418546513250bad4c13b63"
+    },
+    {
+      "name": "Pickaxe_Left_4",
+      "source": "Assets/素材/镐子.png",
+      "direction": "Left",
+      "index": 4,
+      "crop": [
+        1112,
+        362,
+        155,
+        204
+      ],
+      "sourceFoot": [
+        1190,
+        563
+      ],
+      "scale": 1.3829787234042554,
+      "output": [
+        640,
+        640
+      ],
+      "ppu": 180,
+      "pivot": [
+        0.5,
+        0.25
+      ],
+      "hitFrame": 3,
+      "hitTime": 0.24,
+      "edit": null,
+      "sourceSHA256": "4b56ebd0ff20fd6de37bcb32baeb1d28b46dca78c1fa487da29c33dd525e2774",
+      "outputSHA256": "7dc7f1a93ae57087c6c0e7dceb28f93ae618e4a6f204b9fb8335646198a83de7"
+    },
+    {
+      "name": "Pickaxe_Right_0",
+      "source": "Assets/素材/镐子.png",
+      "direction": "Right",
+      "index": 0,
+      "crop": [
+        139,
+        623,
+        166,
+        204
+      ],
+      "sourceFoot": [
+        220,
+        824
+      ],
+      "scale": 1.3829787234042554,
+      "output": [
+        640,
+        640
+      ],
+      "ppu": 180,
+      "pivot": [
+        0.5,
+        0.25
+      ],
+      "hitFrame": 3,
+      "hitTime": 0.24,
+      "edit": null,
+      "sourceSHA256": "4b56ebd0ff20fd6de37bcb32baeb1d28b46dca78c1fa487da29c33dd525e2774",
+      "outputSHA256": "fb36237e61be959fda766413bfb8eef7847575a88145a67e484d919b49e1ce53"
+    },
+    {
+      "name": "Pickaxe_Right_1",
+      "source": "Assets/素材/镐子.png",
+      "direction": "Right",
+      "index": 1,
+      "crop": [
+        365,
+        569,
+        152,
+        259
+      ],
+      "sourceFoot": [
+        438,
+        824
+      ],
+      "scale": 1.3829787234042554,
+      "output": [
+        640,
+        640
+      ],
+      "ppu": 180,
+      "pivot": [
+        0.5,
+        0.25
+      ],
+      "hitFrame": 3,
+      "hitTime": 0.24,
+      "edit": null,
+      "sourceSHA256": "4b56ebd0ff20fd6de37bcb32baeb1d28b46dca78c1fa487da29c33dd525e2774",
+      "outputSHA256": "e60c790f2be22b2595265456f5fad9fb15c3c09660d72f05d5932aeebd18c7d8"
+    },
+    {
+      "name": "Pickaxe_Right_2",
+      "source": "Assets/素材/镐子.png",
+      "direction": "Right",
+      "index": 2,
+      "crop": [
+        589,
+        626,
+        183,
+        207
+      ],
+      "sourceFoot": [
+        676,
+        827
+      ],
+      "scale": 1.3829787234042554,
+      "output": [
+        640,
+        640
+      ],
+      "ppu": 180,
+      "pivot": [
+        0.5,
+        0.25
+      ],
+      "hitFrame": 3,
+      "hitTime": 0.24,
+      "edit": null,
+      "sourceSHA256": "4b56ebd0ff20fd6de37bcb32baeb1d28b46dca78c1fa487da29c33dd525e2774",
+      "outputSHA256": "f8a778699bf186776f804056848ca820ade0f0efa7b231fd1a96a0d60dacf455"
+    },
+    {
+      "name": "Pickaxe_Right_3",
+      "source": "Assets/素材/镐子.png",
+      "direction": "Right",
+      "index": 3,
+      "crop": [
+        841,
+        650,
+        212,
+        184
+      ],
+      "sourceFoot": [
+        948,
+        825
+      ],
+      "scale": 1.3829787234042554,
+      "output": [
+        640,
+        640
+      ],
+      "ppu": 180,
+      "pivot": [
+        0.5,
+        0.25
+      ],
+      "hitFrame": 3,
+      "hitTime": 0.24,
+      "edit": null,
+      "sourceSHA256": "4b56ebd0ff20fd6de37bcb32baeb1d28b46dca78c1fa487da29c33dd525e2774",
+      "outputSHA256": "c9b7a8a752c3d39c5610ccef90b68be140b752baf9846c8a2c647c16b20b23fd"
+    },
+    {
+      "name": "Pickaxe_Right_4",
+      "source": "Assets/素材/镐子.png",
+      "direction": "Right",
+      "index": 4,
+      "crop": [
+        1134,
+        622,
+        157,
+        206
+      ],
+      "sourceFoot": [
+        1210,
+        825
+      ],
+      "scale": 1.3829787234042554,
+      "output": [
+        640,
+        640
+      ],
+      "ppu": 180,
+      "pivot": [
+        0.5,
+        0.25
+      ],
+      "hitFrame": 3,
+      "hitTime": 0.24,
+      "edit": null,
+      "sourceSHA256": "4b56ebd0ff20fd6de37bcb32baeb1d28b46dca78c1fa487da29c33dd525e2774",
+      "outputSHA256": "71a8eaf4e6d58efdca401f576c4d1d663963e374bb21a3c42391d8a1e879e536"
+    },
+    {
+      "name": "Pickaxe_Up_0",
+      "source": "Assets/素材/镐子.png",
+      "direction": "Up",
+      "index": 0,
+      "crop": [
+        102,
+        884,
+        173,
+        200
+      ],
+      "sourceFoot": [
+        190,
+        1081
+      ],
+      "scale": 1.3829787234042554,
+      "output": [
+        640,
+        640
+      ],
+      "ppu": 180,
+      "pivot": [
+        0.5,
+        0.25
+      ],
+      "hitFrame": 3,
+      "hitTime": 0.24,
+      "edit": null,
+      "sourceSHA256": "4b56ebd0ff20fd6de37bcb32baeb1d28b46dca78c1fa487da29c33dd525e2774",
+      "outputSHA256": "b317374c9e3486b130d9c659bd7d84b44f1ceb67ab8d48cedfe04d25da31b7b9"
+    },
+    {
+      "name": "Pickaxe_Up_1",
+      "source": "Assets/素材/镐子.png",
+      "direction": "Up",
+      "index": 1,
+      "crop": [
+        389,
+        828,
+        128,
+        264
+      ],
+      "sourceFoot": [
+        453,
+        1089
+      ],
+      "scale": 1.3829787234042554,
+      "output": [
+        640,
+        640
+      ],
+      "ppu": 180,
+      "pivot": [
+        0.5,
+        0.25
+      ],
+      "hitFrame": 3,
+      "hitTime": 0.24,
+      "edit": null,
+      "sourceSHA256": "4b56ebd0ff20fd6de37bcb32baeb1d28b46dca78c1fa487da29c33dd525e2774",
+      "outputSHA256": "601e4aa744b100fa7f8f8cf94f336631843a2bc99663552234d96f9274e30ecd"
+    },
+    {
+      "name": "Pickaxe_Up_2",
+      "source": "Assets/素材/镐子.png",
+      "direction": "Up",
+      "index": 2,
+      "crop": [
+        632,
+        874,
+        131,
+        218
+      ],
+      "sourceFoot": [
+        697,
+        1089
+      ],
+      "scale": 1.3829787234042554,
+      "output": [
+        640,
+        640
+      ],
+      "ppu": 180,
+      "pivot": [
+        0.5,
+        0.25
+      ],
+      "hitFrame": 3,
+      "hitTime": 0.24,
+      "edit": null,
+      "sourceSHA256": "4b56ebd0ff20fd6de37bcb32baeb1d28b46dca78c1fa487da29c33dd525e2774",
+      "outputSHA256": "67ee49a966ec6e25ed062591a2d82bcd7248d61e17fe1fb12c54c607ea9cdea0"
+    },
+    {
+      "name": "Pickaxe_Up_3",
+      "source": "Assets/素材/镐子.png",
+      "direction": "Up",
+      "index": 3,
+      "crop": [
+        873,
+        906,
+        138,
+        186
+      ],
+      "sourceFoot": [
+        940,
+        1089
+      ],
+      "scale": 1.3829787234042554,
+      "output": [
+        640,
+        640
+      ],
+      "ppu": 180,
+      "pivot": [
+        0.5,
+        0.25
+      ],
+      "hitFrame": 3,
+      "hitTime": 0.24,
+      "edit": null,
+      "sourceSHA256": "4b56ebd0ff20fd6de37bcb32baeb1d28b46dca78c1fa487da29c33dd525e2774",
+      "outputSHA256": "c02232d0d6209289765fee4d3c2b3c733125d00a6d1ce55bf0cb3c633934305f"
+    },
+    {
+      "name": "Pickaxe_Up_4",
+      "source": "Assets/素材/镐子.png",
+      "direction": "Up",
+      "index": 4,
+      "crop": [
+        1125,
+        884,
+        182,
+        200
+      ],
+      "sourceFoot": [
+        1214,
+        1081
+      ],
+      "scale": 1.3829787234042554,
+      "output": [
+        640,
+        640
+      ],
+      "ppu": 180,
+      "pivot": [
+        0.5,
+        0.25
+      ],
+      "hitFrame": 3,
+      "hitTime": 0.24,
+      "edit": null,
+      "sourceSHA256": "4b56ebd0ff20fd6de37bcb32baeb1d28b46dca78c1fa487da29c33dd525e2774",
+      "outputSHA256": "842d89a518ceef4072c841e46d381681887e5db3a5c970212ef627d3a4210d7d"
+    },
+    {
+      "name": "Hoe_Down_0",
+      "source": "Assets/素材/锄头.png",
+      "direction": "Down",
+      "index": 0,
+      "crop": [
+        86,
+        96,
+        125,
+        214
+      ],
+      "sourceFoot": [
+        148,
+        306
+      ],
+      "scale": 1.3164556962025316,
+      "output": [
+        640,
+        640
+      ],
+      "ppu": 180,
+      "pivot": [
+        0.5,
+        0.25
+      ],
+      "hitFrame": 2,
+      "hitTime": 0.16,
+      "edit": null,
+      "sourceSHA256": "534e3ac178e6efc3f1b53bb6e92c16c60ce8f0f3413264d614aa0d226f1b5a66",
+      "outputSHA256": "29927c9fddd7fbefe81995d1349d7e27419289eed5b4a9f94363e90ae0fb4b96"
+    },
+    {
+      "name": "Hoe_Down_1",
+      "source": "Assets/素材/锄头.png",
+      "direction": "Down",
+      "index": 1,
+      "crop": [
+        357,
+        32,
+        120,
+        261
+      ],
+      "sourceFoot": [
+        417,
+        290
+      ],
+      "scale": 1.3164556962025316,
+      "output": [
+        640,
+        640
+      ],
+      "ppu": 180,
+      "pivot": [
+        0.5,
+        0.25
+      ],
+      "hitFrame": 2,
+      "hitTime": 0.16,
+      "edit": null,
+      "sourceSHA256": "534e3ac178e6efc3f1b53bb6e92c16c60ce8f0f3413264d614aa0d226f1b5a66",
+      "outputSHA256": "cd1ebfc105ea88759f44d70ba9f3fc63243fada1264b34e0ee5d5908807d9624"
+    },
+    {
+      "name": "Hoe_Down_2",
+      "source": "Assets/素材/锄头.png",
+      "direction": "Down",
+      "index": 2,
+      "crop": [
+        637,
+        96,
+        123,
+        214
+      ],
+      "sourceFoot": [
+        700,
+        304
+      ],
+      "scale": 1.3164556962025316,
+      "output": [
+        640,
+        640
+      ],
+      "ppu": 180,
+      "pivot": [
+        0.5,
+        0.25
+      ],
+      "hitFrame": 2,
+      "hitTime": 0.16,
+      "edit": null,
+      "sourceSHA256": "534e3ac178e6efc3f1b53bb6e92c16c60ce8f0f3413264d614aa0d226f1b5a66",
+      "outputSHA256": "2f80195b872db4947012be3933bed08d65fa004c1d6e2db4333b749835a786f8"
+    },
+    {
+      "name": "Hoe_Down_3",
+      "source": "Assets/素材/锄头.png",
+      "direction": "Down",
+      "index": 3,
+      "crop": [
+        909,
+        111,
+        123,
+        209
+      ],
+      "sourceFoot": [
+        970,
+        316
+      ],
+      "scale": 1.3164556962025316,
+      "output": [
+        640,
+        640
+      ],
+      "ppu": 180,
+      "pivot": [
+        0.5,
+        0.25
+      ],
+      "hitFrame": 2,
+      "hitTime": 0.16,
+      "edit": null,
+      "sourceSHA256": "534e3ac178e6efc3f1b53bb6e92c16c60ce8f0f3413264d614aa0d226f1b5a66",
+      "outputSHA256": "792e4e7af5b119b80fbafe7c970791d9885152b464e56d0039543fbdf1620927"
+    },
+    {
+      "name": "Hoe_Down_4",
+      "source": "Assets/素材/锄头.png",
+      "direction": "Down",
+      "index": 4,
+      "crop": [
+        1189,
+        96,
+        154,
+        214
+      ],
+      "sourceFoot": [
+        1270,
+        305
+      ],
+      "scale": 1.3164556962025316,
+      "output": [
+        640,
+        640
+      ],
+      "ppu": 180,
+      "pivot": [
+        0.5,
+        0.25
+      ],
+      "hitFrame": 2,
+      "hitTime": 0.16,
+      "edit": null,
+      "sourceSHA256": "534e3ac178e6efc3f1b53bb6e92c16c60ce8f0f3413264d614aa0d226f1b5a66",
+      "outputSHA256": "4c31c93979d35ab03655485bc52c7aaab1b64c6ade06cbcebef46dc47f1a3480"
+    },
+    {
+      "name": "Hoe_Left_0",
+      "source": "Assets/素材/锄头.png",
+      "direction": "Left",
+      "index": 0,
+      "crop": [
+        60,
+        355,
+        144,
+        212
+      ],
+      "sourceFoot": [
+        117,
+        563
+      ],
+      "scale": 1.3164556962025316,
+      "output": [
+        640,
+        640
+      ],
+      "ppu": 180,
+      "pivot": [
+        0.5,
+        0.25
+      ],
+      "hitFrame": 3,
+      "hitTime": 0.24,
+      "edit": null,
+      "sourceSHA256": "534e3ac178e6efc3f1b53bb6e92c16c60ce8f0f3413264d614aa0d226f1b5a66",
+      "outputSHA256": "22f74c73525b8fff068b005c1bcc9ab0295672ad8ed344eaea78735414423168"
+    },
+    {
+      "name": "Hoe_Left_1",
+      "source": "Assets/素材/锄头.png",
+      "direction": "Left",
+      "index": 1,
+      "crop": [
+        351,
+        303,
+        134,
+        255
+      ],
+      "sourceFoot": [
+        404,
+        555
+      ],
+      "scale": 1.3164556962025316,
+      "output": [
+        640,
+        640
+      ],
+      "ppu": 180,
+      "pivot": [
+        0.5,
+        0.25
+      ],
+      "hitFrame": 3,
+      "hitTime": 0.24,
+      "edit": null,
+      "sourceSHA256": "534e3ac178e6efc3f1b53bb6e92c16c60ce8f0f3413264d614aa0d226f1b5a66",
+      "outputSHA256": "d578e4f2b5468521d972266c9688b30f4edfec4dda167eec2ceaff1e72898a53"
+    },
+    {
+      "name": "Hoe_Left_2",
+      "source": "Assets/素材/锄头.png",
+      "direction": "Left",
+      "index": 2,
+      "crop": [
+        607,
+        361,
+        157,
+        208
+      ],
+      "sourceFoot": [
+        674,
+        566
+      ],
+      "scale": 1.3164556962025316,
+      "output": [
+        640,
+        640
+      ],
+      "ppu": 180,
+      "pivot": [
+        0.5,
+        0.25
+      ],
+      "hitFrame": 3,
+      "hitTime": 0.24,
+      "edit": null,
+      "sourceSHA256": "534e3ac178e6efc3f1b53bb6e92c16c60ce8f0f3413264d614aa0d226f1b5a66",
+      "outputSHA256": "2c57115d2dcf19c7c0f443cda891cb94ca4f31c9b1c8bb3438e861b8b1610128"
+    },
+    {
+      "name": "Hoe_Left_3",
+      "source": "Assets/素材/锄头.png",
+      "direction": "Left",
+      "index": 3,
+      "crop": [
+        890,
+        371,
+        166,
+        199
+      ],
+      "sourceFoot": [
+        967,
+        566
+      ],
+      "scale": 1.3164556962025316,
+      "output": [
+        640,
+        640
+      ],
+      "ppu": 180,
+      "pivot": [
+        0.5,
+        0.25
+      ],
+      "hitFrame": 3,
+      "hitTime": 0.24,
+      "edit": null,
+      "sourceSHA256": "534e3ac178e6efc3f1b53bb6e92c16c60ce8f0f3413264d614aa0d226f1b5a66",
+      "outputSHA256": "b45224dfa1384f3d3f13d8f55acd091052f61f3c601260ca5e967c55af8f2036"
+    },
+    {
+      "name": "Hoe_Left_4",
+      "source": "Assets/素材/锄头.png",
+      "direction": "Left",
+      "index": 4,
+      "crop": [
+        1165,
+        355,
+        157,
+        214
+      ],
+      "sourceFoot": [
+        1232,
+        565
+      ],
+      "scale": 1.3164556962025316,
+      "output": [
+        640,
+        640
+      ],
+      "ppu": 180,
+      "pivot": [
+        0.5,
+        0.25
+      ],
+      "hitFrame": 3,
+      "hitTime": 0.24,
+      "edit": null,
+      "sourceSHA256": "534e3ac178e6efc3f1b53bb6e92c16c60ce8f0f3413264d614aa0d226f1b5a66",
+      "outputSHA256": "b15f99a8f957b4cff3f1f554e8511fd68951755f157c771b5bf877d0f52b40e3"
+    },
+    {
+      "name": "Hoe_Right_0",
+      "source": "Assets/素材/锄头.png",
+      "direction": "Right",
+      "index": 0,
+      "crop": [
+        86,
+        618,
+        152,
+        210
+      ],
+      "sourceFoot": [
+        176,
+        824
+      ],
+      "scale": 1.3164556962025316,
+      "output": [
+        640,
+        640
+      ],
+      "ppu": 180,
+      "pivot": [
+        0.5,
+        0.25
+      ],
+      "hitFrame": 3,
+      "hitTime": 0.24,
+      "edit": null,
+      "sourceSHA256": "534e3ac178e6efc3f1b53bb6e92c16c60ce8f0f3413264d614aa0d226f1b5a66",
+      "outputSHA256": "6f2a3914612e627d5a0ef36963aeba0dd634ef4bf7c7913b1d69bcb9b359128a"
+    },
+    {
+      "name": "Hoe_Right_1",
+      "source": "Assets/素材/锄头.png",
+      "direction": "Right",
+      "index": 1,
+      "crop": [
+        346,
+        569,
+        135,
+        251
+      ],
+      "sourceFoot": [
+        418,
+        817
+      ],
+      "scale": 1.3164556962025316,
+      "output": [
+        640,
+        640
+      ],
+      "ppu": 180,
+      "pivot": [
+        0.5,
+        0.25
+      ],
+      "hitFrame": 3,
+      "hitTime": 0.24,
+      "edit": null,
+      "sourceSHA256": "534e3ac178e6efc3f1b53bb6e92c16c60ce8f0f3413264d614aa0d226f1b5a66",
+      "outputSHA256": "47051b5fec853a375e13d8532bc9c9a4671ced419d845e6a77793e63177fe046"
+    },
+    {
+      "name": "Hoe_Right_2",
+      "source": "Assets/素材/锄头.png",
+      "direction": "Right",
+      "index": 2,
+      "crop": [
+        629,
+        622,
+        159,
+        206
+      ],
+      "sourceFoot": [
+        720,
+        824
+      ],
+      "scale": 1.3164556962025316,
+      "output": [
+        640,
+        640
+      ],
+      "ppu": 180,
+      "pivot": [
+        0.5,
+        0.25
+      ],
+      "hitFrame": 3,
+      "hitTime": 0.24,
+      "edit": null,
+      "sourceSHA256": "534e3ac178e6efc3f1b53bb6e92c16c60ce8f0f3413264d614aa0d226f1b5a66",
+      "outputSHA256": "c42bfd073aeac5e9079d6398a79f1e003cb04d09c24947c9fd9154d22653d44f"
+    },
+    {
+      "name": "Hoe_Right_3",
+      "source": "Assets/素材/锄头.png",
+      "direction": "Right",
+      "index": 3,
+      "crop": [
+        896,
+        634,
+        166,
+        195
+      ],
+      "sourceFoot": [
+        984,
+        825
+      ],
+      "scale": 1.3164556962025316,
+      "output": [
+        640,
+        640
+      ],
+      "ppu": 180,
+      "pivot": [
+        0.5,
+        0.25
+      ],
+      "hitFrame": 3,
+      "hitTime": 0.24,
+      "edit": null,
+      "sourceSHA256": "534e3ac178e6efc3f1b53bb6e92c16c60ce8f0f3413264d614aa0d226f1b5a66",
+      "outputSHA256": "03ae73faa6fd8e821816615d49a78d8f1bedf5a527215ed543b0bc93ecf3b1b4"
+    },
+    {
+      "name": "Hoe_Right_4",
+      "source": "Assets/素材/锄头.png",
+      "direction": "Right",
+      "index": 4,
+      "crop": [
+        1196,
+        613,
+        149,
+        215
+      ],
+      "sourceFoot": [
+        1282,
+        823
+      ],
+      "scale": 1.3164556962025316,
+      "output": [
+        640,
+        640
+      ],
+      "ppu": 180,
+      "pivot": [
+        0.5,
+        0.25
+      ],
+      "hitFrame": 3,
+      "hitTime": 0.24,
+      "edit": null,
+      "sourceSHA256": "534e3ac178e6efc3f1b53bb6e92c16c60ce8f0f3413264d614aa0d226f1b5a66",
+      "outputSHA256": "6d7f1aabf20c5cf160b8e22d14f495930cc5f64a22fefcc3918b00d384352101"
+    },
+    {
+      "name": "Hoe_Up_0",
+      "source": "Assets/素材/锄头.png",
+      "direction": "Up",
+      "index": 0,
+      "crop": [
+        83,
+        874,
+        164,
+        202
+      ],
+      "sourceFoot": [
+        166,
+        1073
+      ],
+      "scale": 1.3164556962025316,
+      "output": [
+        640,
+        640
+      ],
+      "ppu": 180,
+      "pivot": [
+        0.5,
+        0.25
+      ],
+      "hitFrame": 3,
+      "hitTime": 0.24,
+      "edit": null,
+      "sourceSHA256": "534e3ac178e6efc3f1b53bb6e92c16c60ce8f0f3413264d614aa0d226f1b5a66",
+      "outputSHA256": "9dcfeacc145d453afc22dd98ee4eeb2b910a331923052f7cec7d68eca01c0002"
+    },
+    {
+      "name": "Hoe_Up_1",
+      "source": "Assets/素材/锄头.png",
+      "direction": "Up",
+      "index": 1,
+      "crop": [
+        355,
+        834,
+        138,
+        242
+      ],
+      "sourceFoot": [
+        428,
+        1073
+      ],
+      "scale": 1.3164556962025316,
+      "output": [
+        640,
+        640
+      ],
+      "ppu": 180,
+      "pivot": [
+        0.5,
+        0.25
+      ],
+      "hitFrame": 3,
+      "hitTime": 0.24,
+      "edit": null,
+      "sourceSHA256": "534e3ac178e6efc3f1b53bb6e92c16c60ce8f0f3413264d614aa0d226f1b5a66",
+      "outputSHA256": "8654b1639cebb4d916466af9de235e306ecedc08c1642f2aeada85506c1c6d7f"
+    },
+    {
+      "name": "Hoe_Up_2",
+      "source": "Assets/素材/锄头.png",
+      "direction": "Up",
+      "index": 2,
+      "crop": [
+        646,
+        874,
+        163,
+        198
+      ],
+      "sourceFoot": [
+        730,
+        1069
+      ],
+      "scale": 1.3164556962025316,
+      "output": [
+        640,
+        640
+      ],
+      "ppu": 180,
+      "pivot": [
+        0.5,
+        0.25
+      ],
+      "hitFrame": 3,
+      "hitTime": 0.24,
+      "edit": null,
+      "sourceSHA256": "534e3ac178e6efc3f1b53bb6e92c16c60ce8f0f3413264d614aa0d226f1b5a66",
+      "outputSHA256": "e0088c31171b1d70436356932b2f2b63b423ba2cf7f11df97ae4eeeeec4229be"
+    },
+    {
+      "name": "Hoe_Up_3",
+      "source": "Assets/素材/锄头.png",
+      "direction": "Up",
+      "index": 3,
+      "crop": [
+        914,
+        885,
+        168,
+        192
+      ],
+      "sourceFoot": [
+        1004,
+        1073
+      ],
+      "scale": 1.3164556962025316,
+      "output": [
+        640,
+        640
+      ],
+      "ppu": 180,
+      "pivot": [
+        0.5,
+        0.25
+      ],
+      "hitFrame": 3,
+      "hitTime": 0.24,
+      "edit": null,
+      "sourceSHA256": "534e3ac178e6efc3f1b53bb6e92c16c60ce8f0f3413264d614aa0d226f1b5a66",
+      "outputSHA256": "6a9978a3c1f057dbf5d389fa4c8287988109a80d44c5f862784758bc654f00a2"
+    },
+    {
+      "name": "Hoe_Up_4",
+      "source": "Assets/素材/锄头.png",
+      "direction": "Up",
+      "index": 4,
+      "crop": [
+        1194,
+        874,
+        169,
+        202
+      ],
+      "sourceFoot": [
+        1284,
+        1073
+      ],
+      "scale": 1.3164556962025316,
+      "output": [
+        640,
+        640
+      ],
+      "ppu": 180,
+      "pivot": [
+        0.5,
+        0.25
+      ],
+      "hitFrame": 3,
+      "hitTime": 0.24,
+      "edit": null,
+      "sourceSHA256": "534e3ac178e6efc3f1b53bb6e92c16c60ce8f0f3413264d614aa0d226f1b5a66",
+      "outputSHA256": "85fcfa9f82286429e5cc0023b6de06ffb72a1d4021de0b5282bbc1c22179bfd1"
+    },
+    {
+      "name": "WateringCan_Down_0",
+      "source": "Assets/素材/水壶.png",
+      "direction": "Down",
+      "index": 0,
+      "crop": [
+        62,
+        69,
+        134,
+        245
+      ],
+      "sourceFoot": [
+        133,
+        311
+      ],
+      "scale": 1.1378555798687089,
+      "output": [
+        640,
+        640
+      ],
+      "ppu": 180,
+      "pivot": [
+        0.5,
+        0.25
+      ],
+      "hitFrame": 2,
+      "hitTime": 0.16,
+      "edit": null,
+      "sourceSHA256": "437fb62aa58769948ad6f059ae8d34405728fee92ce9bb51d178539f17feb82e",
+      "outputSHA256": "18ff0558e80af5e41389bdb6e991fa730a94c0cfd8972ff4b83979ef5eb9736f"
+    },
+    {
+      "name": "WateringCan_Down_1",
+      "source": "Assets/素材/水壶.png",
+      "direction": "Down",
+      "index": 1,
+      "crop": [
+        300,
+        69,
+        147,
+        245
+      ],
+      "sourceFoot": [
+        367,
+        311
+      ],
+      "scale": 1.1378555798687089,
+      "output": [
+        640,
+        640
+      ],
+      "ppu": 180,
+      "pivot": [
+        0.5,
+        0.25
+      ],
+      "hitFrame": 2,
+      "hitTime": 0.16,
+      "edit": null,
+      "sourceSHA256": "437fb62aa58769948ad6f059ae8d34405728fee92ce9bb51d178539f17feb82e",
+      "outputSHA256": "3bf0fe315f6af641b7c663047c85aa9ea2ae7d4bb3f73963bf1961a45e77eb1a"
+    },
+    {
+      "name": "WateringCan_Down_2",
+      "source": "Assets/素材/水壶.png",
+      "direction": "Down",
+      "index": 2,
+      "crop": [
+        539,
+        69,
+        134,
+        254
+      ],
+      "sourceFoot": [
+        604,
+        311
+      ],
+      "scale": 1.1378555798687089,
+      "output": [
+        640,
+        640
+      ],
+      "ppu": 180,
+      "pivot": [
+        0.5,
+        0.25
+      ],
+      "hitFrame": 2,
+      "hitTime": 0.16,
+      "edit": null,
+      "sourceSHA256": "437fb62aa58769948ad6f059ae8d34405728fee92ce9bb51d178539f17feb82e",
+      "outputSHA256": "86344d77cc4c50b611da48e7eb9f38a1286506e9d297241d18b320e842f5e256"
+    },
+    {
+      "name": "WateringCan_Down_3",
+      "source": "Assets/素材/水壶.png",
+      "direction": "Down",
+      "index": 3,
+      "crop": [
+        778,
+        69,
+        135,
+        268
+      ],
+      "sourceFoot": [
+        844,
+        312
+      ],
+      "scale": 1.1378555798687089,
+      "output": [
+        640,
+        640
+      ],
+      "ppu": 180,
+      "pivot": [
+        0.5,
+        0.25
+      ],
+      "hitFrame": 2,
+      "hitTime": 0.16,
+      "edit": null,
+      "sourceSHA256": "437fb62aa58769948ad6f059ae8d34405728fee92ce9bb51d178539f17feb82e",
+      "outputSHA256": "333d6cd408e608e5a6c4e4eed14c0770cdd0accbfcbd909a9cce3cf625f288b9"
+    },
+    {
+      "name": "WateringCan_Down_4",
+      "source": "Assets/素材/水壶.png",
+      "direction": "Down",
+      "index": 4,
+      "crop": [
+        1022,
+        69,
+        134,
+        246
+      ],
+      "sourceFoot": [
+        1092,
+        311
+      ],
+      "scale": 1.1378555798687089,
+      "output": [
+        640,
+        640
+      ],
+      "ppu": 180,
+      "pivot": [
+        0.5,
+        0.25
+      ],
+      "hitFrame": 2,
+      "hitTime": 0.16,
+      "edit": null,
+      "sourceSHA256": "437fb62aa58769948ad6f059ae8d34405728fee92ce9bb51d178539f17feb82e",
+      "outputSHA256": "bd5940af7b3fea3290f851168ec03636a08c607ef97d6286f616af8f085a48b2"
+    },
+    {
+      "name": "WateringCan_Left_0",
+      "source": "Assets/素材/水壶.png",
+      "direction": "Left",
+      "index": 0,
+      "crop": [
+        48,
+        358,
+        163,
+        243
+      ],
+      "sourceFoot": [
+        129,
+        598
+      ],
+      "scale": 1.1378555798687089,
+      "output": [
+        640,
+        640
+      ],
+      "ppu": 180,
+      "pivot": [
+        0.5,
+        0.25
+      ],
+      "hitFrame": 2,
+      "hitTime": 0.16,
+      "edit": null,
+      "sourceSHA256": "437fb62aa58769948ad6f059ae8d34405728fee92ce9bb51d178539f17feb82e",
+      "outputSHA256": "acf13e44602fe16d672a587492683d51e51c04c4556c8f4f25078a97cc188a27"
+    },
+    {
+      "name": "WateringCan_Left_1",
+      "source": "Assets/素材/水壶.png",
+      "direction": "Left",
+      "index": 1,
+      "crop": [
+        271,
+        358,
+        183,
+        243
+      ],
+      "sourceFoot": [
+        371,
+        598
+      ],
+      "scale": 1.1378555798687089,
+      "output": [
+        640,
+        640
+      ],
+      "ppu": 180,
+      "pivot": [
+        0.5,
+        0.25
+      ],
+      "hitFrame": 2,
+      "hitTime": 0.16,
+      "edit": null,
+      "sourceSHA256": "437fb62aa58769948ad6f059ae8d34405728fee92ce9bb51d178539f17feb82e",
+      "outputSHA256": "9725499cd72a324da70cb964a6d47764f3b666ab9fa8d1c69844f18e98b54797"
+    },
+    {
+      "name": "WateringCan_Left_2",
+      "source": "Assets/素材/水壶.png",
+      "direction": "Left",
+      "index": 2,
+      "crop": [
+        498,
+        356,
+        197,
+        245
+      ],
+      "sourceFoot": [
+        612,
+        598
+      ],
+      "scale": 1.1378555798687089,
+      "output": [
+        640,
+        640
+      ],
+      "ppu": 180,
+      "pivot": [
+        0.5,
+        0.25
+      ],
+      "hitFrame": 2,
+      "hitTime": 0.16,
+      "edit": null,
+      "sourceSHA256": "437fb62aa58769948ad6f059ae8d34405728fee92ce9bb51d178539f17feb82e",
+      "outputSHA256": "89e3133bb492f381b0f26752e98dbd7ba292ea580aecd6df8687ee3aaf02658e"
+    },
+    {
+      "name": "WateringCan_Left_3",
+      "source": "Assets/素材/水壶.png",
+      "direction": "Left",
+      "index": 3,
+      "crop": [
+        737,
+        358,
+        199,
+        245
+      ],
+      "sourceFoot": [
+        853,
+        598
+      ],
+      "scale": 1.1378555798687089,
+      "output": [
+        640,
+        640
+      ],
+      "ppu": 180,
+      "pivot": [
+        0.5,
+        0.25
+      ],
+      "hitFrame": 2,
+      "hitTime": 0.16,
+      "edit": null,
+      "sourceSHA256": "437fb62aa58769948ad6f059ae8d34405728fee92ce9bb51d178539f17feb82e",
+      "outputSHA256": "daf94632a8fe889a3f286584f5d087facd647e51c74b63a02ace2753741fdfea"
+    },
+    {
+      "name": "WateringCan_Left_4",
+      "source": "Assets/素材/水壶.png",
+      "direction": "Left",
+      "index": 4,
+      "crop": [
+        1010,
+        358,
+        164,
+        243
+      ],
+      "sourceFoot": [
+        1093,
+        598
+      ],
+      "scale": 1.1378555798687089,
+      "output": [
+        640,
+        640
+      ],
+      "ppu": 180,
+      "pivot": [
+        0.5,
+        0.25
+      ],
+      "hitFrame": 2,
+      "hitTime": 0.16,
+      "edit": null,
+      "sourceSHA256": "437fb62aa58769948ad6f059ae8d34405728fee92ce9bb51d178539f17feb82e",
+      "outputSHA256": "01a5cdc216f3de2c0c3882f30dcf2c897ce1b1af36ce78a1a62cfbe4f6b2b9e8"
+    },
+    {
+      "name": "WateringCan_Right_0",
+      "source": "Assets/素材/水壶.png",
+      "direction": "Right",
+      "index": 0,
+      "crop": [
+        51,
+        643,
+        166,
+        249
+      ],
+      "sourceFoot": [
+        131,
+        889
+      ],
+      "scale": 1.1378555798687089,
+      "output": [
+        640,
+        640
+      ],
+      "ppu": 180,
+      "pivot": [
+        0.5,
+        0.25
+      ],
+      "hitFrame": 2,
+      "hitTime": 0.16,
+      "edit": null,
+      "sourceSHA256": "437fb62aa58769948ad6f059ae8d34405728fee92ce9bb51d178539f17feb82e",
+      "outputSHA256": "1a7dbed6d344bc85282f170b796517d88bce73fce7def35f6bab9f23a6ae09c8"
+    },
+    {
+      "name": "WateringCan_Right_1",
+      "source": "Assets/素材/水壶.png",
+      "direction": "Right",
+      "index": 1,
+      "crop": [
+        290,
+        643,
+        188,
+        249
+      ],
+      "sourceFoot": [
+        372,
+        889
+      ],
+      "scale": 1.1378555798687089,
+      "output": [
+        640,
+        640
+      ],
+      "ppu": 180,
+      "pivot": [
+        0.5,
+        0.25
+      ],
+      "hitFrame": 2,
+      "hitTime": 0.16,
+      "edit": null,
+      "sourceSHA256": "437fb62aa58769948ad6f059ae8d34405728fee92ce9bb51d178539f17feb82e",
+      "outputSHA256": "84b957a0cb092c5ea18a0a1d45d775c83e91b9cc2d5b8451f30ad3f4222fd768"
+    },
+    {
+      "name": "WateringCan_Right_2",
+      "source": "Assets/素材/水壶.png",
+      "direction": "Right",
+      "index": 2,
+      "crop": [
+        530,
+        643,
+        197,
+        249
+      ],
+      "sourceFoot": [
+        611,
+        889
+      ],
+      "scale": 1.1378555798687089,
+      "output": [
+        640,
+        640
+      ],
+      "ppu": 180,
+      "pivot": [
+        0.5,
+        0.25
+      ],
+      "hitFrame": 2,
+      "hitTime": 0.16,
+      "edit": null,
+      "sourceSHA256": "437fb62aa58769948ad6f059ae8d34405728fee92ce9bb51d178539f17feb82e",
+      "outputSHA256": "d12deeef157efa90c3dd2be2aebc235b6ef10abf9a3a1ed34452ce0cdb07f17a"
+    },
+    {
+      "name": "WateringCan_Right_3",
+      "source": "Assets/素材/水壶.png",
+      "direction": "Right",
+      "index": 3,
+      "crop": [
+        771,
+        643,
+        204,
+        253
+      ],
+      "sourceFoot": [
+        851,
+        889
+      ],
+      "scale": 1.1378555798687089,
+      "output": [
+        640,
+        640
+      ],
+      "ppu": 180,
+      "pivot": [
+        0.5,
+        0.25
+      ],
+      "hitFrame": 2,
+      "hitTime": 0.16,
+      "edit": null,
+      "sourceSHA256": "437fb62aa58769948ad6f059ae8d34405728fee92ce9bb51d178539f17feb82e",
+      "outputSHA256": "262a6c029d07a7b082e95b9440a6eba15d8c75960dd179966951f97c45a4aa56"
+    },
+    {
+      "name": "WateringCan_Right_4",
+      "source": "Assets/素材/水壶.png",
+      "direction": "Right",
+      "index": 4,
+      "crop": [
+        1013,
+        643,
+        167,
+        249
+      ],
+      "sourceFoot": [
+        1094,
+        889
+      ],
+      "scale": 1.1378555798687089,
+      "output": [
+        640,
+        640
+      ],
+      "ppu": 180,
+      "pivot": [
+        0.5,
+        0.25
+      ],
+      "hitFrame": 2,
+      "hitTime": 0.16,
+      "edit": null,
+      "sourceSHA256": "437fb62aa58769948ad6f059ae8d34405728fee92ce9bb51d178539f17feb82e",
+      "outputSHA256": "7c47b862b8b7e176df5fa721aa7e884b868f935cc120e68a3dac183eb2bec35d"
+    },
+    {
+      "name": "WateringCan_Up_0",
+      "source": "Assets/素材/水壶.png",
+      "direction": "Up",
+      "index": 0,
+      "crop": [
+        61,
+        938,
+        164,
+        232
+      ],
+      "sourceFoot": [
+        130,
+        1167
+      ],
+      "scale": 1.1378555798687089,
+      "output": [
+        640,
+        640
+      ],
+      "ppu": 180,
+      "pivot": [
+        0.5,
+        0.25
+      ],
+      "hitFrame": 2,
+      "hitTime": 0.16,
+      "edit": null,
+      "sourceSHA256": "437fb62aa58769948ad6f059ae8d34405728fee92ce9bb51d178539f17feb82e",
+      "outputSHA256": "1ca520138fb7bb755e1607ca0e89b78b30c3d1192c75e0b5712bd89b34a2cb7f"
+    },
+    {
+      "name": "WateringCan_Up_1",
+      "source": "Assets/素材/水壶.png",
+      "direction": "Up",
+      "index": 1,
+      "crop": [
+        301,
+        938,
+        179,
+        232
+      ],
+      "sourceFoot": [
+        369,
+        1167
+      ],
+      "scale": 1.1378555798687089,
+      "output": [
+        640,
+        640
+      ],
+      "ppu": 180,
+      "pivot": [
+        0.5,
+        0.25
+      ],
+      "hitFrame": 2,
+      "hitTime": 0.16,
+      "edit": null,
+      "sourceSHA256": "437fb62aa58769948ad6f059ae8d34405728fee92ce9bb51d178539f17feb82e",
+      "outputSHA256": "b0f32b7187cb676720be3271c0ba1d02fb11522707c2a5b1fbdab966890bc9f8"
+    },
+    {
+      "name": "WateringCan_Up_2",
+      "source": "Assets/素材/水壶.png",
+      "direction": "Up",
+      "index": 2,
+      "crop": [
+        541,
+        938,
+        194,
+        232
+      ],
+      "sourceFoot": [
+        610,
+        1167
+      ],
+      "scale": 1.1378555798687089,
+      "output": [
+        640,
+        640
+      ],
+      "ppu": 180,
+      "pivot": [
+        0.5,
+        0.25
+      ],
+      "hitFrame": 2,
+      "hitTime": 0.16,
+      "edit": null,
+      "sourceSHA256": "437fb62aa58769948ad6f059ae8d34405728fee92ce9bb51d178539f17feb82e",
+      "outputSHA256": "704daef739eb636fe92e77e3e5d58f23021d40c8b1245684f3fa1e6067ac8b5b"
+    },
+    {
+      "name": "WateringCan_Up_3",
+      "source": "Assets/素材/水壶.png",
+      "direction": "Up",
+      "index": 3,
+      "crop": [
+        781,
+        938,
+        201,
+        232
+      ],
+      "sourceFoot": [
+        851,
+        1167
+      ],
+      "scale": 1.1378555798687089,
+      "output": [
+        640,
+        640
+      ],
+      "ppu": 180,
+      "pivot": [
+        0.5,
+        0.25
+      ],
+      "hitFrame": 2,
+      "hitTime": 0.16,
+      "edit": null,
+      "sourceSHA256": "437fb62aa58769948ad6f059ae8d34405728fee92ce9bb51d178539f17feb82e",
+      "outputSHA256": "7aaf9c8fb84bccc2da72e6f6b5f87feefeded7cbdaacde4ddc2343a6c36e6600"
+    },
+    {
+      "name": "WateringCan_Up_4",
+      "source": "Assets/素材/水壶.png",
+      "direction": "Up",
+      "index": 4,
+      "crop": [
+        1023,
+        938,
+        164,
+        232
+      ],
+      "sourceFoot": [
+        1092,
+        1167
+      ],
+      "scale": 1.1378555798687089,
+      "output": [
+        640,
+        640
+      ],
+      "ppu": 180,
+      "pivot": [
+        0.5,
+        0.25
+      ],
+      "hitFrame": 2,
+      "hitTime": 0.16,
+      "edit": null,
+      "sourceSHA256": "437fb62aa58769948ad6f059ae8d34405728fee92ce9bb51d178539f17feb82e",
+      "outputSHA256": "71d075456ba63a7db4538188e775542a87a1130e5c030bfbdd2a35f309dbba16"
+    },
+    {
+      "name": "Casting_Down_0",
+      "source": "Assets/素材/钓鱼_起钩.png",
+      "direction": "Down",
+      "index": 0,
+      "crop": [
+        110,
+        62,
+        113,
+        250
+      ],
+      "sourceFoot": [
+        166,
+        253
+      ],
+      "scale": 1.4054054054054055,
+      "output": [
+        640,
+        640
+      ],
+      "ppu": 180,
+      "pivot": [
+        0.5,
+        0.25
+      ],
+      "hitFrame": -1,
+      "hitTime": null,
+      "edit": null,
+      "sourceSHA256": "c1104be413de43b4dc887ef854c6fabad6c33690f1667daae33cbf3eaf3a8ad3",
+      "outputSHA256": "ce73a322c1893c22ba66e31430d0b87d2878ae42a8036efaa222422b7c93bf9e"
+    },
+    {
+      "name": "Casting_Down_1",
+      "source": "Assets/素材/钓鱼_起钩.png",
+      "direction": "Down",
+      "index": 1,
+      "crop": [
+        339,
+        50,
+        172,
+        208
+      ],
+      "sourceFoot": [
+        452,
+        255
+      ],
+      "scale": 1.4054054054054055,
+      "output": [
+        640,
+        640
+      ],
+      "ppu": 180,
+      "pivot": [
+        0.5,
+        0.25
+      ],
+      "hitFrame": -1,
+      "hitTime": null,
+      "edit": null,
+      "sourceSHA256": "c1104be413de43b4dc887ef854c6fabad6c33690f1667daae33cbf3eaf3a8ad3",
+      "outputSHA256": "08570453657c9c742b3248789a28b7d8f94916480807a4626a69f873c7f74dfa"
+    },
+    {
+      "name": "Casting_Down_2",
+      "source": "Assets/素材/钓鱼_起钩.png",
+      "direction": "Down",
+      "index": 2,
+      "crop": [
+        633,
+        61,
+        212,
+        197
+      ],
+      "sourceFoot": [
+        694,
+        255
+      ],
+      "scale": 1.4054054054054055,
+      "output": [
+        640,
+        640
+      ],
+      "ppu": 180,
+      "pivot": [
+        0.5,
+        0.25
+      ],
+      "hitFrame": -1,
+      "hitTime": null,
+      "edit": null,
+      "sourceSHA256": "c1104be413de43b4dc887ef854c6fabad6c33690f1667daae33cbf3eaf3a8ad3",
+      "outputSHA256": "169c8ca89ec9f6a53ba16e88124e5566e6f00c618b49254d7ff72b2efe3a5231"
+    },
+    {
+      "name": "Casting_Down_3",
+      "source": "Assets/素材/钓鱼_起钩.png",
+      "direction": "Down",
+      "index": 3,
+      "crop": [
+        928,
+        65,
+        113,
+        262
+      ],
+      "sourceFoot": [
+        981,
+        255
+      ],
+      "scale": 1.4054054054054055,
+      "output": [
+        640,
+        640
+      ],
+      "ppu": 180,
+      "pivot": [
+        0.5,
+        0.25
+      ],
+      "hitFrame": -1,
+      "hitTime": null,
+      "edit": null,
+      "sourceSHA256": "c1104be413de43b4dc887ef854c6fabad6c33690f1667daae33cbf3eaf3a8ad3",
+      "outputSHA256": "d1664059c963496c7ce261224baab2953440193928a013d0f3150aade36467f8"
+    },
+    {
+      "name": "Casting_Down_4",
+      "source": "Assets/素材/钓鱼_起钩.png",
+      "direction": "Down",
+      "index": 4,
+      "crop": [
+        1191,
+        65,
+        113,
+        260
+      ],
+      "sourceFoot": [
+        1246,
+        255
+      ],
+      "scale": 1.4054054054054055,
+      "output": [
+        640,
+        640
+      ],
+      "ppu": 180,
+      "pivot": [
+        0.5,
+        0.25
+      ],
+      "hitFrame": -1,
+      "hitTime": null,
+      "edit": null,
+      "sourceSHA256": "c1104be413de43b4dc887ef854c6fabad6c33690f1667daae33cbf3eaf3a8ad3",
+      "outputSHA256": "e1e25a1dcc7fada01921776328b0cd9fd29cfa6666d66ba881d7ef2d6a71b24a"
+    },
+    {
+      "name": "Casting_Left_0",
+      "source": "Assets/素材/钓鱼_起钩.png",
+      "direction": "Left",
+      "index": 0,
+      "crop": [
+        54,
+        335,
+        181,
+        210
+      ],
+      "sourceFoot": [
+        169,
+        541
+      ],
+      "scale": 1.4054054054054055,
+      "output": [
+        640,
+        640
+      ],
+      "ppu": 180,
+      "pivot": [
+        0.5,
+        0.25
+      ],
+      "hitFrame": -1,
+      "hitTime": null,
+      "edit": null,
+      "sourceSHA256": "c1104be413de43b4dc887ef854c6fabad6c33690f1667daae33cbf3eaf3a8ad3",
+      "outputSHA256": "b5f5a0130dd987119ce7e140092995481ce4cc35e370be11033c0756bec87835"
+    },
+    {
+      "name": "Casting_Left_1",
+      "source": "Assets/素材/钓鱼_起钩.png",
+      "direction": "Left",
+      "index": 1,
+      "crop": [
+        317,
+        332,
+        202,
+        213
+      ],
+      "sourceFoot": [
+        450,
+        541
+      ],
+      "scale": 1.4054054054054055,
+      "output": [
+        640,
+        640
+      ],
+      "ppu": 180,
+      "pivot": [
+        0.5,
+        0.25
+      ],
+      "hitFrame": -1,
+      "hitTime": null,
+      "edit": null,
+      "sourceSHA256": "c1104be413de43b4dc887ef854c6fabad6c33690f1667daae33cbf3eaf3a8ad3",
+      "outputSHA256": "6f2282b2f28d1c4ee5dd384c696eed4594f6112dbe6a7f7b4ebeb8b22ecb570b"
+    },
+    {
+      "name": "Casting_Left_2",
+      "source": "Assets/素材/钓鱼_起钩.png",
+      "direction": "Left",
+      "index": 2,
+      "crop": [
+        610,
+        320,
+        142,
+        224
+      ],
+      "sourceFoot": [
+        684,
+        541
+      ],
+      "scale": 1.4054054054054055,
+      "output": [
+        640,
+        640
+      ],
+      "ppu": 180,
+      "pivot": [
+        0.5,
+        0.25
+      ],
+      "hitFrame": -1,
+      "hitTime": null,
+      "edit": null,
+      "sourceSHA256": "c1104be413de43b4dc887ef854c6fabad6c33690f1667daae33cbf3eaf3a8ad3",
+      "outputSHA256": "611761b872810165b6993815edff35df136778f24e48ad31eff49edd3bc99208"
+    },
+    {
+      "name": "Casting_Left_3",
+      "source": "Assets/素材/钓鱼_起钩.png",
+      "direction": "Left",
+      "index": 3,
+      "crop": [
+        807,
+        335,
+        261,
+        209
+      ],
+      "sourceFoot": [
+        1008,
+        541
+      ],
+      "scale": 1.4054054054054055,
+      "output": [
+        640,
+        640
+      ],
+      "ppu": 180,
+      "pivot": [
+        0.5,
+        0.25
+      ],
+      "hitFrame": -1,
+      "hitTime": null,
+      "edit": null,
+      "sourceSHA256": "c1104be413de43b4dc887ef854c6fabad6c33690f1667daae33cbf3eaf3a8ad3",
+      "outputSHA256": "f6afc62194b8ec7131b546ad2c95e8bd8fbb7f63b2b90783dcb2590586998a85"
+    },
+    {
+      "name": "Casting_Left_4",
+      "source": "Assets/素材/钓鱼_起钩.png",
+      "direction": "Left",
+      "index": 4,
+      "crop": [
+        1124,
+        332,
+        229,
+        212
+      ],
+      "sourceFoot": [
+        1280,
+        541
+      ],
+      "scale": 1.4054054054054055,
+      "output": [
+        640,
+        640
+      ],
+      "ppu": 180,
+      "pivot": [
+        0.5,
+        0.25
+      ],
+      "hitFrame": -1,
+      "hitTime": null,
+      "edit": null,
+      "sourceSHA256": "c1104be413de43b4dc887ef854c6fabad6c33690f1667daae33cbf3eaf3a8ad3",
+      "outputSHA256": "d9571623d7aa2ecb3063e53192013a09187d5d7349d0e5776004d5b45730c71b"
+    },
+    {
+      "name": "Casting_Right_0",
+      "source": "Assets/素材/钓鱼_起钩.png",
+      "direction": "Right",
+      "index": 0,
+      "crop": [
+        93,
+        605,
+        183,
+        201
+      ],
+      "sourceFoot": [
+        154,
+        803
+      ],
+      "scale": 1.4054054054054055,
+      "output": [
+        640,
+        640
+      ],
+      "ppu": 180,
+      "pivot": [
+        0.5,
+        0.25
+      ],
+      "hitFrame": -1,
+      "hitTime": null,
+      "edit": null,
+      "sourceSHA256": "c1104be413de43b4dc887ef854c6fabad6c33690f1667daae33cbf3eaf3a8ad3",
+      "outputSHA256": "ef117e0f1377ce8ed80f6d41a0d74688b49a67d520c4bde24696f0f9ba59c40f"
+    },
+    {
+      "name": "Casting_Right_1",
+      "source": "Assets/素材/钓鱼_起钩.png",
+      "direction": "Right",
+      "index": 1,
+      "crop": [
+        356,
+        593,
+        202,
+        213
+      ],
+      "sourceFoot": [
+        423,
+        803
+      ],
+      "scale": 1.4054054054054055,
+      "output": [
+        640,
+        640
+      ],
+      "ppu": 180,
+      "pivot": [
+        0.5,
+        0.25
+      ],
+      "hitFrame": -1,
+      "hitTime": null,
+      "edit": null,
+      "sourceSHA256": "c1104be413de43b4dc887ef854c6fabad6c33690f1667daae33cbf3eaf3a8ad3",
+      "outputSHA256": "8558e838cfdae05137f145a4ede7d210c2e14d4e21e0ee5c5d4f17deb476a6cb"
+    },
+    {
+      "name": "Casting_Right_2",
+      "source": "Assets/素材/钓鱼_起钩.png",
+      "direction": "Right",
+      "index": 2,
+      "crop": [
+        656,
+        584,
+        140,
+        222
+      ],
+      "sourceFoot": [
+        718,
+        803
+      ],
+      "scale": 1.4054054054054055,
+      "output": [
+        640,
+        640
+      ],
+      "ppu": 180,
+      "pivot": [
+        0.5,
+        0.25
+      ],
+      "hitFrame": -1,
+      "hitTime": null,
+      "edit": null,
+      "sourceSHA256": "c1104be413de43b4dc887ef854c6fabad6c33690f1667daae33cbf3eaf3a8ad3",
+      "outputSHA256": "662d156a287503c0d3aca4f258bcc616866db64c066d6116d62412a8ed6181b5"
+    },
+    {
+      "name": "Casting_Right_3",
+      "source": "Assets/素材/钓鱼_起钩.png",
+      "direction": "Right",
+      "index": 3,
+      "crop": [
+        883,
+        605,
+        255,
+        201
+      ],
+      "sourceFoot": [
+        941,
+        803
+      ],
+      "scale": 1.4054054054054055,
+      "output": [
+        640,
+        640
+      ],
+      "ppu": 180,
+      "pivot": [
+        0.5,
+        0.25
+      ],
+      "hitFrame": -1,
+      "hitTime": null,
+      "edit": null,
+      "sourceSHA256": "c1104be413de43b4dc887ef854c6fabad6c33690f1667daae33cbf3eaf3a8ad3",
+      "outputSHA256": "cc299824d40e13947dde42211a1baafab97608676677803fe4c0fdaded9ad480"
+    },
+    {
+      "name": "Casting_Right_4",
+      "source": "Assets/素材/钓鱼_起钩.png",
+      "direction": "Right",
+      "index": 4,
+      "crop": [
+        1174,
+        605,
+        216,
+        201
+      ],
+      "sourceFoot": [
+        1236,
+        803
+      ],
+      "scale": 1.4054054054054055,
+      "output": [
+        640,
+        640
+      ],
+      "ppu": 180,
+      "pivot": [
+        0.5,
+        0.25
+      ],
+      "hitFrame": -1,
+      "hitTime": null,
+      "edit": null,
+      "sourceSHA256": "c1104be413de43b4dc887ef854c6fabad6c33690f1667daae33cbf3eaf3a8ad3",
+      "outputSHA256": "95433fb7d84ca5f24be5a44ec3573ece0b54c8538adcb976218942f09b67d3b6"
+    },
+    {
+      "name": "Casting_Up_0",
+      "source": "Assets/素材/钓鱼_起钩.png",
+      "direction": "Up",
+      "index": 0,
+      "crop": [
+        105,
+        813,
+        115,
+        273
+      ],
+      "sourceFoot": [
+        162,
+        1083
+      ],
+      "scale": 1.4054054054054055,
+      "output": [
+        640,
+        640
+      ],
+      "ppu": 180,
+      "pivot": [
+        0.5,
+        0.25
+      ],
+      "hitFrame": -1,
+      "hitTime": null,
+      "edit": null,
+      "sourceSHA256": "c1104be413de43b4dc887ef854c6fabad6c33690f1667daae33cbf3eaf3a8ad3",
+      "outputSHA256": "1bfd09f1603b05dd175a1aabc3866fc4d43789bf50a100342111f19f6d43efda"
+    },
+    {
+      "name": "Casting_Up_1",
+      "source": "Assets/素材/钓鱼_起钩.png",
+      "direction": "Up",
+      "index": 1,
+      "crop": [
+        350,
+        853,
+        163,
+        233
+      ],
+      "sourceFoot": [
+        451,
+        1083
+      ],
+      "scale": 1.4054054054054055,
+      "output": [
+        640,
+        640
+      ],
+      "ppu": 180,
+      "pivot": [
+        0.5,
+        0.25
+      ],
+      "hitFrame": -1,
+      "hitTime": null,
+      "edit": null,
+      "sourceSHA256": "c1104be413de43b4dc887ef854c6fabad6c33690f1667daae33cbf3eaf3a8ad3",
+      "outputSHA256": "993c8f2137594b721d328ad080b1594bc21fd92dfedc289093537c814f2c6feb"
+    },
+    {
+      "name": "Casting_Up_2",
+      "source": "Assets/素材/钓鱼_起钩.png",
+      "direction": "Up",
+      "index": 2,
+      "crop": [
+        579,
+        867,
+        230,
+        219
+      ],
+      "sourceFoot": [
+        744,
+        1083
+      ],
+      "scale": 1.4054054054054055,
+      "output": [
+        640,
+        640
+      ],
+      "ppu": 180,
+      "pivot": [
+        0.5,
+        0.25
+      ],
+      "hitFrame": -1,
+      "hitTime": null,
+      "edit": null,
+      "sourceSHA256": "c1104be413de43b4dc887ef854c6fabad6c33690f1667daae33cbf3eaf3a8ad3",
+      "outputSHA256": "67582c515bc6a7f6bb078b6fcd97aa2d1eb714da6c6c209a104883c55410fd80"
+    },
+    {
+      "name": "Casting_Up_3",
+      "source": "Assets/素材/钓鱼_起钩.png",
+      "direction": "Up",
+      "index": 3,
+      "crop": [
+        929,
+        812,
+        110,
+        275
+      ],
+      "sourceFoot": [
+        982,
+        1084
+      ],
+      "scale": 1.4054054054054055,
+      "output": [
+        640,
+        640
+      ],
+      "ppu": 180,
+      "pivot": [
+        0.5,
+        0.25
+      ],
+      "hitFrame": -1,
+      "hitTime": null,
+      "edit": null,
+      "sourceSHA256": "c1104be413de43b4dc887ef854c6fabad6c33690f1667daae33cbf3eaf3a8ad3",
+      "outputSHA256": "b733e4039f3f8b07da8da5f073fd0a8bb24b4aa318b6624a06fc5a83df99adf2"
+    },
+    {
+      "name": "Casting_Up_4",
+      "source": "Assets/素材/钓鱼_起钩.png",
+      "direction": "Up",
+      "index": 4,
+      "crop": [
+        1187,
+        813,
+        117,
+        274
+      ],
+      "sourceFoot": [
+        1245,
+        1084
+      ],
+      "scale": 1.4054054054054055,
+      "output": [
+        640,
+        640
+      ],
+      "ppu": 180,
+      "pivot": [
+        0.5,
+        0.25
+      ],
+      "hitFrame": -1,
+      "hitTime": null,
+      "edit": null,
+      "sourceSHA256": "c1104be413de43b4dc887ef854c6fabad6c33690f1667daae33cbf3eaf3a8ad3",
+      "outputSHA256": "08622b441be89fbf7e3ae6267997c974d3b5535b27194848fce297d040564110"
+    },
+    {
+      "name": "Waiting_Down_0",
+      "source": "Assets/素材/钓鱼_中.png",
+      "direction": "Down",
+      "index": 0,
+      "crop": [
+        117,
+        66,
+        110,
+        242
+      ],
+      "sourceFoot": [
+        173,
+        243
+      ],
+      "scale": 1.5522388059701493,
+      "output": [
+        640,
+        640
+      ],
+      "ppu": 180,
+      "pivot": [
+        0.5,
+        0.25
+      ],
+      "hitFrame": -1,
+      "hitTime": null,
+      "edit": null,
+      "sourceSHA256": "f81104d561af200731497d39fa26354ab5ba64bf2df3718c36c525c94c1f730b",
+      "outputSHA256": "be8848fc07ed76ef71ee203dff40bd41a11cc77447dc7e45e7d539b88454ee20"
+    },
+    {
+      "name": "Waiting_Down_1",
+      "source": "Assets/素材/钓鱼_中.png",
+      "direction": "Down",
+      "index": 1,
+      "crop": [
+        381,
+        62,
+        109,
+        235
+      ],
+      "sourceFoot": [
+        436,
+        242
+      ],
+      "scale": 1.5522388059701493,
+      "output": [
+        640,
+        640
+      ],
+      "ppu": 180,
+      "pivot": [
+        0.5,
+        0.25
+      ],
+      "hitFrame": -1,
+      "hitTime": null,
+      "edit": null,
+      "sourceSHA256": "f81104d561af200731497d39fa26354ab5ba64bf2df3718c36c525c94c1f730b",
+      "outputSHA256": "453ad7726c2902f049c75c61ca0c79a9882a0f97188f0583890371ee5022618c"
+    },
+    {
+      "name": "Waiting_Down_2",
+      "source": "Assets/素材/钓鱼_中.png",
+      "direction": "Down",
+      "index": 2,
+      "crop": [
+        642,
+        66,
+        111,
+        242
+      ],
+      "sourceFoot": [
+        698,
+        243
+      ],
+      "scale": 1.5522388059701493,
+      "output": [
+        640,
+        640
+      ],
+      "ppu": 180,
+      "pivot": [
+        0.5,
+        0.25
+      ],
+      "hitFrame": -1,
+      "hitTime": null,
+      "edit": null,
+      "sourceSHA256": "f81104d561af200731497d39fa26354ab5ba64bf2df3718c36c525c94c1f730b",
+      "outputSHA256": "d3e33078e1d8525c2612e723e14f43415b34614057bde8e4bc08f61b103422d4"
+    },
+    {
+      "name": "Waiting_Down_3",
+      "source": "Assets/素材/钓鱼_中.png",
+      "direction": "Down",
+      "index": 3,
+      "crop": [
+        908,
+        68,
+        109,
+        241
+      ],
+      "sourceFoot": [
+        961,
+        245
+      ],
+      "scale": 1.5522388059701493,
+      "output": [
+        640,
+        640
+      ],
+      "ppu": 180,
+      "pivot": [
+        0.5,
+        0.25
+      ],
+      "hitFrame": -1,
+      "hitTime": null,
+      "edit": null,
+      "sourceSHA256": "f81104d561af200731497d39fa26354ab5ba64bf2df3718c36c525c94c1f730b",
+      "outputSHA256": "d36d7284ca41c4f49020266c631a32493d93a785c6a0512cde58e1b77e4f7e12"
+    },
+    {
+      "name": "Waiting_Down_4",
+      "source": "Assets/素材/钓鱼_中.png",
+      "direction": "Down",
+      "index": 4,
+      "crop": [
+        1170,
+        67,
+        109,
+        241
+      ],
+      "sourceFoot": [
+        1224,
+        244
+      ],
+      "scale": 1.5522388059701493,
+      "output": [
+        640,
+        640
+      ],
+      "ppu": 180,
+      "pivot": [
+        0.5,
+        0.25
+      ],
+      "hitFrame": -1,
+      "hitTime": null,
+      "edit": null,
+      "sourceSHA256": "f81104d561af200731497d39fa26354ab5ba64bf2df3718c36c525c94c1f730b",
+      "outputSHA256": "d78bd0eb1003650a142040f785c0634083910150cc42f58bc660d58ce01ab215"
+    },
+    {
+      "name": "Waiting_Left_0",
+      "source": "Assets/素材/钓鱼_中.png",
+      "direction": "Left",
+      "index": 0,
+      "crop": [
+        47,
+        341,
+        196,
+        183
+      ],
+      "sourceFoot": [
+        175,
+        520
+      ],
+      "scale": 1.5522388059701493,
+      "output": [
+        640,
+        640
+      ],
+      "ppu": 180,
+      "pivot": [
+        0.5,
+        0.25
+      ],
+      "hitFrame": -1,
+      "hitTime": null,
+      "edit": null,
+      "sourceSHA256": "f81104d561af200731497d39fa26354ab5ba64bf2df3718c36c525c94c1f730b",
+      "outputSHA256": "bc9b0b39e0f59d9e993a282c3eb0fa01d31f2b80e9a69f1f9edb2918b86f903f"
+    },
+    {
+      "name": "Waiting_Left_1",
+      "source": "Assets/素材/钓鱼_中.png",
+      "direction": "Left",
+      "index": 1,
+      "crop": [
+        306,
+        338,
+        199,
+        186
+      ],
+      "sourceFoot": [
+        437,
+        520
+      ],
+      "scale": 1.5522388059701493,
+      "output": [
+        640,
+        640
+      ],
+      "ppu": 180,
+      "pivot": [
+        0.5,
+        0.25
+      ],
+      "hitFrame": -1,
+      "hitTime": null,
+      "edit": null,
+      "sourceSHA256": "f81104d561af200731497d39fa26354ab5ba64bf2df3718c36c525c94c1f730b",
+      "outputSHA256": "0d99fea5d275a6d2ce3cbeed01362d9522f28a5effdb41d75d7b0ee0a16edbf0"
+    },
+    {
+      "name": "Waiting_Left_2",
+      "source": "Assets/素材/钓鱼_中.png",
+      "direction": "Left",
+      "index": 2,
+      "crop": [
+        575,
+        340,
+        193,
+        184
+      ],
+      "sourceFoot": [
+        702,
+        520
+      ],
+      "scale": 1.5522388059701493,
+      "output": [
+        640,
+        640
+      ],
+      "ppu": 180,
+      "pivot": [
+        0.5,
+        0.25
+      ],
+      "hitFrame": -1,
+      "hitTime": null,
+      "edit": null,
+      "sourceSHA256": "f81104d561af200731497d39fa26354ab5ba64bf2df3718c36c525c94c1f730b",
+      "outputSHA256": "67057958356dec450bd892879858c20abaa6afd1b954e7d730e7f1ed658e087a"
+    },
+    {
+      "name": "Waiting_Left_3",
+      "source": "Assets/素材/钓鱼_中.png",
+      "direction": "Left",
+      "index": 3,
+      "crop": [
+        833,
+        341,
+        199,
+        183
+      ],
+      "sourceFoot": [
+        964,
+        520
+      ],
+      "scale": 1.5522388059701493,
+      "output": [
+        640,
+        640
+      ],
+      "ppu": 180,
+      "pivot": [
+        0.5,
+        0.25
+      ],
+      "hitFrame": -1,
+      "hitTime": null,
+      "edit": null,
+      "sourceSHA256": "f81104d561af200731497d39fa26354ab5ba64bf2df3718c36c525c94c1f730b",
+      "outputSHA256": "ad30417b77f269eef4e023e059377ee36334754ed714caefdff81822e7205697"
+    },
+    {
+      "name": "Waiting_Left_4",
+      "source": "Assets/素材/钓鱼_中.png",
+      "direction": "Left",
+      "index": 4,
+      "crop": [
+        1099,
+        341,
+        195,
+        183
+      ],
+      "sourceFoot": [
+        1227,
+        520
+      ],
+      "scale": 1.5522388059701493,
+      "output": [
+        640,
+        640
+      ],
+      "ppu": 180,
+      "pivot": [
+        0.5,
+        0.25
+      ],
+      "hitFrame": -1,
+      "hitTime": null,
+      "edit": null,
+      "sourceSHA256": "f81104d561af200731497d39fa26354ab5ba64bf2df3718c36c525c94c1f730b",
+      "outputSHA256": "3f69bc858e5d2e6bba846c25b7f076885766422850b05d0416c27666937fd61d"
+    },
+    {
+      "name": "Waiting_Right_0",
+      "source": "Assets/素材/钓鱼_中.png",
+      "direction": "Right",
+      "index": 0,
+      "crop": [
+        107,
+        602,
+        194,
+        187
+      ],
+      "sourceFoot": [
+        173,
+        787
+      ],
+      "scale": 1.5522388059701493,
+      "output": [
+        640,
+        640
+      ],
+      "ppu": 180,
+      "pivot": [
+        0.5,
+        0.25
+      ],
+      "hitFrame": -1,
+      "hitTime": null,
+      "edit": null,
+      "sourceSHA256": "f81104d561af200731497d39fa26354ab5ba64bf2df3718c36c525c94c1f730b",
+      "outputSHA256": "cec7123b4e367ab34c9dd4b4e2e5065cc834f18c90c7bbde3d344dba9614f3fd"
+    },
+    {
+      "name": "Waiting_Right_1",
+      "source": "Assets/素材/钓鱼_中.png",
+      "direction": "Right",
+      "index": 1,
+      "crop": [
+        371,
+        594,
+        204,
+        196
+      ],
+      "sourceFoot": [
+        436,
+        787
+      ],
+      "scale": 1.5522388059701493,
+      "output": [
+        640,
+        640
+      ],
+      "ppu": 180,
+      "pivot": [
+        0.5,
+        0.25
+      ],
+      "hitFrame": -1,
+      "hitTime": null,
+      "edit": null,
+      "sourceSHA256": "f81104d561af200731497d39fa26354ab5ba64bf2df3718c36c525c94c1f730b",
+      "outputSHA256": "95bf376e4634cb3f022db90e1e24b40e85cf45a1f14311c5ba589737b9d8643b"
+    },
+    {
+      "name": "Waiting_Right_2",
+      "source": "Assets/素材/钓鱼_中.png",
+      "direction": "Right",
+      "index": 2,
+      "crop": [
+        633,
+        602,
+        195,
+        188
+      ],
+      "sourceFoot": [
+        699,
+        787
+      ],
+      "scale": 1.5522388059701493,
+      "output": [
+        640,
+        640
+      ],
+      "ppu": 180,
+      "pivot": [
+        0.5,
+        0.25
+      ],
+      "hitFrame": -1,
+      "hitTime": null,
+      "edit": null,
+      "sourceSHA256": "f81104d561af200731497d39fa26354ab5ba64bf2df3718c36c525c94c1f730b",
+      "outputSHA256": "bbd23ae5f90ae376d63bc084d92d0e01c7f38bde197dbad8a7a3badf8125325d"
+    },
+    {
+      "name": "Waiting_Right_3",
+      "source": "Assets/素材/钓鱼_中.png",
+      "direction": "Right",
+      "index": 3,
+      "crop": [
+        896,
+        602,
+        195,
+        188
+      ],
+      "sourceFoot": [
+        962,
+        787
+      ],
+      "scale": 1.5522388059701493,
+      "output": [
+        640,
+        640
+      ],
+      "ppu": 180,
+      "pivot": [
+        0.5,
+        0.25
+      ],
+      "hitFrame": -1,
+      "hitTime": null,
+      "edit": null,
+      "sourceSHA256": "f81104d561af200731497d39fa26354ab5ba64bf2df3718c36c525c94c1f730b",
+      "outputSHA256": "3d8b4847c27d76f7cc097b691a39820c81f28b38b75d2360d7012188192cfb0c"
+    },
+    {
+      "name": "Waiting_Right_4",
+      "source": "Assets/素材/钓鱼_中.png",
+      "direction": "Right",
+      "index": 4,
+      "crop": [
+        1158,
+        602,
+        196,
+        188
+      ],
+      "sourceFoot": [
+        1225,
+        787
+      ],
+      "scale": 1.5522388059701493,
+      "output": [
+        640,
+        640
+      ],
+      "ppu": 180,
+      "pivot": [
+        0.5,
+        0.25
+      ],
+      "hitFrame": -1,
+      "hitTime": null,
+      "edit": null,
+      "sourceSHA256": "f81104d561af200731497d39fa26354ab5ba64bf2df3718c36c525c94c1f730b",
+      "outputSHA256": "503c2f5b26054c4415574c503c4e1e1b1509f28a867a01d23dd5cdc514b5ce0f"
+    },
+    {
+      "name": "Waiting_Up_0",
+      "source": "Assets/素材/钓鱼_中.png",
+      "direction": "Up",
+      "index": 0,
+      "crop": [
+        123,
+        839,
+        108,
+        238
+      ],
+      "sourceFoot": [
+        176,
+        1074
+      ],
+      "scale": 1.5522388059701493,
+      "output": [
+        640,
+        640
+      ],
+      "ppu": 180,
+      "pivot": [
+        0.5,
+        0.25
+      ],
+      "hitFrame": -1,
+      "hitTime": null,
+      "edit": null,
+      "sourceSHA256": "f81104d561af200731497d39fa26354ab5ba64bf2df3718c36c525c94c1f730b",
+      "outputSHA256": "5b8218d80a21ea9d3cade9d303750d1794efc18596b28431210273278caa1054"
+    },
+    {
+      "name": "Waiting_Up_1",
+      "source": "Assets/素材/钓鱼_中.png",
+      "direction": "Up",
+      "index": 1,
+      "crop": [
+        385,
+        830,
+        110,
+        247
+      ],
+      "sourceFoot": [
+        438,
+        1074
+      ],
+      "scale": 1.5522388059701493,
+      "output": [
+        640,
+        640
+      ],
+      "ppu": 180,
+      "pivot": [
+        0.5,
+        0.25
+      ],
+      "hitFrame": -1,
+      "hitTime": null,
+      "edit": null,
+      "sourceSHA256": "f81104d561af200731497d39fa26354ab5ba64bf2df3718c36c525c94c1f730b",
+      "outputSHA256": "828d9c1fbaab06bfdf534ba4493eb4e400d1b6a4a24e8769c8a6e10f4d014921"
+    },
+    {
+      "name": "Waiting_Up_2",
+      "source": "Assets/素材/钓鱼_中.png",
+      "direction": "Up",
+      "index": 2,
+      "crop": [
+        648,
+        839,
+        109,
+        238
+      ],
+      "sourceFoot": [
+        700,
+        1074
+      ],
+      "scale": 1.5522388059701493,
+      "output": [
+        640,
+        640
+      ],
+      "ppu": 180,
+      "pivot": [
+        0.5,
+        0.25
+      ],
+      "hitFrame": -1,
+      "hitTime": null,
+      "edit": null,
+      "sourceSHA256": "f81104d561af200731497d39fa26354ab5ba64bf2df3718c36c525c94c1f730b",
+      "outputSHA256": "48338d622e8c8b34b52c506a8acb707c1d118afce21b35ff155acbb3f3220a0a"
+    },
+    {
+      "name": "Waiting_Up_3",
+      "source": "Assets/素材/钓鱼_中.png",
+      "direction": "Up",
+      "index": 3,
+      "crop": [
+        911,
+        843,
+        108,
+        234
+      ],
+      "sourceFoot": [
+        963,
+        1074
+      ],
+      "scale": 1.5522388059701493,
+      "output": [
+        640,
+        640
+      ],
+      "ppu": 180,
+      "pivot": [
+        0.5,
+        0.25
+      ],
+      "hitFrame": -1,
+      "hitTime": null,
+      "edit": null,
+      "sourceSHA256": "f81104d561af200731497d39fa26354ab5ba64bf2df3718c36c525c94c1f730b",
+      "outputSHA256": "a7f1074fcedb4b81abc8cf09e0c7b50e9da2b594663d0bcb84696a1bd112dd7b"
+    },
+    {
+      "name": "Waiting_Up_4",
+      "source": "Assets/素材/钓鱼_中.png",
+      "direction": "Up",
+      "index": 4,
+      "crop": [
+        1174,
+        839,
+        108,
+        238
+      ],
+      "sourceFoot": [
+        1226,
+        1074
+      ],
+      "scale": 1.5522388059701493,
+      "output": [
+        640,
+        640
+      ],
+      "ppu": 180,
+      "pivot": [
+        0.5,
+        0.25
+      ],
+      "hitFrame": -1,
+      "hitTime": null,
+      "edit": null,
+      "sourceSHA256": "f81104d561af200731497d39fa26354ab5ba64bf2df3718c36c525c94c1f730b",
+      "outputSHA256": "45b3c93853faf4f56b3c89adaebb77fcefef2afb004d00d5308ba6ad25151a6d"
+    },
+    {
+      "name": "Reeling_Down_0",
+      "source": "Assets/素材/钓鱼_拉扯中.png",
+      "direction": "Down",
+      "index": 0,
+      "crop": [
+        68,
+        58,
+        172,
+        226
+      ],
+      "sourceFoot": [
+        178,
+        281
+      ],
+      "scale": 1.4016172506738545,
+      "output": [
+        640,
+        640
+      ],
+      "ppu": 180,
+      "pivot": [
+        0.5,
+        0.25
+      ],
+      "hitFrame": -1,
+      "hitTime": null,
+      "edit": null,
+      "sourceSHA256": "99ca7ec01e0488c8027f8b198e136966f6f7db2469fdb3dffd4eaa107550f004",
+      "outputSHA256": "9322798eb28000da1115c38e89848117ec54284ed7e6e3bbb4f033fd83608ed0"
+    },
+    {
+      "name": "Reeling_Down_1",
+      "source": "Assets/素材/钓鱼_拉扯中.png",
+      "direction": "Down",
+      "index": 1,
+      "crop": [
+        327,
+        66,
+        197,
+        218
+      ],
+      "sourceFoot": [
+        468,
+        281
+      ],
+      "scale": 1.4016172506738545,
+      "output": [
+        640,
+        640
+      ],
+      "ppu": 180,
+      "pivot": [
+        0.5,
+        0.25
+      ],
+      "hitFrame": -1,
+      "hitTime": null,
+      "edit": null,
+      "sourceSHA256": "99ca7ec01e0488c8027f8b198e136966f6f7db2469fdb3dffd4eaa107550f004",
+      "outputSHA256": "7fc59344ac3314e3505d16d421a0721e33e35a08cdab8adeec3e9f4aa9b84e2a"
+    },
+    {
+      "name": "Reeling_Down_2",
+      "source": "Assets/素材/钓鱼_拉扯中.png",
+      "direction": "Down",
+      "index": 2,
+      "crop": [
+        616,
+        62,
+        166,
+        222
+      ],
+      "sourceFoot": [
+        724,
+        281
+      ],
+      "scale": 1.4016172506738545,
+      "output": [
+        640,
+        640
+      ],
+      "ppu": 180,
+      "pivot": [
+        0.5,
+        0.25
+      ],
+      "hitFrame": -1,
+      "hitTime": null,
+      "edit": null,
+      "sourceSHA256": "99ca7ec01e0488c8027f8b198e136966f6f7db2469fdb3dffd4eaa107550f004",
+      "outputSHA256": "f0a888ca1cc56a9644eb83964bcd8931a7db7ebdb06225631fe44c6d4336a00f"
+    },
+    {
+      "name": "Reeling_Down_3",
+      "source": "Assets/素材/钓鱼_拉扯中.png",
+      "direction": "Down",
+      "index": 3,
+      "crop": [
+        872,
+        86,
+        181,
+        198
+      ],
+      "sourceFoot": [
+        986,
+        281
+      ],
+      "scale": 1.4016172506738545,
+      "output": [
+        640,
+        640
+      ],
+      "ppu": 180,
+      "pivot": [
+        0.5,
+        0.25
+      ],
+      "hitFrame": -1,
+      "hitTime": null,
+      "edit": null,
+      "sourceSHA256": "99ca7ec01e0488c8027f8b198e136966f6f7db2469fdb3dffd4eaa107550f004",
+      "outputSHA256": "2aaeb28b7b0b1eb97138cc049ae0920696effb52e22e31c48895e3061a3bc7b3"
+    },
+    {
+      "name": "Reeling_Down_4",
+      "source": "Assets/素材/钓鱼_拉扯中.png",
+      "direction": "Down",
+      "index": 4,
+      "crop": [
+        1140,
+        62,
+        168,
+        222
+      ],
+      "sourceFoot": [
+        1248,
+        281
+      ],
+      "scale": 1.4016172506738545,
+      "output": [
+        640,
+        640
+      ],
+      "ppu": 180,
+      "pivot": [
+        0.5,
+        0.25
+      ],
+      "hitFrame": -1,
+      "hitTime": null,
+      "edit": null,
+      "sourceSHA256": "99ca7ec01e0488c8027f8b198e136966f6f7db2469fdb3dffd4eaa107550f004",
+      "outputSHA256": "67cd62d8bf5cdc3eeda56415e051ff364779d43c11de007698c83513d4b196fa"
+    },
+    {
+      "name": "Reeling_Left_0",
+      "source": "Assets/素材/钓鱼_拉扯中.png",
+      "direction": "Left",
+      "index": 0,
+      "crop": [
+        68,
+        311,
+        207,
+        238
+      ],
+      "sourceFoot": [
+        199,
+        546
+      ],
+      "scale": 1.4016172506738545,
+      "output": [
+        640,
+        640
+      ],
+      "ppu": 180,
+      "pivot": [
+        0.5,
+        0.25
+      ],
+      "hitFrame": -1,
+      "hitTime": null,
+      "edit": null,
+      "sourceSHA256": "99ca7ec01e0488c8027f8b198e136966f6f7db2469fdb3dffd4eaa107550f004",
+      "outputSHA256": "3863ec6a7684f5bc4cd454ff2c0fc420b2611fccf196416c82cb0753e62e02b7"
+    },
+    {
+      "name": "Reeling_Left_1",
+      "source": "Assets/素材/钓鱼_拉扯中.png",
+      "direction": "Left",
+      "index": 1,
+      "crop": [
+        326,
+        332,
+        246,
+        217
+      ],
+      "sourceFoot": [
+        484,
+        546
+      ],
+      "scale": 1.4016172506738545,
+      "output": [
+        640,
+        640
+      ],
+      "ppu": 180,
+      "pivot": [
+        0.5,
+        0.25
+      ],
+      "hitFrame": -1,
+      "hitTime": null,
+      "edit": null,
+      "sourceSHA256": "99ca7ec01e0488c8027f8b198e136966f6f7db2469fdb3dffd4eaa107550f004",
+      "outputSHA256": "045145a23703084c71c90cbc0ad724c4be71495c3ae690acfe2912d5e2402996"
+    },
+    {
+      "name": "Reeling_Left_2",
+      "source": "Assets/素材/钓鱼_拉扯中.png",
+      "direction": "Left",
+      "index": 2,
+      "crop": [
+        624,
+        330,
+        207,
+        219
+      ],
+      "sourceFoot": [
+        741,
+        546
+      ],
+      "scale": 1.4016172506738545,
+      "output": [
+        640,
+        640
+      ],
+      "ppu": 180,
+      "pivot": [
+        0.5,
+        0.25
+      ],
+      "hitFrame": -1,
+      "hitTime": null,
+      "edit": null,
+      "sourceSHA256": "99ca7ec01e0488c8027f8b198e136966f6f7db2469fdb3dffd4eaa107550f004",
+      "outputSHA256": "639a867bbf03a46f9f07405d443f6056f6e9db73478308d7c5757ee7f6c3db3d"
+    },
+    {
+      "name": "Reeling_Left_3",
+      "source": "Assets/素材/钓鱼_拉扯中.png",
+      "direction": "Left",
+      "index": 3,
+      "crop": [
+        861,
+        353,
+        229,
+        196
+      ],
+      "sourceFoot": [
+        1001,
+        546
+      ],
+      "scale": 1.4016172506738545,
+      "output": [
+        640,
+        640
+      ],
+      "ppu": 180,
+      "pivot": [
+        0.5,
+        0.25
+      ],
+      "hitFrame": -1,
+      "hitTime": null,
+      "edit": null,
+      "sourceSHA256": "99ca7ec01e0488c8027f8b198e136966f6f7db2469fdb3dffd4eaa107550f004",
+      "outputSHA256": "c9b38c567a409b64ea1cb544290c95d3a8add3db4524883800f4e025447455bf"
+    },
+    {
+      "name": "Reeling_Left_4",
+      "source": "Assets/素材/钓鱼_拉扯中.png",
+      "direction": "Left",
+      "index": 4,
+      "crop": [
+        1140,
+        317,
+        211,
+        232
+      ],
+      "sourceFoot": [
+        1265,
+        546
+      ],
+      "scale": 1.4016172506738545,
+      "output": [
+        640,
+        640
+      ],
+      "ppu": 180,
+      "pivot": [
+        0.5,
+        0.25
+      ],
+      "hitFrame": -1,
+      "hitTime": null,
+      "edit": null,
+      "sourceSHA256": "99ca7ec01e0488c8027f8b198e136966f6f7db2469fdb3dffd4eaa107550f004",
+      "outputSHA256": "17e40408332e3f2505d58dc5b6b1e62ff0af8ce5085e9537c9a9544d8410ea59"
+    },
+    {
+      "name": "Reeling_Right_0",
+      "source": "Assets/素材/钓鱼_拉扯中.png",
+      "direction": "Right",
+      "index": 0,
+      "crop": [
+        66,
+        575,
+        207,
+        234
+      ],
+      "sourceFoot": [
+        142,
+        806
+      ],
+      "scale": 1.4016172506738545,
+      "output": [
+        640,
+        640
+      ],
+      "ppu": 180,
+      "pivot": [
+        0.5,
+        0.25
+      ],
+      "hitFrame": -1,
+      "hitTime": null,
+      "edit": null,
+      "sourceSHA256": "99ca7ec01e0488c8027f8b198e136966f6f7db2469fdb3dffd4eaa107550f004",
+      "outputSHA256": "617ee1511605ba55b2471a663b4f24f0bd5c89dd750cdfbd37ba78002e98ffee"
+    },
+    {
+      "name": "Reeling_Right_1",
+      "source": "Assets/素材/钓鱼_拉扯中.png",
+      "direction": "Right",
+      "index": 1,
+      "crop": [
+        322,
+        588,
+        227,
+        221
+      ],
+      "sourceFoot": [
+        412,
+        806
+      ],
+      "scale": 1.4016172506738545,
+      "output": [
+        640,
+        640
+      ],
+      "ppu": 180,
+      "pivot": [
+        0.5,
+        0.25
+      ],
+      "hitFrame": -1,
+      "hitTime": null,
+      "edit": null,
+      "sourceSHA256": "99ca7ec01e0488c8027f8b198e136966f6f7db2469fdb3dffd4eaa107550f004",
+      "outputSHA256": "51b8a871af4271fee254720d054e5892b51e7b6d78b3a7d60b09b8cf921ccd7a"
+    },
+    {
+      "name": "Reeling_Right_2",
+      "source": "Assets/素材/钓鱼_拉扯中.png",
+      "direction": "Right",
+      "index": 2,
+      "crop": [
+        597,
+        594,
+        210,
+        216
+      ],
+      "sourceFoot": [
+        688,
+        806
+      ],
+      "scale": 1.4016172506738545,
+      "output": [
+        640,
+        640
+      ],
+      "ppu": 180,
+      "pivot": [
+        0.5,
+        0.25
+      ],
+      "hitFrame": -1,
+      "hitTime": null,
+      "edit": null,
+      "sourceSHA256": "99ca7ec01e0488c8027f8b198e136966f6f7db2469fdb3dffd4eaa107550f004",
+      "outputSHA256": "a7fb5f1c5d9ef65b5c3cec099e24291c18b02ce3d5b9309400546f84d719fd7d"
+    },
+    {
+      "name": "Reeling_Right_3",
+      "source": "Assets/素材/钓鱼_拉扯中.png",
+      "direction": "Right",
+      "index": 3,
+      "crop": [
+        865,
+        611,
+        242,
+        198
+      ],
+      "sourceFoot": [
+        954,
+        806
+      ],
+      "scale": 1.4016172506738545,
+      "output": [
+        640,
+        640
+      ],
+      "ppu": 180,
+      "pivot": [
+        0.5,
+        0.25
+      ],
+      "hitFrame": -1,
+      "hitTime": null,
+      "edit": null,
+      "sourceSHA256": "99ca7ec01e0488c8027f8b198e136966f6f7db2469fdb3dffd4eaa107550f004",
+      "outputSHA256": "6aae0018eee80faa3954a241106bad988b8c4045f805fd52214e8e9fb2ff5aa8"
+    },
+    {
+      "name": "Reeling_Right_4",
+      "source": "Assets/素材/钓鱼_拉扯中.png",
+      "direction": "Right",
+      "index": 4,
+      "crop": [
+        1147,
+        575,
+        203,
+        235
+      ],
+      "sourceFoot": [
+        1232,
+        807
+      ],
+      "scale": 1.4016172506738545,
+      "output": [
+        640,
+        640
+      ],
+      "ppu": 180,
+      "pivot": [
+        0.5,
+        0.25
+      ],
+      "hitFrame": -1,
+      "hitTime": null,
+      "edit": null,
+      "sourceSHA256": "99ca7ec01e0488c8027f8b198e136966f6f7db2469fdb3dffd4eaa107550f004",
+      "outputSHA256": "0de71170b16ee3ef2f4eb7113b88d264f61b460949cbd5dfe0ecccfd89c45431"
+    },
+    {
+      "name": "Reeling_Up_0",
+      "source": "Assets/素材/钓鱼_拉扯中.png",
+      "direction": "Up",
+      "index": 0,
+      "crop": [
+        96,
+        817,
+        152,
+        257
+      ],
+      "sourceFoot": [
+        163,
+        1071
+      ],
+      "scale": 1.4016172506738545,
+      "output": [
+        640,
+        640
+      ],
+      "ppu": 180,
+      "pivot": [
+        0.5,
+        0.25
+      ],
+      "hitFrame": -1,
+      "hitTime": null,
+      "edit": null,
+      "sourceSHA256": "99ca7ec01e0488c8027f8b198e136966f6f7db2469fdb3dffd4eaa107550f004",
+      "outputSHA256": "1025a30ff12006393933340ca5acc03b6a9ed283ea046a597aaf39d492973d2c"
+    },
+    {
+      "name": "Reeling_Up_1",
+      "source": "Assets/素材/钓鱼_拉扯中.png",
+      "direction": "Up",
+      "index": 1,
+      "crop": [
+        375,
+        820,
+        140,
+        254
+      ],
+      "sourceFoot": [
+        440,
+        1071
+      ],
+      "scale": 1.4016172506738545,
+      "output": [
+        640,
+        640
+      ],
+      "ppu": 180,
+      "pivot": [
+        0.5,
+        0.25
+      ],
+      "hitFrame": -1,
+      "hitTime": null,
+      "edit": null,
+      "sourceSHA256": "99ca7ec01e0488c8027f8b198e136966f6f7db2469fdb3dffd4eaa107550f004",
+      "outputSHA256": "972e32a7d34a710b0ce847a5d30f5c252995ee7d261b427513a1e2631e3f2456"
+    },
+    {
+      "name": "Reeling_Up_2",
+      "source": "Assets/素材/钓鱼_拉扯中.png",
+      "direction": "Up",
+      "index": 2,
+      "crop": [
+        633,
+        814,
+        142,
+        260
+      ],
+      "sourceFoot": [
+        698,
+        1071
+      ],
+      "scale": 1.4016172506738545,
+      "output": [
+        640,
+        640
+      ],
+      "ppu": 180,
+      "pivot": [
+        0.5,
+        0.25
+      ],
+      "hitFrame": -1,
+      "hitTime": null,
+      "edit": null,
+      "sourceSHA256": "99ca7ec01e0488c8027f8b198e136966f6f7db2469fdb3dffd4eaa107550f004",
+      "outputSHA256": "63724f7aa6cb97bf396c769d0473f88035fcd168ede5e044a661d8f409e358e0"
+    },
+    {
+      "name": "Reeling_Up_3",
+      "source": "Assets/素材/钓鱼_拉扯中.png",
+      "direction": "Up",
+      "index": 3,
+      "crop": [
+        902,
+        826,
+        139,
+        244
+      ],
+      "sourceFoot": [
+        968,
+        1066
+      ],
+      "scale": 1.4016172506738545,
+      "output": [
+        640,
+        640
+      ],
+      "ppu": 180,
+      "pivot": [
+        0.5,
+        0.25
+      ],
+      "hitFrame": -1,
+      "hitTime": null,
+      "edit": null,
+      "sourceSHA256": "99ca7ec01e0488c8027f8b198e136966f6f7db2469fdb3dffd4eaa107550f004",
+      "outputSHA256": "61af3171c18dce7a67df7c80769c94d0f443c23da2d339cd7866c407b3287826"
+    },
+    {
+      "name": "Reeling_Up_4",
+      "source": "Assets/素材/钓鱼_拉扯中.png",
+      "direction": "Up",
+      "index": 4,
+      "crop": [
+        1173,
+        823,
+        136,
+        247
+      ],
+      "sourceFoot": [
+        1238,
+        1066
+      ],
+      "scale": 1.4016172506738545,
+      "output": [
+        640,
+        640
+      ],
+      "ppu": 180,
+      "pivot": [
+        0.5,
+        0.25
+      ],
+      "hitFrame": -1,
+      "hitTime": null,
+      "edit": null,
+      "sourceSHA256": "99ca7ec01e0488c8027f8b198e136966f6f7db2469fdb3dffd4eaa107550f004",
+      "outputSHA256": "352b10c3e5a8a9003110258d592be038dd47d5a840ab2e09a994a556c6fd4da2"
+    },
+    {
+      "name": "Catch_Down_0",
+      "source": "Assets/素材/钓鱼_钓起.png",
+      "direction": "Down",
+      "index": 0,
+      "crop": [
+        86,
+        79,
+        156,
+        203
+      ],
+      "sourceFoot": [
+        191,
+        279
+      ],
+      "scale": 1.5116279069767442,
+      "output": [
+        640,
+        640
+      ],
+      "ppu": 180,
+      "pivot": [
+        0.5,
+        0.25
+      ],
+      "hitFrame": -1,
+      "hitTime": null,
+      "edit": null,
+      "sourceSHA256": "a70f2a0cda09596a39261bce828250cf05bcc0f32cf9c5e89940823884fb45c0",
+      "outputSHA256": "3d34a47f43eda94364a0ccd499b0073665021b4a79401c608897cd00e7bd698c"
+    },
+    {
+      "name": "Catch_Down_1",
+      "source": "Assets/素材/钓鱼_钓起.png",
+      "direction": "Down",
+      "index": 1,
+      "crop": [
+        371,
+        39,
+        153,
+        251
+      ],
+      "sourceFoot": [
+        444,
+        286
+      ],
+      "scale": 1.5116279069767442,
+      "output": [
+        640,
+        640
+      ],
+      "ppu": 180,
+      "pivot": [
+        0.5,
+        0.25
+      ],
+      "hitFrame": -1,
+      "hitTime": null,
+      "edit": null,
+      "sourceSHA256": "a70f2a0cda09596a39261bce828250cf05bcc0f32cf9c5e89940823884fb45c0",
+      "outputSHA256": "7b17f64faa10df32a4a2ff9861cd4dae199aa4a1d86eec27e7e00da075560f74"
+    },
+    {
+      "name": "Catch_Down_2",
+      "source": "Assets/素材/钓鱼_钓起.png",
+      "direction": "Down",
+      "index": 2,
+      "crop": [
+        660,
+        34,
+        145,
+        251
+      ],
+      "sourceFoot": [
+        727,
+        282
+      ],
+      "scale": 1.5116279069767442,
+      "output": [
+        640,
+        640
+      ],
+      "ppu": 180,
+      "pivot": [
+        0.5,
+        0.25
+      ],
+      "hitFrame": -1,
+      "hitTime": null,
+      "edit": null,
+      "sourceSHA256": "a70f2a0cda09596a39261bce828250cf05bcc0f32cf9c5e89940823884fb45c0",
+      "outputSHA256": "62f807fff42f8994353777c374bd28563b49a09a5d6db595b1b0d9fedd7371a4"
+    },
+    {
+      "name": "Catch_Down_3",
+      "source": "Assets/素材/钓鱼_钓起.png",
+      "direction": "Down",
+      "index": 3,
+      "crop": [
+        903,
+        51,
+        179,
+        234
+      ],
+      "sourceFoot": [
+        994,
+        282
+      ],
+      "scale": 1.5116279069767442,
+      "output": [
+        640,
+        640
+      ],
+      "ppu": 180,
+      "pivot": [
+        0.5,
+        0.25
+      ],
+      "hitFrame": -1,
+      "hitTime": null,
+      "edit": null,
+      "sourceSHA256": "a70f2a0cda09596a39261bce828250cf05bcc0f32cf9c5e89940823884fb45c0",
+      "outputSHA256": "48a3e82cee04ad89422bce9217885fc7ecc37d2f2cbb6844a3aa1e52bfbd309f"
+    },
+    {
+      "name": "Catch_Down_4",
+      "source": "Assets/素材/钓鱼_钓起.png",
+      "direction": "Down",
+      "index": 4,
+      "crop": [
+        1182,
+        51,
+        164,
+        234
+      ],
+      "sourceFoot": [
+        1260,
+        282
+      ],
+      "scale": 1.5116279069767442,
+      "output": [
+        640,
+        640
+      ],
+      "ppu": 180,
+      "pivot": [
+        0.5,
+        0.25
+      ],
+      "hitFrame": -1,
+      "hitTime": null,
+      "edit": null,
+      "sourceSHA256": "a70f2a0cda09596a39261bce828250cf05bcc0f32cf9c5e89940823884fb45c0",
+      "outputSHA256": "e54be7cd4dc4662f19d0ced62f83d9668b44659ed1b11187d169c2014abbddb8"
+    },
+    {
+      "name": "Catch_Left_0",
+      "source": "Assets/素材/钓鱼_钓起.png",
+      "direction": "Left",
+      "index": 0,
+      "crop": [
+        81,
+        338,
+        175,
+        213
+      ],
+      "sourceFoot": [
+        206,
+        548
+      ],
+      "scale": 1.5116279069767442,
+      "output": [
+        640,
+        640
+      ],
+      "ppu": 180,
+      "pivot": [
+        0.5,
+        0.25
+      ],
+      "hitFrame": -1,
+      "hitTime": null,
+      "edit": null,
+      "sourceSHA256": "a70f2a0cda09596a39261bce828250cf05bcc0f32cf9c5e89940823884fb45c0",
+      "outputSHA256": "74524cdfb93cc4c8221d67ac384c403ca1c4e33dea3e86e214a549f494d3a3a8"
+    },
+    {
+      "name": "Catch_Left_1",
+      "source": "Assets/素材/钓鱼_钓起.png",
+      "direction": "Left",
+      "index": 1,
+      "crop": [
+        403,
+        302,
+        145,
+        253
+      ],
+      "sourceFoot": [
+        468,
+        552
+      ],
+      "scale": 1.5116279069767442,
+      "output": [
+        640,
+        640
+      ],
+      "ppu": 180,
+      "pivot": [
+        0.5,
+        0.25
+      ],
+      "hitFrame": -1,
+      "hitTime": null,
+      "edit": null,
+      "sourceSHA256": "a70f2a0cda09596a39261bce828250cf05bcc0f32cf9c5e89940823884fb45c0",
+      "outputSHA256": "d08a87748b61a4a3561f9ce48d121460337a1dfafdb49e6b058c0843befabccc"
+    },
+    {
+      "name": "Catch_Left_2",
+      "source": "Assets/素材/钓鱼_钓起.png",
+      "direction": "Left",
+      "index": 2,
+      "crop": [
+        657,
+        311,
+        150,
+        244
+      ],
+      "sourceFoot": [
+        731,
+        552
+      ],
+      "scale": 1.5116279069767442,
+      "output": [
+        640,
+        640
+      ],
+      "ppu": 180,
+      "pivot": [
+        0.5,
+        0.25
+      ],
+      "hitFrame": -1,
+      "hitTime": null,
+      "edit": null,
+      "sourceSHA256": "a70f2a0cda09596a39261bce828250cf05bcc0f32cf9c5e89940823884fb45c0",
+      "outputSHA256": "14e6c628437ca8f52952529bdaa2a877354e18551bab95adcfab287095723708"
+    },
+    {
+      "name": "Catch_Left_3",
+      "source": "Assets/素材/钓鱼_钓起.png",
+      "direction": "Left",
+      "index": 3,
+      "crop": [
+        893,
+        328,
+        155,
+        223
+      ],
+      "sourceFoot": [
+        988,
+        548
+      ],
+      "scale": 1.5116279069767442,
+      "output": [
+        640,
+        640
+      ],
+      "ppu": 180,
+      "pivot": [
+        0.5,
+        0.25
+      ],
+      "hitFrame": -1,
+      "hitTime": null,
+      "edit": null,
+      "sourceSHA256": "a70f2a0cda09596a39261bce828250cf05bcc0f32cf9c5e89940823884fb45c0",
+      "outputSHA256": "8d7f83bbda11ef878084e2bc4de68152aae934e40e312617e941b2f6b70af43c"
+    },
+    {
+      "name": "Catch_Left_4",
+      "source": "Assets/素材/钓鱼_钓起.png",
+      "direction": "Left",
+      "index": 4,
+      "crop": [
+        1167,
+        328,
+        151,
+        223
+      ],
+      "sourceFoot": [
+        1259,
+        548
+      ],
+      "scale": 1.5116279069767442,
+      "output": [
+        640,
+        640
+      ],
+      "ppu": 180,
+      "pivot": [
+        0.5,
+        0.25
+      ],
+      "hitFrame": -1,
+      "hitTime": null,
+      "edit": null,
+      "sourceSHA256": "a70f2a0cda09596a39261bce828250cf05bcc0f32cf9c5e89940823884fb45c0",
+      "outputSHA256": "167b4e35af7e92995e0332376e88449ee56e98a8731058abddef7ec0a414c293"
+    },
+    {
+      "name": "Catch_Right_0",
+      "source": "Assets/素材/钓鱼_钓起.png",
+      "direction": "Right",
+      "index": 0,
+      "crop": [
+        106,
+        596,
+        169,
+        223
+      ],
+      "sourceFoot": [
+        156,
+        816
+      ],
+      "scale": 1.5116279069767442,
+      "output": [
+        640,
+        640
+      ],
+      "ppu": 180,
+      "pivot": [
+        0.5,
+        0.25
+      ],
+      "hitFrame": -1,
+      "hitTime": null,
+      "edit": null,
+      "sourceSHA256": "a70f2a0cda09596a39261bce828250cf05bcc0f32cf9c5e89940823884fb45c0",
+      "outputSHA256": "6beeb7cd1529346ef7d06bb9316dfacfc17f814a3b89b2b18441b3953650e841"
+    },
+    {
+      "name": "Catch_Right_1",
+      "source": "Assets/素材/钓鱼_钓起.png",
+      "direction": "Right",
+      "index": 1,
+      "crop": [
+        371,
+        568,
+        162,
+        255
+      ],
+      "sourceFoot": [
+        460,
+        820
+      ],
+      "scale": 1.5116279069767442,
+      "output": [
+        640,
+        640
+      ],
+      "ppu": 180,
+      "pivot": [
+        0.5,
+        0.25
+      ],
+      "hitFrame": -1,
+      "hitTime": null,
+      "edit": null,
+      "sourceSHA256": "a70f2a0cda09596a39261bce828250cf05bcc0f32cf9c5e89940823884fb45c0",
+      "outputSHA256": "4a2bf66308a6e7912073e23ca932a63f33d4e477429958f112a7eadda79efd61"
+    },
+    {
+      "name": "Catch_Right_2",
+      "source": "Assets/素材/钓鱼_钓起.png",
+      "direction": "Right",
+      "index": 2,
+      "crop": [
+        632,
+        578,
+        189,
+        242
+      ],
+      "sourceFoot": [
+        686,
+        817
+      ],
+      "scale": 1.5116279069767442,
+      "output": [
+        640,
+        640
+      ],
+      "ppu": 180,
+      "pivot": [
+        0.5,
+        0.25
+      ],
+      "hitFrame": -1,
+      "hitTime": null,
+      "edit": null,
+      "sourceSHA256": "a70f2a0cda09596a39261bce828250cf05bcc0f32cf9c5e89940823884fb45c0",
+      "outputSHA256": "ec692878f68ed1addb3441151d83eb7aacdf631b1ec24878880e7b5aa27cc933"
+    },
+    {
+      "name": "Catch_Right_3",
+      "source": "Assets/素材/钓鱼_钓起.png",
+      "direction": "Right",
+      "index": 3,
+      "crop": [
+        928,
+        583,
+        169,
+        236
+      ],
+      "sourceFoot": [
+        1004,
+        816
+      ],
+      "scale": 1.5116279069767442,
+      "output": [
+        640,
+        640
+      ],
+      "ppu": 180,
+      "pivot": [
+        0.5,
+        0.25
+      ],
+      "hitFrame": -1,
+      "hitTime": null,
+      "edit": null,
+      "sourceSHA256": "a70f2a0cda09596a39261bce828250cf05bcc0f32cf9c5e89940823884fb45c0",
+      "outputSHA256": "b0ade3b614ecc0d57e6a6c3365969554b1fff00504eb3f3a8a6d235eca9be409"
+    },
+    {
+      "name": "Catch_Right_4",
+      "source": "Assets/素材/钓鱼_钓起.png",
+      "direction": "Right",
+      "index": 4,
+      "crop": [
+        1189,
+        583,
+        161,
+        236
+      ],
+      "sourceFoot": [
+        1260,
+        816
+      ],
+      "scale": 1.5116279069767442,
+      "output": [
+        640,
+        640
+      ],
+      "ppu": 180,
+      "pivot": [
+        0.5,
+        0.25
+      ],
+      "hitFrame": -1,
+      "hitTime": null,
+      "edit": null,
+      "sourceSHA256": "a70f2a0cda09596a39261bce828250cf05bcc0f32cf9c5e89940823884fb45c0",
+      "outputSHA256": "23ddc935a8257868ae7d5b76f8c86040dd8b32b7c81384aaabafb8a4518e9541"
+    },
+    {
+      "name": "Catch_Up_0",
+      "source": "Assets/素材/钓鱼_钓起.png",
+      "direction": "Up",
+      "index": 0,
+      "crop": [
+        112,
+        846,
+        161,
+        228
+      ],
+      "sourceFoot": [
+        172,
+        1071
+      ],
+      "scale": 1.5116279069767442,
+      "output": [
+        640,
+        640
+      ],
+      "ppu": 180,
+      "pivot": [
+        0.5,
+        0.25
+      ],
+      "hitFrame": -1,
+      "hitTime": null,
+      "edit": null,
+      "sourceSHA256": "a70f2a0cda09596a39261bce828250cf05bcc0f32cf9c5e89940823884fb45c0",
+      "outputSHA256": "f0ac8b1121706c4a71876e526cfa76be0d765626a96f625c6685880339fc1c43"
+    },
+    {
+      "name": "Catch_Up_1",
+      "source": "Assets/素材/钓鱼_钓起.png",
+      "direction": "Up",
+      "index": 1,
+      "crop": [
+        374,
+        827,
+        168,
+        252
+      ],
+      "sourceFoot": [
+        429,
+        1076
+      ],
+      "scale": 1.5116279069767442,
+      "output": [
+        640,
+        640
+      ],
+      "ppu": 180,
+      "pivot": [
+        0.5,
+        0.25
+      ],
+      "hitFrame": -1,
+      "hitTime": null,
+      "edit": null,
+      "sourceSHA256": "a70f2a0cda09596a39261bce828250cf05bcc0f32cf9c5e89940823884fb45c0",
+      "outputSHA256": "0bb075317ca4345c171f6d3f8ead42028373ec6a48139cd4ea43db23f040ac3d"
+    },
+    {
+      "name": "Catch_Up_2",
+      "source": "Assets/素材/钓鱼_钓起.png",
+      "direction": "Up",
+      "index": 2,
+      "crop": [
+        643,
+        821,
+        192,
+        258
+      ],
+      "sourceFoot": [
+        698,
+        1076
+      ],
+      "scale": 1.5116279069767442,
+      "output": [
+        640,
+        640
+      ],
+      "ppu": 180,
+      "pivot": [
+        0.5,
+        0.25
+      ],
+      "hitFrame": -1,
+      "hitTime": null,
+      "edit": null,
+      "sourceSHA256": "a70f2a0cda09596a39261bce828250cf05bcc0f32cf9c5e89940823884fb45c0",
+      "outputSHA256": "06252550e97db64180f68aa100d715f15f585736f3b08a01cb3c48c83d39442e"
+    },
+    {
+      "name": "Catch_Up_3",
+      "source": "Assets/素材/钓鱼_钓起.png",
+      "direction": "Up",
+      "index": 3,
+      "crop": [
+        889,
+        844,
+        174,
+        230
+      ],
+      "sourceFoot": [
+        984,
+        1071
+      ],
+      "scale": 1.5116279069767442,
+      "output": [
+        640,
+        640
+      ],
+      "ppu": 180,
+      "pivot": [
+        0.5,
+        0.25
+      ],
+      "hitFrame": -1,
+      "hitTime": null,
+      "edit": null,
+      "sourceSHA256": "a70f2a0cda09596a39261bce828250cf05bcc0f32cf9c5e89940823884fb45c0",
+      "outputSHA256": "0d7df4463dde1e3021dd77b94537ce72b101401cbcddc1467701852d8c781713"
+    },
+    {
+      "name": "Catch_Up_4",
+      "source": "Assets/素材/钓鱼_钓起.png",
+      "direction": "Up",
+      "index": 4,
+      "crop": [
+        1153,
+        844,
+        176,
+        230
+      ],
+      "sourceFoot": [
+        1246,
+        1071
+      ],
+      "scale": 1.5116279069767442,
+      "output": [
+        640,
+        640
+      ],
+      "ppu": 180,
+      "pivot": [
+        0.5,
+        0.25
+      ],
+      "hitFrame": -1,
+      "hitTime": null,
+      "edit": null,
+      "sourceSHA256": "a70f2a0cda09596a39261bce828250cf05bcc0f32cf9c5e89940823884fb45c0",
+      "outputSHA256": "e0c26eb20982d781c824dded52ff6fbb7c168226089123138aa808ee3af9e710"
+    }
+  ]
+}

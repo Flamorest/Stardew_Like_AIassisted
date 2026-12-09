@@ -1,0 +1,59 @@
+#if FARM_LAB_SAVE_SMOKE
+using System;
+using System.Collections;
+using System.IO;
+using System.Linq;
+using UnityEngine;
+using UnityEngine.InputSystem;
+using UnityEngine.InputSystem.LowLevel;
+using UnityEngine.UI;
+namespace FarmLab
+{
+    public sealed class Step20ReleaseProbe:MonoBehaviour
+    {
+        SaveSystem game;AnimalHusbandry h;Keyboard keyboard;Mouse mouse;string report="";int failures;float began;
+        static string Arg(string name){var args=Environment.GetCommandLineArgs();int index=Array.IndexOf(args,name);return index>=0&&index+1<args.Length?args[index+1]:null;}
+        [RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.AfterSceneLoad)]static void Init(){if(Arg("-step20-probe")!=null)new GameObject("Step20_ReleaseQA").AddComponent<Step20ReleaseProbe>();}
+        void Check(string label,bool ok){report+=(ok?"PASS ":"FAIL ")+label+"\n";if(!ok)failures++;Debug.Log("STEP20_RELEASE "+(ok?"PASS ":"FAIL ")+label);}
+        void Update(){if(Time.realtimeSinceStartup-began>120){File.WriteAllText(Arg("-step20-report"),"FAIL timeout\n"+report);Application.Quit(1);}}
+        IEnumerator Key(Key key){InputSystem.QueueStateEvent(keyboard,new KeyboardState(key));yield return new WaitForSecondsRealtime(.1f);InputSystem.QueueStateEvent(keyboard,new KeyboardState());yield return new WaitForSecondsRealtime(.1f);}
+        void At(Vector2 p,int facing=2){var body=game.inventory.GetComponent<Rigidbody2D>();body.position=p;body.linearVelocity=Vector2.zero;game.inventory.transform.position=p;game.interiors.player.SetFacing(facing);Physics2D.SyncTransforms();}
+        IEnumerator Click(Button b){Canvas.ForceUpdateCanvases();var r=(RectTransform)b.transform;var p=RectTransformUtility.WorldToScreenPoint(null,r.TransformPoint(r.rect.center));InputSystem.QueueStateEvent(mouse,new MouseState{position=p});yield return new WaitForSecondsRealtime(.1f);InputSystem.QueueStateEvent(mouse,new MouseState{position=p}.WithButton(MouseButton.Left));yield return new WaitForSecondsRealtime(.1f);InputSystem.QueueStateEvent(mouse,new MouseState{position=p});yield return new WaitForSecondsRealtime(.1f);}
+        IEnumerator Loaded(){while(game.IsRestoring)yield return null;Check("F9 completes",game.LastMessage=="Loaded");}
+        IEnumerator Photo(string name){ScreenCapture.CaptureScreenshot(Arg("-step20-report")+"-"+name+".png");yield return new WaitForSecondsRealtime(.2f);}
+        int Count(string id)=>Enumerable.Range(0,24).Where(i=>game.inventory.GetSlot(i).Item==game.Item(id)).Sum(i=>game.inventory.GetSlot(i).Count);
+        IEnumerator Feed(string building,int times)
+        {
+            var station=FindObjectsByType<AnimalStation>(FindObjectsSortMode.None).First(s=>s.buildingId==building&&!s.market&&s.gameObject.scene==game.inventory.gameObject.scene);At((Vector2)station.transform.position+Vector2.down*1.05f);yield return Key(UnityEngine.InputSystem.Key.E);Check("Real E feeder "+building,h.IsOpen);yield return Photo("Feeder-"+building);
+            for(int i=0;i<times;i++){int before=Count("hay");for(int attempt=0;attempt<3&&Count("hay")==before;attempt++){yield return new WaitForSecondsRealtime(.2f);yield return Click(h.feedButton);}Check("Real click transfers one hay "+building+" #"+i,Count("hay")==before-1);}yield return Key(UnityEngine.InputSystem.Key.Escape);
+        }
+        IEnumerator Start()
+        {
+            began=Time.realtimeSinceStartup;Application.runInBackground=true;InputSystem.settings.backgroundBehavior=InputSettings.BackgroundBehavior.IgnoreFocus;yield return null;
+            game=FindFirstObjectByType<SaveSystem>();h=game.husbandry;game.TestDirectory=Arg("-step20-dir");Directory.CreateDirectory(game.TestDirectory);game.clock.IsPaused=true;keyboard=InputSystem.AddDevice<Keyboard>("Step20Keys");mouse=InputSystem.AddDevice<Mouse>("Step20Mouse");
+            Check("Non Development /49items /4 free distinct animals",!Debug.isDebugBuild&&game.items.Length==49&&h.Animals.Count==4&&h.Animals.Select(a=>a.data.speciesId).Distinct().Count()==4);
+            var positions=h.Animals.Select(a=>a.Position).ToArray();yield return new WaitForSecondsRealtime(3);Check("Actual bounded autonomous animal movement",h.Animals.Select((a,i)=>Vector2.Distance(a.Position,positions[i])>.05f).Any(v=>v)&&h.Animals.All(a=>h.CanStand(a,a.Position)));
+            report+="FIXTURE: paused calendar, player positioning, original shop API hay purchase and direct calendar day entry. Animal feed/care/save inputs are actual Input System/uGUI; isolated slot.\n";
+            if(Arg("-step20-probe")=="write")
+            {
+                At(new Vector2(58,69));yield return new WaitForSecondsRealtime(.2f);yield return Photo("Buildings");
+                var coop=FindObjectsByType<InteriorDoor>(FindObjectsSortMode.None).First(d=>!d.isExit&&d.scenePath.EndsWith("Coop_Interior.unity"));At((Vector2)coop.transform.position+Vector2.down*1.05f);yield return Key(UnityEngine.InputSystem.Key.E);while(game.interiors.IsTransitioning)yield return null;Check("Real E final Coop entrance",game.interiors.CurrentRoom!=null&&game.interiors.CurrentRoom.gameObject.scene.name=="Coop_Interior");yield return Photo("Coop");At((Vector2)game.interiors.CurrentRoom.exit.transform.position+Vector2.up*1.05f,0);yield return Key(UnityEngine.InputSystem.Key.E);while(game.interiors.IsTransitioning)yield return null;
+                Check("Original shop API buys5 hay25G",game.interiors.originalShop.Buy(game.Item("hay"),5)&&game.wallet.Coins==275&&Count("hay")==5);yield return Feed("coop",1);yield return Feed("barn",4);Check("Each animal fed once /two independent troughs",h.Animals.All(a=>a.data.fedToday)&&h.Building("coop").hay==0&&h.Building("barn").hay==1&&Count("hay")==0);
+                game.clock.AdvanceToNextDay();while(game.dayTransition.IsTransitioning)yield return null;Check("Real day entry cow product/baby age1",h.Animals.First(a=>a.data.speciesId=="cow").data.ready&&h.Animals.All(a=>a.data.ageDays==1));
+                var door=FindObjectsByType<InteriorDoor>(FindObjectsSortMode.None).First(d=>!d.isExit&&d.scenePath.EndsWith("Barn_Interior.unity"));At((Vector2)door.transform.position+Vector2.down*1.05f);yield return Key(UnityEngine.InputSystem.Key.E);while(game.interiors.IsTransitioning)yield return null;Check("Real E enters new Barn Additive room",game.interiors.CurrentRoom!=null&&game.interiors.CurrentRoom.gameObject.scene.name=="Barn_Interior");
+                yield return new WaitForSecondsRealtime(.2f);Check("Unfed indoor animals rest instead of replaying yesterday meal",h.Animals.Where(a=>a.data.buildingId=="barn"&&!a.data.fedToday).All(a=>a.State==AnimalState.Rest));
+                var cow=h.Animals.First(a=>a.data.speciesId=="cow");for(int i=0;i<3&&cow.data.ready;i++){At(cow.Position+Vector2.down*1.05f);yield return Key(UnityEngine.InputSystem.Key.E);}Check("Real E care/collect milk into original bag",cow.data.pettedToday&&!cow.data.ready&&Count("cow_milk")==1);yield return Photo("Collected");
+                yield return Key(UnityEngine.InputSystem.Key.F5);Check("F5 writes v1 animals/feed/IDs/room",game.LastMessage=="Saved"&&game.TryRead(out var data,out _)&&data.version==1&&data.animals.Count==4&&data.husbandry.nextAnimalId==5&&data.location.roomId=="Barn_Interior");
+            }
+            else
+            {
+                yield return Key(UnityEngine.InputSystem.Key.F9);yield return Loaded();Check("Fresh-process restore business/room/milk",game.interiors.CurrentRoom!=null&&game.interiors.CurrentRoom.gameObject.scene.name=="Barn_Interior"&&h.Animals.Count==4&&h.Animals.All(a=>a.data.ageDays==1)&&Count("cow_milk")==1&&game.wallet.Coins==275);
+                var saved=JsonUtility.FromJson<SaveData>(File.ReadAllText(game.SavePath));int[] ids=h.Animals.Select(a=>a.data.animalId).ToArray();int count=h.Animals.Count;h.SettleDay();h.SettleDay();Check("Same-date entry no repeat growth/feed",h.Animals.All(a=>a.data.ageDays==1)&&h.Capture().coopHay==saved.husbandry.coopHay&&h.Capture().barnHay==saved.husbandry.barnHay);
+                yield return Key(UnityEngine.InputSystem.Key.F9);yield return Loaded();Check("Repeated F9 no duplicate/free starters",h.Animals.Count==count&&h.Animals.Select(a=>a.data.animalId).SequenceEqual(ids)&&FindObjectsByType<FarmAnimal>(FindObjectsSortMode.None).Length==4);yield return Photo("Loaded");
+                Check("Visible Barn animals and hidden Coop",h.Animals.Count(a=>a.GetComponent<SpriteRenderer>().enabled)==3);Check("Original NPC/pathfinder registry intact",game.npcs.Length==4&&FindObjectsByType<GridPathfinder>(FindObjectsSortMode.None).Length==1);
+            }
+            Check("Isolated test slot",game.SavePath.Contains("Step20")&&!game.SavePath.Contains("LocalLow"));File.WriteAllText(Arg("-step20-report"),(failures==0?"PASS":"FAIL")+" mode="+Arg("-step20-probe")+"\n"+report+"slot="+game.SavePath+"\nUnity="+Application.unityVersion+"\n");Application.Quit(failures==0?0:1);
+        }
+    }
+}
+#endif

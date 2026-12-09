@@ -1,0 +1,4133 @@
+[
+  {
+    "name": "chick_Down_0",
+    "source": "Assets/\u7d20\u6750/Chick (Brown).png",
+    "rectTopLeft": [
+      0,
+      0,
+      16,
+      16
+    ],
+    "size": [
+      16,
+      16
+    ],
+    "ppu": 16,
+    "pivot": [
+      0.5,
+      0.125
+    ],
+    "flipX": false,
+    "alphaBounds": [
+      4,
+      7,
+      11,
+      16
+    ],
+    "sourceSHA256": "601b008250b294c67b8c8691989c4a9144dc6ec18c38f6bd6f5d66b9e5d1ab4f"
+  },
+  {
+    "name": "chick_Down_1",
+    "source": "Assets/\u7d20\u6750/Chick (Brown).png",
+    "rectTopLeft": [
+      16,
+      0,
+      16,
+      16
+    ],
+    "size": [
+      16,
+      16
+    ],
+    "ppu": 16,
+    "pivot": [
+      0.5,
+      0.125
+    ],
+    "flipX": false,
+    "alphaBounds": [
+      4,
+      8,
+      11,
+      16
+    ],
+    "sourceSHA256": "601b008250b294c67b8c8691989c4a9144dc6ec18c38f6bd6f5d66b9e5d1ab4f"
+  },
+  {
+    "name": "chick_Down_2",
+    "source": "Assets/\u7d20\u6750/Chick (Brown).png",
+    "rectTopLeft": [
+      32,
+      0,
+      16,
+      16
+    ],
+    "size": [
+      16,
+      16
+    ],
+    "ppu": 16,
+    "pivot": [
+      0.5,
+      0.125
+    ],
+    "flipX": false,
+    "alphaBounds": [
+      4,
+      7,
+      11,
+      16
+    ],
+    "sourceSHA256": "601b008250b294c67b8c8691989c4a9144dc6ec18c38f6bd6f5d66b9e5d1ab4f"
+  },
+  {
+    "name": "chick_Down_3",
+    "source": "Assets/\u7d20\u6750/Chick (Brown).png",
+    "rectTopLeft": [
+      48,
+      0,
+      16,
+      16
+    ],
+    "size": [
+      16,
+      16
+    ],
+    "ppu": 16,
+    "pivot": [
+      0.5,
+      0.125
+    ],
+    "flipX": false,
+    "alphaBounds": [
+      4,
+      8,
+      11,
+      16
+    ],
+    "sourceSHA256": "601b008250b294c67b8c8691989c4a9144dc6ec18c38f6bd6f5d66b9e5d1ab4f"
+  },
+  {
+    "name": "chick_Right_0",
+    "source": "Assets/\u7d20\u6750/Chick (Brown).png",
+    "rectTopLeft": [
+      0,
+      16,
+      16,
+      16
+    ],
+    "size": [
+      16,
+      16
+    ],
+    "ppu": 16,
+    "pivot": [
+      0.5,
+      0.125
+    ],
+    "flipX": false,
+    "alphaBounds": [
+      4,
+      7,
+      13,
+      16
+    ],
+    "sourceSHA256": "601b008250b294c67b8c8691989c4a9144dc6ec18c38f6bd6f5d66b9e5d1ab4f"
+  },
+  {
+    "name": "chick_Right_1",
+    "source": "Assets/\u7d20\u6750/Chick (Brown).png",
+    "rectTopLeft": [
+      16,
+      16,
+      16,
+      16
+    ],
+    "size": [
+      16,
+      16
+    ],
+    "ppu": 16,
+    "pivot": [
+      0.5,
+      0.125
+    ],
+    "flipX": false,
+    "alphaBounds": [
+      3,
+      8,
+      13,
+      16
+    ],
+    "sourceSHA256": "601b008250b294c67b8c8691989c4a9144dc6ec18c38f6bd6f5d66b9e5d1ab4f"
+  },
+  {
+    "name": "chick_Right_2",
+    "source": "Assets/\u7d20\u6750/Chick (Brown).png",
+    "rectTopLeft": [
+      32,
+      16,
+      16,
+      16
+    ],
+    "size": [
+      16,
+      16
+    ],
+    "ppu": 16,
+    "pivot": [
+      0.5,
+      0.125
+    ],
+    "flipX": false,
+    "alphaBounds": [
+      4,
+      7,
+      13,
+      16
+    ],
+    "sourceSHA256": "601b008250b294c67b8c8691989c4a9144dc6ec18c38f6bd6f5d66b9e5d1ab4f"
+  },
+  {
+    "name": "chick_Right_3",
+    "source": "Assets/\u7d20\u6750/Chick (Brown).png",
+    "rectTopLeft": [
+      48,
+      16,
+      16,
+      16
+    ],
+    "size": [
+      16,
+      16
+    ],
+    "ppu": 16,
+    "pivot": [
+      0.5,
+      0.125
+    ],
+    "flipX": false,
+    "alphaBounds": [
+      4,
+      8,
+      13,
+      16
+    ],
+    "sourceSHA256": "601b008250b294c67b8c8691989c4a9144dc6ec18c38f6bd6f5d66b9e5d1ab4f"
+  },
+  {
+    "name": "chick_Up_0",
+    "source": "Assets/\u7d20\u6750/Chick (Brown).png",
+    "rectTopLeft": [
+      0,
+      32,
+      16,
+      16
+    ],
+    "size": [
+      16,
+      16
+    ],
+    "ppu": 16,
+    "pivot": [
+      0.5,
+      0.125
+    ],
+    "flipX": false,
+    "alphaBounds": [
+      4,
+      6,
+      11,
+      16
+    ],
+    "sourceSHA256": "601b008250b294c67b8c8691989c4a9144dc6ec18c38f6bd6f5d66b9e5d1ab4f"
+  },
+  {
+    "name": "chick_Up_1",
+    "source": "Assets/\u7d20\u6750/Chick (Brown).png",
+    "rectTopLeft": [
+      16,
+      32,
+      16,
+      16
+    ],
+    "size": [
+      16,
+      16
+    ],
+    "ppu": 16,
+    "pivot": [
+      0.5,
+      0.125
+    ],
+    "flipX": false,
+    "alphaBounds": [
+      4,
+      7,
+      11,
+      16
+    ],
+    "sourceSHA256": "601b008250b294c67b8c8691989c4a9144dc6ec18c38f6bd6f5d66b9e5d1ab4f"
+  },
+  {
+    "name": "chick_Up_2",
+    "source": "Assets/\u7d20\u6750/Chick (Brown).png",
+    "rectTopLeft": [
+      32,
+      32,
+      16,
+      16
+    ],
+    "size": [
+      16,
+      16
+    ],
+    "ppu": 16,
+    "pivot": [
+      0.5,
+      0.125
+    ],
+    "flipX": false,
+    "alphaBounds": [
+      4,
+      6,
+      11,
+      16
+    ],
+    "sourceSHA256": "601b008250b294c67b8c8691989c4a9144dc6ec18c38f6bd6f5d66b9e5d1ab4f"
+  },
+  {
+    "name": "chick_Up_3",
+    "source": "Assets/\u7d20\u6750/Chick (Brown).png",
+    "rectTopLeft": [
+      48,
+      32,
+      16,
+      16
+    ],
+    "size": [
+      16,
+      16
+    ],
+    "ppu": 16,
+    "pivot": [
+      0.5,
+      0.125
+    ],
+    "flipX": false,
+    "alphaBounds": [
+      4,
+      7,
+      11,
+      16
+    ],
+    "sourceSHA256": "601b008250b294c67b8c8691989c4a9144dc6ec18c38f6bd6f5d66b9e5d1ab4f"
+  },
+  {
+    "name": "chick_Left_0",
+    "source": "Assets/\u7d20\u6750/Chick (Brown).png",
+    "rectTopLeft": [
+      0,
+      48,
+      16,
+      16
+    ],
+    "size": [
+      16,
+      16
+    ],
+    "ppu": 16,
+    "pivot": [
+      0.5,
+      0.125
+    ],
+    "flipX": false,
+    "alphaBounds": [
+      3,
+      7,
+      12,
+      16
+    ],
+    "sourceSHA256": "601b008250b294c67b8c8691989c4a9144dc6ec18c38f6bd6f5d66b9e5d1ab4f"
+  },
+  {
+    "name": "chick_Left_1",
+    "source": "Assets/\u7d20\u6750/Chick (Brown).png",
+    "rectTopLeft": [
+      16,
+      48,
+      16,
+      16
+    ],
+    "size": [
+      16,
+      16
+    ],
+    "ppu": 16,
+    "pivot": [
+      0.5,
+      0.125
+    ],
+    "flipX": false,
+    "alphaBounds": [
+      3,
+      8,
+      12,
+      16
+    ],
+    "sourceSHA256": "601b008250b294c67b8c8691989c4a9144dc6ec18c38f6bd6f5d66b9e5d1ab4f"
+  },
+  {
+    "name": "chick_Left_2",
+    "source": "Assets/\u7d20\u6750/Chick (Brown).png",
+    "rectTopLeft": [
+      32,
+      48,
+      16,
+      16
+    ],
+    "size": [
+      16,
+      16
+    ],
+    "ppu": 16,
+    "pivot": [
+      0.5,
+      0.125
+    ],
+    "flipX": false,
+    "alphaBounds": [
+      3,
+      7,
+      12,
+      16
+    ],
+    "sourceSHA256": "601b008250b294c67b8c8691989c4a9144dc6ec18c38f6bd6f5d66b9e5d1ab4f"
+  },
+  {
+    "name": "chick_Left_3",
+    "source": "Assets/\u7d20\u6750/Chick (Brown).png",
+    "rectTopLeft": [
+      48,
+      48,
+      16,
+      16
+    ],
+    "size": [
+      16,
+      16
+    ],
+    "ppu": 16,
+    "pivot": [
+      0.5,
+      0.125
+    ],
+    "flipX": false,
+    "alphaBounds": [
+      3,
+      8,
+      13,
+      16
+    ],
+    "sourceSHA256": "601b008250b294c67b8c8691989c4a9144dc6ec18c38f6bd6f5d66b9e5d1ab4f"
+  },
+  {
+    "name": "chicken_Down_0",
+    "source": "Assets/\u7d20\u6750/Chicken (Brown).png",
+    "rectTopLeft": [
+      0,
+      0,
+      16,
+      16
+    ],
+    "size": [
+      16,
+      16
+    ],
+    "ppu": 16,
+    "pivot": [
+      0.5,
+      0.125
+    ],
+    "flipX": false,
+    "alphaBounds": [
+      0,
+      0,
+      16,
+      16
+    ],
+    "sourceSHA256": "57e0740eeaf5b886694155803d0ef58f58c5ff0557501286104623525c616088"
+  },
+  {
+    "name": "chicken_Down_1",
+    "source": "Assets/\u7d20\u6750/Chicken (Brown).png",
+    "rectTopLeft": [
+      16,
+      0,
+      16,
+      16
+    ],
+    "size": [
+      16,
+      16
+    ],
+    "ppu": 16,
+    "pivot": [
+      0.5,
+      0.125
+    ],
+    "flipX": false,
+    "alphaBounds": [
+      0,
+      1,
+      16,
+      16
+    ],
+    "sourceSHA256": "57e0740eeaf5b886694155803d0ef58f58c5ff0557501286104623525c616088"
+  },
+  {
+    "name": "chicken_Down_2",
+    "source": "Assets/\u7d20\u6750/Chicken (Brown).png",
+    "rectTopLeft": [
+      32,
+      0,
+      16,
+      16
+    ],
+    "size": [
+      16,
+      16
+    ],
+    "ppu": 16,
+    "pivot": [
+      0.5,
+      0.125
+    ],
+    "flipX": false,
+    "alphaBounds": [
+      0,
+      0,
+      16,
+      16
+    ],
+    "sourceSHA256": "57e0740eeaf5b886694155803d0ef58f58c5ff0557501286104623525c616088"
+  },
+  {
+    "name": "chicken_Down_3",
+    "source": "Assets/\u7d20\u6750/Chicken (Brown).png",
+    "rectTopLeft": [
+      48,
+      0,
+      16,
+      16
+    ],
+    "size": [
+      16,
+      16
+    ],
+    "ppu": 16,
+    "pivot": [
+      0.5,
+      0.125
+    ],
+    "flipX": false,
+    "alphaBounds": [
+      0,
+      1,
+      16,
+      16
+    ],
+    "sourceSHA256": "57e0740eeaf5b886694155803d0ef58f58c5ff0557501286104623525c616088"
+  },
+  {
+    "name": "chicken_Right_0",
+    "source": "Assets/\u7d20\u6750/Chicken (Brown).png",
+    "rectTopLeft": [
+      0,
+      16,
+      16,
+      16
+    ],
+    "size": [
+      16,
+      16
+    ],
+    "ppu": 16,
+    "pivot": [
+      0.5,
+      0.125
+    ],
+    "flipX": false,
+    "alphaBounds": [
+      0,
+      0,
+      16,
+      16
+    ],
+    "sourceSHA256": "57e0740eeaf5b886694155803d0ef58f58c5ff0557501286104623525c616088"
+  },
+  {
+    "name": "chicken_Right_1",
+    "source": "Assets/\u7d20\u6750/Chicken (Brown).png",
+    "rectTopLeft": [
+      16,
+      16,
+      16,
+      16
+    ],
+    "size": [
+      16,
+      16
+    ],
+    "ppu": 16,
+    "pivot": [
+      0.5,
+      0.125
+    ],
+    "flipX": false,
+    "alphaBounds": [
+      0,
+      1,
+      16,
+      16
+    ],
+    "sourceSHA256": "57e0740eeaf5b886694155803d0ef58f58c5ff0557501286104623525c616088"
+  },
+  {
+    "name": "chicken_Right_2",
+    "source": "Assets/\u7d20\u6750/Chicken (Brown).png",
+    "rectTopLeft": [
+      32,
+      16,
+      16,
+      16
+    ],
+    "size": [
+      16,
+      16
+    ],
+    "ppu": 16,
+    "pivot": [
+      0.5,
+      0.125
+    ],
+    "flipX": false,
+    "alphaBounds": [
+      0,
+      0,
+      16,
+      16
+    ],
+    "sourceSHA256": "57e0740eeaf5b886694155803d0ef58f58c5ff0557501286104623525c616088"
+  },
+  {
+    "name": "chicken_Right_3",
+    "source": "Assets/\u7d20\u6750/Chicken (Brown).png",
+    "rectTopLeft": [
+      48,
+      16,
+      16,
+      16
+    ],
+    "size": [
+      16,
+      16
+    ],
+    "ppu": 16,
+    "pivot": [
+      0.5,
+      0.125
+    ],
+    "flipX": false,
+    "alphaBounds": [
+      0,
+      1,
+      16,
+      16
+    ],
+    "sourceSHA256": "57e0740eeaf5b886694155803d0ef58f58c5ff0557501286104623525c616088"
+  },
+  {
+    "name": "chicken_Up_0",
+    "source": "Assets/\u7d20\u6750/Chicken (Brown).png",
+    "rectTopLeft": [
+      0,
+      32,
+      16,
+      16
+    ],
+    "size": [
+      16,
+      16
+    ],
+    "ppu": 16,
+    "pivot": [
+      0.5,
+      0.125
+    ],
+    "flipX": false,
+    "alphaBounds": [
+      1,
+      0,
+      15,
+      16
+    ],
+    "sourceSHA256": "57e0740eeaf5b886694155803d0ef58f58c5ff0557501286104623525c616088"
+  },
+  {
+    "name": "chicken_Up_1",
+    "source": "Assets/\u7d20\u6750/Chicken (Brown).png",
+    "rectTopLeft": [
+      16,
+      32,
+      16,
+      16
+    ],
+    "size": [
+      16,
+      16
+    ],
+    "ppu": 16,
+    "pivot": [
+      0.5,
+      0.125
+    ],
+    "flipX": false,
+    "alphaBounds": [
+      1,
+      1,
+      15,
+      16
+    ],
+    "sourceSHA256": "57e0740eeaf5b886694155803d0ef58f58c5ff0557501286104623525c616088"
+  },
+  {
+    "name": "chicken_Up_2",
+    "source": "Assets/\u7d20\u6750/Chicken (Brown).png",
+    "rectTopLeft": [
+      32,
+      32,
+      16,
+      16
+    ],
+    "size": [
+      16,
+      16
+    ],
+    "ppu": 16,
+    "pivot": [
+      0.5,
+      0.125
+    ],
+    "flipX": false,
+    "alphaBounds": [
+      1,
+      0,
+      15,
+      16
+    ],
+    "sourceSHA256": "57e0740eeaf5b886694155803d0ef58f58c5ff0557501286104623525c616088"
+  },
+  {
+    "name": "chicken_Up_3",
+    "source": "Assets/\u7d20\u6750/Chicken (Brown).png",
+    "rectTopLeft": [
+      48,
+      32,
+      16,
+      16
+    ],
+    "size": [
+      16,
+      16
+    ],
+    "ppu": 16,
+    "pivot": [
+      0.5,
+      0.125
+    ],
+    "flipX": false,
+    "alphaBounds": [
+      1,
+      1,
+      15,
+      16
+    ],
+    "sourceSHA256": "57e0740eeaf5b886694155803d0ef58f58c5ff0557501286104623525c616088"
+  },
+  {
+    "name": "chicken_Left_0",
+    "source": "Assets/\u7d20\u6750/Chicken (Brown).png",
+    "rectTopLeft": [
+      0,
+      48,
+      16,
+      16
+    ],
+    "size": [
+      16,
+      16
+    ],
+    "ppu": 16,
+    "pivot": [
+      0.5,
+      0.125
+    ],
+    "flipX": false,
+    "alphaBounds": [
+      0,
+      0,
+      16,
+      16
+    ],
+    "sourceSHA256": "57e0740eeaf5b886694155803d0ef58f58c5ff0557501286104623525c616088"
+  },
+  {
+    "name": "chicken_Left_1",
+    "source": "Assets/\u7d20\u6750/Chicken (Brown).png",
+    "rectTopLeft": [
+      16,
+      48,
+      16,
+      16
+    ],
+    "size": [
+      16,
+      16
+    ],
+    "ppu": 16,
+    "pivot": [
+      0.5,
+      0.125
+    ],
+    "flipX": false,
+    "alphaBounds": [
+      0,
+      1,
+      16,
+      16
+    ],
+    "sourceSHA256": "57e0740eeaf5b886694155803d0ef58f58c5ff0557501286104623525c616088"
+  },
+  {
+    "name": "chicken_Left_2",
+    "source": "Assets/\u7d20\u6750/Chicken (Brown).png",
+    "rectTopLeft": [
+      32,
+      48,
+      16,
+      16
+    ],
+    "size": [
+      16,
+      16
+    ],
+    "ppu": 16,
+    "pivot": [
+      0.5,
+      0.125
+    ],
+    "flipX": false,
+    "alphaBounds": [
+      0,
+      0,
+      16,
+      16
+    ],
+    "sourceSHA256": "57e0740eeaf5b886694155803d0ef58f58c5ff0557501286104623525c616088"
+  },
+  {
+    "name": "chicken_Left_3",
+    "source": "Assets/\u7d20\u6750/Chicken (Brown).png",
+    "rectTopLeft": [
+      48,
+      48,
+      16,
+      16
+    ],
+    "size": [
+      16,
+      16
+    ],
+    "ppu": 16,
+    "pivot": [
+      0.5,
+      0.125
+    ],
+    "flipX": false,
+    "alphaBounds": [
+      0,
+      1,
+      16,
+      16
+    ],
+    "sourceSHA256": "57e0740eeaf5b886694155803d0ef58f58c5ff0557501286104623525c616088"
+  },
+  {
+    "name": "cow_brown_Down_0",
+    "source": "Assets/\u7d20\u6750/Cow (Brown).png",
+    "rectTopLeft": [
+      0,
+      0,
+      32,
+      32
+    ],
+    "size": [
+      32,
+      32
+    ],
+    "ppu": 16,
+    "pivot": [
+      0.5,
+      0.125
+    ],
+    "flipX": false,
+    "alphaBounds": [
+      8,
+      6,
+      25,
+      32
+    ],
+    "sourceSHA256": "f95e3b10ceb8163e7a94d8e65457d40fa671270fae41488772a2770844bbdab9"
+  },
+  {
+    "name": "cow_brown_Down_1",
+    "source": "Assets/\u7d20\u6750/Cow (Brown).png",
+    "rectTopLeft": [
+      32,
+      0,
+      32,
+      32
+    ],
+    "size": [
+      32,
+      32
+    ],
+    "ppu": 16,
+    "pivot": [
+      0.5,
+      0.125
+    ],
+    "flipX": false,
+    "alphaBounds": [
+      8,
+      7,
+      25,
+      32
+    ],
+    "sourceSHA256": "f95e3b10ceb8163e7a94d8e65457d40fa671270fae41488772a2770844bbdab9"
+  },
+  {
+    "name": "cow_brown_Down_2",
+    "source": "Assets/\u7d20\u6750/Cow (Brown).png",
+    "rectTopLeft": [
+      64,
+      0,
+      32,
+      32
+    ],
+    "size": [
+      32,
+      32
+    ],
+    "ppu": 16,
+    "pivot": [
+      0.5,
+      0.125
+    ],
+    "flipX": false,
+    "alphaBounds": [
+      8,
+      6,
+      25,
+      32
+    ],
+    "sourceSHA256": "f95e3b10ceb8163e7a94d8e65457d40fa671270fae41488772a2770844bbdab9"
+  },
+  {
+    "name": "cow_brown_Down_3",
+    "source": "Assets/\u7d20\u6750/Cow (Brown).png",
+    "rectTopLeft": [
+      96,
+      0,
+      32,
+      32
+    ],
+    "size": [
+      32,
+      32
+    ],
+    "ppu": 16,
+    "pivot": [
+      0.5,
+      0.125
+    ],
+    "flipX": false,
+    "alphaBounds": [
+      8,
+      7,
+      25,
+      32
+    ],
+    "sourceSHA256": "f95e3b10ceb8163e7a94d8e65457d40fa671270fae41488772a2770844bbdab9"
+  },
+  {
+    "name": "cow_brown_Right_0",
+    "source": "Assets/\u7d20\u6750/Cow (Brown).png",
+    "rectTopLeft": [
+      0,
+      32,
+      32,
+      32
+    ],
+    "size": [
+      32,
+      32
+    ],
+    "ppu": 16,
+    "pivot": [
+      0.5,
+      0.125
+    ],
+    "flipX": false,
+    "alphaBounds": [
+      2,
+      9,
+      32,
+      32
+    ],
+    "sourceSHA256": "f95e3b10ceb8163e7a94d8e65457d40fa671270fae41488772a2770844bbdab9"
+  },
+  {
+    "name": "cow_brown_Right_1",
+    "source": "Assets/\u7d20\u6750/Cow (Brown).png",
+    "rectTopLeft": [
+      32,
+      32,
+      32,
+      32
+    ],
+    "size": [
+      32,
+      32
+    ],
+    "ppu": 16,
+    "pivot": [
+      0.5,
+      0.125
+    ],
+    "flipX": false,
+    "alphaBounds": [
+      2,
+      10,
+      32,
+      32
+    ],
+    "sourceSHA256": "f95e3b10ceb8163e7a94d8e65457d40fa671270fae41488772a2770844bbdab9"
+  },
+  {
+    "name": "cow_brown_Right_2",
+    "source": "Assets/\u7d20\u6750/Cow (Brown).png",
+    "rectTopLeft": [
+      64,
+      32,
+      32,
+      32
+    ],
+    "size": [
+      32,
+      32
+    ],
+    "ppu": 16,
+    "pivot": [
+      0.5,
+      0.125
+    ],
+    "flipX": false,
+    "alphaBounds": [
+      2,
+      9,
+      32,
+      32
+    ],
+    "sourceSHA256": "f95e3b10ceb8163e7a94d8e65457d40fa671270fae41488772a2770844bbdab9"
+  },
+  {
+    "name": "cow_brown_Right_3",
+    "source": "Assets/\u7d20\u6750/Cow (Brown).png",
+    "rectTopLeft": [
+      96,
+      32,
+      32,
+      32
+    ],
+    "size": [
+      32,
+      32
+    ],
+    "ppu": 16,
+    "pivot": [
+      0.5,
+      0.125
+    ],
+    "flipX": false,
+    "alphaBounds": [
+      2,
+      10,
+      32,
+      32
+    ],
+    "sourceSHA256": "f95e3b10ceb8163e7a94d8e65457d40fa671270fae41488772a2770844bbdab9"
+  },
+  {
+    "name": "cow_brown_Up_0",
+    "source": "Assets/\u7d20\u6750/Cow (Brown).png",
+    "rectTopLeft": [
+      0,
+      64,
+      32,
+      32
+    ],
+    "size": [
+      32,
+      32
+    ],
+    "ppu": 16,
+    "pivot": [
+      0.5,
+      0.125
+    ],
+    "flipX": false,
+    "alphaBounds": [
+      8,
+      4,
+      25,
+      32
+    ],
+    "sourceSHA256": "f95e3b10ceb8163e7a94d8e65457d40fa671270fae41488772a2770844bbdab9"
+  },
+  {
+    "name": "cow_brown_Up_1",
+    "source": "Assets/\u7d20\u6750/Cow (Brown).png",
+    "rectTopLeft": [
+      32,
+      64,
+      32,
+      32
+    ],
+    "size": [
+      32,
+      32
+    ],
+    "ppu": 16,
+    "pivot": [
+      0.5,
+      0.125
+    ],
+    "flipX": false,
+    "alphaBounds": [
+      8,
+      5,
+      25,
+      32
+    ],
+    "sourceSHA256": "f95e3b10ceb8163e7a94d8e65457d40fa671270fae41488772a2770844bbdab9"
+  },
+  {
+    "name": "cow_brown_Up_2",
+    "source": "Assets/\u7d20\u6750/Cow (Brown).png",
+    "rectTopLeft": [
+      64,
+      64,
+      32,
+      32
+    ],
+    "size": [
+      32,
+      32
+    ],
+    "ppu": 16,
+    "pivot": [
+      0.5,
+      0.125
+    ],
+    "flipX": false,
+    "alphaBounds": [
+      8,
+      4,
+      25,
+      32
+    ],
+    "sourceSHA256": "f95e3b10ceb8163e7a94d8e65457d40fa671270fae41488772a2770844bbdab9"
+  },
+  {
+    "name": "cow_brown_Up_3",
+    "source": "Assets/\u7d20\u6750/Cow (Brown).png",
+    "rectTopLeft": [
+      96,
+      64,
+      32,
+      32
+    ],
+    "size": [
+      32,
+      32
+    ],
+    "ppu": 16,
+    "pivot": [
+      0.5,
+      0.125
+    ],
+    "flipX": false,
+    "alphaBounds": [
+      8,
+      5,
+      25,
+      32
+    ],
+    "sourceSHA256": "f95e3b10ceb8163e7a94d8e65457d40fa671270fae41488772a2770844bbdab9"
+  },
+  {
+    "name": "cow_brown_Left_0",
+    "source": "Assets/\u7d20\u6750/Cow (Brown).png",
+    "rectTopLeft": [
+      0,
+      32,
+      32,
+      32
+    ],
+    "size": [
+      32,
+      32
+    ],
+    "ppu": 16,
+    "pivot": [
+      0.5,
+      0.125
+    ],
+    "flipX": true,
+    "alphaBounds": [
+      2,
+      9,
+      32,
+      32
+    ],
+    "sourceSHA256": "f95e3b10ceb8163e7a94d8e65457d40fa671270fae41488772a2770844bbdab9"
+  },
+  {
+    "name": "cow_brown_Left_1",
+    "source": "Assets/\u7d20\u6750/Cow (Brown).png",
+    "rectTopLeft": [
+      32,
+      32,
+      32,
+      32
+    ],
+    "size": [
+      32,
+      32
+    ],
+    "ppu": 16,
+    "pivot": [
+      0.5,
+      0.125
+    ],
+    "flipX": true,
+    "alphaBounds": [
+      2,
+      10,
+      32,
+      32
+    ],
+    "sourceSHA256": "f95e3b10ceb8163e7a94d8e65457d40fa671270fae41488772a2770844bbdab9"
+  },
+  {
+    "name": "cow_brown_Left_2",
+    "source": "Assets/\u7d20\u6750/Cow (Brown).png",
+    "rectTopLeft": [
+      64,
+      32,
+      32,
+      32
+    ],
+    "size": [
+      32,
+      32
+    ],
+    "ppu": 16,
+    "pivot": [
+      0.5,
+      0.125
+    ],
+    "flipX": true,
+    "alphaBounds": [
+      2,
+      9,
+      32,
+      32
+    ],
+    "sourceSHA256": "f95e3b10ceb8163e7a94d8e65457d40fa671270fae41488772a2770844bbdab9"
+  },
+  {
+    "name": "cow_brown_Left_3",
+    "source": "Assets/\u7d20\u6750/Cow (Brown).png",
+    "rectTopLeft": [
+      96,
+      32,
+      32,
+      32
+    ],
+    "size": [
+      32,
+      32
+    ],
+    "ppu": 16,
+    "pivot": [
+      0.5,
+      0.125
+    ],
+    "flipX": true,
+    "alphaBounds": [
+      2,
+      10,
+      32,
+      32
+    ],
+    "sourceSHA256": "f95e3b10ceb8163e7a94d8e65457d40fa671270fae41488772a2770844bbdab9"
+  },
+  {
+    "name": "cow_white_Down_0",
+    "source": "Assets/\u7d20\u6750/Cow (White).png",
+    "rectTopLeft": [
+      0,
+      0,
+      32,
+      32
+    ],
+    "size": [
+      32,
+      32
+    ],
+    "ppu": 16,
+    "pivot": [
+      0.5,
+      0.125
+    ],
+    "flipX": false,
+    "alphaBounds": [
+      8,
+      6,
+      25,
+      32
+    ],
+    "sourceSHA256": "7fa48e5dea2a0f5de43d1494f750cc9972ac8652e3e1fc79223f04ded3d2f7c3"
+  },
+  {
+    "name": "cow_white_Down_1",
+    "source": "Assets/\u7d20\u6750/Cow (White).png",
+    "rectTopLeft": [
+      32,
+      0,
+      32,
+      32
+    ],
+    "size": [
+      32,
+      32
+    ],
+    "ppu": 16,
+    "pivot": [
+      0.5,
+      0.125
+    ],
+    "flipX": false,
+    "alphaBounds": [
+      8,
+      7,
+      25,
+      32
+    ],
+    "sourceSHA256": "7fa48e5dea2a0f5de43d1494f750cc9972ac8652e3e1fc79223f04ded3d2f7c3"
+  },
+  {
+    "name": "cow_white_Down_2",
+    "source": "Assets/\u7d20\u6750/Cow (White).png",
+    "rectTopLeft": [
+      64,
+      0,
+      32,
+      32
+    ],
+    "size": [
+      32,
+      32
+    ],
+    "ppu": 16,
+    "pivot": [
+      0.5,
+      0.125
+    ],
+    "flipX": false,
+    "alphaBounds": [
+      8,
+      6,
+      25,
+      32
+    ],
+    "sourceSHA256": "7fa48e5dea2a0f5de43d1494f750cc9972ac8652e3e1fc79223f04ded3d2f7c3"
+  },
+  {
+    "name": "cow_white_Down_3",
+    "source": "Assets/\u7d20\u6750/Cow (White).png",
+    "rectTopLeft": [
+      96,
+      0,
+      32,
+      32
+    ],
+    "size": [
+      32,
+      32
+    ],
+    "ppu": 16,
+    "pivot": [
+      0.5,
+      0.125
+    ],
+    "flipX": false,
+    "alphaBounds": [
+      8,
+      7,
+      25,
+      32
+    ],
+    "sourceSHA256": "7fa48e5dea2a0f5de43d1494f750cc9972ac8652e3e1fc79223f04ded3d2f7c3"
+  },
+  {
+    "name": "cow_white_Right_0",
+    "source": "Assets/\u7d20\u6750/Cow (White).png",
+    "rectTopLeft": [
+      0,
+      32,
+      32,
+      32
+    ],
+    "size": [
+      32,
+      32
+    ],
+    "ppu": 16,
+    "pivot": [
+      0.5,
+      0.125
+    ],
+    "flipX": false,
+    "alphaBounds": [
+      2,
+      9,
+      32,
+      32
+    ],
+    "sourceSHA256": "7fa48e5dea2a0f5de43d1494f750cc9972ac8652e3e1fc79223f04ded3d2f7c3"
+  },
+  {
+    "name": "cow_white_Right_1",
+    "source": "Assets/\u7d20\u6750/Cow (White).png",
+    "rectTopLeft": [
+      32,
+      32,
+      32,
+      32
+    ],
+    "size": [
+      32,
+      32
+    ],
+    "ppu": 16,
+    "pivot": [
+      0.5,
+      0.125
+    ],
+    "flipX": false,
+    "alphaBounds": [
+      2,
+      10,
+      32,
+      32
+    ],
+    "sourceSHA256": "7fa48e5dea2a0f5de43d1494f750cc9972ac8652e3e1fc79223f04ded3d2f7c3"
+  },
+  {
+    "name": "cow_white_Right_2",
+    "source": "Assets/\u7d20\u6750/Cow (White).png",
+    "rectTopLeft": [
+      64,
+      32,
+      32,
+      32
+    ],
+    "size": [
+      32,
+      32
+    ],
+    "ppu": 16,
+    "pivot": [
+      0.5,
+      0.125
+    ],
+    "flipX": false,
+    "alphaBounds": [
+      2,
+      9,
+      32,
+      32
+    ],
+    "sourceSHA256": "7fa48e5dea2a0f5de43d1494f750cc9972ac8652e3e1fc79223f04ded3d2f7c3"
+  },
+  {
+    "name": "cow_white_Right_3",
+    "source": "Assets/\u7d20\u6750/Cow (White).png",
+    "rectTopLeft": [
+      96,
+      32,
+      32,
+      32
+    ],
+    "size": [
+      32,
+      32
+    ],
+    "ppu": 16,
+    "pivot": [
+      0.5,
+      0.125
+    ],
+    "flipX": false,
+    "alphaBounds": [
+      2,
+      10,
+      32,
+      32
+    ],
+    "sourceSHA256": "7fa48e5dea2a0f5de43d1494f750cc9972ac8652e3e1fc79223f04ded3d2f7c3"
+  },
+  {
+    "name": "cow_white_Up_0",
+    "source": "Assets/\u7d20\u6750/Cow (White).png",
+    "rectTopLeft": [
+      0,
+      64,
+      32,
+      32
+    ],
+    "size": [
+      32,
+      32
+    ],
+    "ppu": 16,
+    "pivot": [
+      0.5,
+      0.125
+    ],
+    "flipX": false,
+    "alphaBounds": [
+      8,
+      5,
+      25,
+      32
+    ],
+    "sourceSHA256": "7fa48e5dea2a0f5de43d1494f750cc9972ac8652e3e1fc79223f04ded3d2f7c3"
+  },
+  {
+    "name": "cow_white_Up_1",
+    "source": "Assets/\u7d20\u6750/Cow (White).png",
+    "rectTopLeft": [
+      32,
+      64,
+      32,
+      32
+    ],
+    "size": [
+      32,
+      32
+    ],
+    "ppu": 16,
+    "pivot": [
+      0.5,
+      0.125
+    ],
+    "flipX": false,
+    "alphaBounds": [
+      8,
+      6,
+      25,
+      32
+    ],
+    "sourceSHA256": "7fa48e5dea2a0f5de43d1494f750cc9972ac8652e3e1fc79223f04ded3d2f7c3"
+  },
+  {
+    "name": "cow_white_Up_2",
+    "source": "Assets/\u7d20\u6750/Cow (White).png",
+    "rectTopLeft": [
+      64,
+      64,
+      32,
+      32
+    ],
+    "size": [
+      32,
+      32
+    ],
+    "ppu": 16,
+    "pivot": [
+      0.5,
+      0.125
+    ],
+    "flipX": false,
+    "alphaBounds": [
+      8,
+      5,
+      25,
+      32
+    ],
+    "sourceSHA256": "7fa48e5dea2a0f5de43d1494f750cc9972ac8652e3e1fc79223f04ded3d2f7c3"
+  },
+  {
+    "name": "cow_white_Up_3",
+    "source": "Assets/\u7d20\u6750/Cow (White).png",
+    "rectTopLeft": [
+      96,
+      64,
+      32,
+      32
+    ],
+    "size": [
+      32,
+      32
+    ],
+    "ppu": 16,
+    "pivot": [
+      0.5,
+      0.125
+    ],
+    "flipX": false,
+    "alphaBounds": [
+      8,
+      6,
+      25,
+      32
+    ],
+    "sourceSHA256": "7fa48e5dea2a0f5de43d1494f750cc9972ac8652e3e1fc79223f04ded3d2f7c3"
+  },
+  {
+    "name": "cow_white_Left_0",
+    "source": "Assets/\u7d20\u6750/Cow (White).png",
+    "rectTopLeft": [
+      0,
+      32,
+      32,
+      32
+    ],
+    "size": [
+      32,
+      32
+    ],
+    "ppu": 16,
+    "pivot": [
+      0.5,
+      0.125
+    ],
+    "flipX": true,
+    "alphaBounds": [
+      2,
+      9,
+      32,
+      32
+    ],
+    "sourceSHA256": "7fa48e5dea2a0f5de43d1494f750cc9972ac8652e3e1fc79223f04ded3d2f7c3"
+  },
+  {
+    "name": "cow_white_Left_1",
+    "source": "Assets/\u7d20\u6750/Cow (White).png",
+    "rectTopLeft": [
+      32,
+      32,
+      32,
+      32
+    ],
+    "size": [
+      32,
+      32
+    ],
+    "ppu": 16,
+    "pivot": [
+      0.5,
+      0.125
+    ],
+    "flipX": true,
+    "alphaBounds": [
+      2,
+      10,
+      32,
+      32
+    ],
+    "sourceSHA256": "7fa48e5dea2a0f5de43d1494f750cc9972ac8652e3e1fc79223f04ded3d2f7c3"
+  },
+  {
+    "name": "cow_white_Left_2",
+    "source": "Assets/\u7d20\u6750/Cow (White).png",
+    "rectTopLeft": [
+      64,
+      32,
+      32,
+      32
+    ],
+    "size": [
+      32,
+      32
+    ],
+    "ppu": 16,
+    "pivot": [
+      0.5,
+      0.125
+    ],
+    "flipX": true,
+    "alphaBounds": [
+      2,
+      9,
+      32,
+      32
+    ],
+    "sourceSHA256": "7fa48e5dea2a0f5de43d1494f750cc9972ac8652e3e1fc79223f04ded3d2f7c3"
+  },
+  {
+    "name": "cow_white_Left_3",
+    "source": "Assets/\u7d20\u6750/Cow (White).png",
+    "rectTopLeft": [
+      96,
+      32,
+      32,
+      32
+    ],
+    "size": [
+      32,
+      32
+    ],
+    "ppu": 16,
+    "pivot": [
+      0.5,
+      0.125
+    ],
+    "flipX": true,
+    "alphaBounds": [
+      2,
+      10,
+      32,
+      32
+    ],
+    "sourceSHA256": "7fa48e5dea2a0f5de43d1494f750cc9972ac8652e3e1fc79223f04ded3d2f7c3"
+  },
+  {
+    "name": "lamb_Down_0",
+    "source": "Assets/\u7d20\u6750/Sheep (Baby).png",
+    "rectTopLeft": [
+      0,
+      0,
+      32,
+      32
+    ],
+    "size": [
+      32,
+      32
+    ],
+    "ppu": 16,
+    "pivot": [
+      0.5,
+      0.125
+    ],
+    "flipX": false,
+    "alphaBounds": [
+      6,
+      10,
+      27,
+      32
+    ],
+    "sourceSHA256": "fb2bbcfeee29de401d669eb939c96d29bc4caa07d7da060547eb8a2fd52d3aa4"
+  },
+  {
+    "name": "lamb_Down_1",
+    "source": "Assets/\u7d20\u6750/Sheep (Baby).png",
+    "rectTopLeft": [
+      32,
+      0,
+      32,
+      32
+    ],
+    "size": [
+      32,
+      32
+    ],
+    "ppu": 16,
+    "pivot": [
+      0.5,
+      0.125
+    ],
+    "flipX": false,
+    "alphaBounds": [
+      6,
+      11,
+      27,
+      32
+    ],
+    "sourceSHA256": "fb2bbcfeee29de401d669eb939c96d29bc4caa07d7da060547eb8a2fd52d3aa4"
+  },
+  {
+    "name": "lamb_Down_2",
+    "source": "Assets/\u7d20\u6750/Sheep (Baby).png",
+    "rectTopLeft": [
+      64,
+      0,
+      32,
+      32
+    ],
+    "size": [
+      32,
+      32
+    ],
+    "ppu": 16,
+    "pivot": [
+      0.5,
+      0.125
+    ],
+    "flipX": false,
+    "alphaBounds": [
+      6,
+      10,
+      27,
+      32
+    ],
+    "sourceSHA256": "fb2bbcfeee29de401d669eb939c96d29bc4caa07d7da060547eb8a2fd52d3aa4"
+  },
+  {
+    "name": "lamb_Down_3",
+    "source": "Assets/\u7d20\u6750/Sheep (Baby).png",
+    "rectTopLeft": [
+      96,
+      0,
+      32,
+      32
+    ],
+    "size": [
+      32,
+      32
+    ],
+    "ppu": 16,
+    "pivot": [
+      0.5,
+      0.125
+    ],
+    "flipX": false,
+    "alphaBounds": [
+      6,
+      11,
+      27,
+      32
+    ],
+    "sourceSHA256": "fb2bbcfeee29de401d669eb939c96d29bc4caa07d7da060547eb8a2fd52d3aa4"
+  },
+  {
+    "name": "lamb_Right_0",
+    "source": "Assets/\u7d20\u6750/Sheep (Baby).png",
+    "rectTopLeft": [
+      0,
+      32,
+      32,
+      32
+    ],
+    "size": [
+      32,
+      32
+    ],
+    "ppu": 16,
+    "pivot": [
+      0.5,
+      0.125
+    ],
+    "flipX": false,
+    "alphaBounds": [
+      5,
+      13,
+      31,
+      32
+    ],
+    "sourceSHA256": "fb2bbcfeee29de401d669eb939c96d29bc4caa07d7da060547eb8a2fd52d3aa4"
+  },
+  {
+    "name": "lamb_Right_1",
+    "source": "Assets/\u7d20\u6750/Sheep (Baby).png",
+    "rectTopLeft": [
+      32,
+      32,
+      32,
+      32
+    ],
+    "size": [
+      32,
+      32
+    ],
+    "ppu": 16,
+    "pivot": [
+      0.5,
+      0.125
+    ],
+    "flipX": false,
+    "alphaBounds": [
+      5,
+      14,
+      31,
+      32
+    ],
+    "sourceSHA256": "fb2bbcfeee29de401d669eb939c96d29bc4caa07d7da060547eb8a2fd52d3aa4"
+  },
+  {
+    "name": "lamb_Right_2",
+    "source": "Assets/\u7d20\u6750/Sheep (Baby).png",
+    "rectTopLeft": [
+      64,
+      32,
+      32,
+      32
+    ],
+    "size": [
+      32,
+      32
+    ],
+    "ppu": 16,
+    "pivot": [
+      0.5,
+      0.125
+    ],
+    "flipX": false,
+    "alphaBounds": [
+      5,
+      13,
+      31,
+      32
+    ],
+    "sourceSHA256": "fb2bbcfeee29de401d669eb939c96d29bc4caa07d7da060547eb8a2fd52d3aa4"
+  },
+  {
+    "name": "lamb_Right_3",
+    "source": "Assets/\u7d20\u6750/Sheep (Baby).png",
+    "rectTopLeft": [
+      96,
+      32,
+      32,
+      32
+    ],
+    "size": [
+      32,
+      32
+    ],
+    "ppu": 16,
+    "pivot": [
+      0.5,
+      0.125
+    ],
+    "flipX": false,
+    "alphaBounds": [
+      5,
+      14,
+      31,
+      32
+    ],
+    "sourceSHA256": "fb2bbcfeee29de401d669eb939c96d29bc4caa07d7da060547eb8a2fd52d3aa4"
+  },
+  {
+    "name": "lamb_Up_0",
+    "source": "Assets/\u7d20\u6750/Sheep (Baby).png",
+    "rectTopLeft": [
+      0,
+      64,
+      32,
+      32
+    ],
+    "size": [
+      32,
+      32
+    ],
+    "ppu": 16,
+    "pivot": [
+      0.5,
+      0.125
+    ],
+    "flipX": false,
+    "alphaBounds": [
+      6,
+      10,
+      27,
+      32
+    ],
+    "sourceSHA256": "fb2bbcfeee29de401d669eb939c96d29bc4caa07d7da060547eb8a2fd52d3aa4"
+  },
+  {
+    "name": "lamb_Up_1",
+    "source": "Assets/\u7d20\u6750/Sheep (Baby).png",
+    "rectTopLeft": [
+      32,
+      64,
+      32,
+      32
+    ],
+    "size": [
+      32,
+      32
+    ],
+    "ppu": 16,
+    "pivot": [
+      0.5,
+      0.125
+    ],
+    "flipX": false,
+    "alphaBounds": [
+      6,
+      11,
+      27,
+      32
+    ],
+    "sourceSHA256": "fb2bbcfeee29de401d669eb939c96d29bc4caa07d7da060547eb8a2fd52d3aa4"
+  },
+  {
+    "name": "lamb_Up_2",
+    "source": "Assets/\u7d20\u6750/Sheep (Baby).png",
+    "rectTopLeft": [
+      64,
+      64,
+      32,
+      32
+    ],
+    "size": [
+      32,
+      32
+    ],
+    "ppu": 16,
+    "pivot": [
+      0.5,
+      0.125
+    ],
+    "flipX": false,
+    "alphaBounds": [
+      6,
+      10,
+      27,
+      32
+    ],
+    "sourceSHA256": "fb2bbcfeee29de401d669eb939c96d29bc4caa07d7da060547eb8a2fd52d3aa4"
+  },
+  {
+    "name": "lamb_Up_3",
+    "source": "Assets/\u7d20\u6750/Sheep (Baby).png",
+    "rectTopLeft": [
+      96,
+      64,
+      32,
+      32
+    ],
+    "size": [
+      32,
+      32
+    ],
+    "ppu": 16,
+    "pivot": [
+      0.5,
+      0.125
+    ],
+    "flipX": false,
+    "alphaBounds": [
+      6,
+      11,
+      27,
+      32
+    ],
+    "sourceSHA256": "fb2bbcfeee29de401d669eb939c96d29bc4caa07d7da060547eb8a2fd52d3aa4"
+  },
+  {
+    "name": "lamb_Left_0",
+    "source": "Assets/\u7d20\u6750/Sheep (Baby).png",
+    "rectTopLeft": [
+      0,
+      32,
+      32,
+      32
+    ],
+    "size": [
+      32,
+      32
+    ],
+    "ppu": 16,
+    "pivot": [
+      0.5,
+      0.125
+    ],
+    "flipX": true,
+    "alphaBounds": [
+      5,
+      13,
+      31,
+      32
+    ],
+    "sourceSHA256": "fb2bbcfeee29de401d669eb939c96d29bc4caa07d7da060547eb8a2fd52d3aa4"
+  },
+  {
+    "name": "lamb_Left_1",
+    "source": "Assets/\u7d20\u6750/Sheep (Baby).png",
+    "rectTopLeft": [
+      32,
+      32,
+      32,
+      32
+    ],
+    "size": [
+      32,
+      32
+    ],
+    "ppu": 16,
+    "pivot": [
+      0.5,
+      0.125
+    ],
+    "flipX": true,
+    "alphaBounds": [
+      5,
+      14,
+      31,
+      32
+    ],
+    "sourceSHA256": "fb2bbcfeee29de401d669eb939c96d29bc4caa07d7da060547eb8a2fd52d3aa4"
+  },
+  {
+    "name": "lamb_Left_2",
+    "source": "Assets/\u7d20\u6750/Sheep (Baby).png",
+    "rectTopLeft": [
+      64,
+      32,
+      32,
+      32
+    ],
+    "size": [
+      32,
+      32
+    ],
+    "ppu": 16,
+    "pivot": [
+      0.5,
+      0.125
+    ],
+    "flipX": true,
+    "alphaBounds": [
+      5,
+      13,
+      31,
+      32
+    ],
+    "sourceSHA256": "fb2bbcfeee29de401d669eb939c96d29bc4caa07d7da060547eb8a2fd52d3aa4"
+  },
+  {
+    "name": "lamb_Left_3",
+    "source": "Assets/\u7d20\u6750/Sheep (Baby).png",
+    "rectTopLeft": [
+      96,
+      32,
+      32,
+      32
+    ],
+    "size": [
+      32,
+      32
+    ],
+    "ppu": 16,
+    "pivot": [
+      0.5,
+      0.125
+    ],
+    "flipX": true,
+    "alphaBounds": [
+      5,
+      14,
+      31,
+      32
+    ],
+    "sourceSHA256": "fb2bbcfeee29de401d669eb939c96d29bc4caa07d7da060547eb8a2fd52d3aa4"
+  },
+  {
+    "name": "sheep_Down_0",
+    "source": "Assets/\u7d20\u6750/Sheep.png",
+    "rectTopLeft": [
+      0,
+      0,
+      32,
+      32
+    ],
+    "size": [
+      32,
+      32
+    ],
+    "ppu": 16,
+    "pivot": [
+      0.5,
+      0.125
+    ],
+    "flipX": false,
+    "alphaBounds": [
+      5,
+      7,
+      27,
+      32
+    ],
+    "sourceSHA256": "1ac0528eacdfea6488db458588485f7411757ce90db7490c66117e18a998a621"
+  },
+  {
+    "name": "sheep_Down_1",
+    "source": "Assets/\u7d20\u6750/Sheep.png",
+    "rectTopLeft": [
+      32,
+      0,
+      32,
+      32
+    ],
+    "size": [
+      32,
+      32
+    ],
+    "ppu": 16,
+    "pivot": [
+      0.5,
+      0.125
+    ],
+    "flipX": false,
+    "alphaBounds": [
+      6,
+      8,
+      27,
+      32
+    ],
+    "sourceSHA256": "1ac0528eacdfea6488db458588485f7411757ce90db7490c66117e18a998a621"
+  },
+  {
+    "name": "sheep_Down_2",
+    "source": "Assets/\u7d20\u6750/Sheep.png",
+    "rectTopLeft": [
+      64,
+      0,
+      32,
+      32
+    ],
+    "size": [
+      32,
+      32
+    ],
+    "ppu": 16,
+    "pivot": [
+      0.5,
+      0.125
+    ],
+    "flipX": false,
+    "alphaBounds": [
+      6,
+      7,
+      27,
+      32
+    ],
+    "sourceSHA256": "1ac0528eacdfea6488db458588485f7411757ce90db7490c66117e18a998a621"
+  },
+  {
+    "name": "sheep_Down_3",
+    "source": "Assets/\u7d20\u6750/Sheep.png",
+    "rectTopLeft": [
+      96,
+      0,
+      32,
+      32
+    ],
+    "size": [
+      32,
+      32
+    ],
+    "ppu": 16,
+    "pivot": [
+      0.5,
+      0.125
+    ],
+    "flipX": false,
+    "alphaBounds": [
+      6,
+      8,
+      27,
+      32
+    ],
+    "sourceSHA256": "1ac0528eacdfea6488db458588485f7411757ce90db7490c66117e18a998a621"
+  },
+  {
+    "name": "sheep_Right_0",
+    "source": "Assets/\u7d20\u6750/Sheep.png",
+    "rectTopLeft": [
+      0,
+      32,
+      32,
+      32
+    ],
+    "size": [
+      32,
+      32
+    ],
+    "ppu": 16,
+    "pivot": [
+      0.5,
+      0.125
+    ],
+    "flipX": false,
+    "alphaBounds": [
+      4,
+      9,
+      31,
+      32
+    ],
+    "sourceSHA256": "1ac0528eacdfea6488db458588485f7411757ce90db7490c66117e18a998a621"
+  },
+  {
+    "name": "sheep_Right_1",
+    "source": "Assets/\u7d20\u6750/Sheep.png",
+    "rectTopLeft": [
+      32,
+      32,
+      32,
+      32
+    ],
+    "size": [
+      32,
+      32
+    ],
+    "ppu": 16,
+    "pivot": [
+      0.5,
+      0.125
+    ],
+    "flipX": false,
+    "alphaBounds": [
+      4,
+      10,
+      31,
+      32
+    ],
+    "sourceSHA256": "1ac0528eacdfea6488db458588485f7411757ce90db7490c66117e18a998a621"
+  },
+  {
+    "name": "sheep_Right_2",
+    "source": "Assets/\u7d20\u6750/Sheep.png",
+    "rectTopLeft": [
+      64,
+      32,
+      32,
+      32
+    ],
+    "size": [
+      32,
+      32
+    ],
+    "ppu": 16,
+    "pivot": [
+      0.5,
+      0.125
+    ],
+    "flipX": false,
+    "alphaBounds": [
+      4,
+      9,
+      31,
+      32
+    ],
+    "sourceSHA256": "1ac0528eacdfea6488db458588485f7411757ce90db7490c66117e18a998a621"
+  },
+  {
+    "name": "sheep_Right_3",
+    "source": "Assets/\u7d20\u6750/Sheep.png",
+    "rectTopLeft": [
+      96,
+      32,
+      32,
+      32
+    ],
+    "size": [
+      32,
+      32
+    ],
+    "ppu": 16,
+    "pivot": [
+      0.5,
+      0.125
+    ],
+    "flipX": false,
+    "alphaBounds": [
+      4,
+      10,
+      31,
+      32
+    ],
+    "sourceSHA256": "1ac0528eacdfea6488db458588485f7411757ce90db7490c66117e18a998a621"
+  },
+  {
+    "name": "sheep_Up_0",
+    "source": "Assets/\u7d20\u6750/Sheep.png",
+    "rectTopLeft": [
+      0,
+      64,
+      32,
+      32
+    ],
+    "size": [
+      32,
+      32
+    ],
+    "ppu": 16,
+    "pivot": [
+      0.5,
+      0.125
+    ],
+    "flipX": false,
+    "alphaBounds": [
+      6,
+      5,
+      27,
+      32
+    ],
+    "sourceSHA256": "1ac0528eacdfea6488db458588485f7411757ce90db7490c66117e18a998a621"
+  },
+  {
+    "name": "sheep_Up_1",
+    "source": "Assets/\u7d20\u6750/Sheep.png",
+    "rectTopLeft": [
+      32,
+      64,
+      32,
+      32
+    ],
+    "size": [
+      32,
+      32
+    ],
+    "ppu": 16,
+    "pivot": [
+      0.5,
+      0.125
+    ],
+    "flipX": false,
+    "alphaBounds": [
+      6,
+      6,
+      27,
+      32
+    ],
+    "sourceSHA256": "1ac0528eacdfea6488db458588485f7411757ce90db7490c66117e18a998a621"
+  },
+  {
+    "name": "sheep_Up_2",
+    "source": "Assets/\u7d20\u6750/Sheep.png",
+    "rectTopLeft": [
+      64,
+      64,
+      32,
+      32
+    ],
+    "size": [
+      32,
+      32
+    ],
+    "ppu": 16,
+    "pivot": [
+      0.5,
+      0.125
+    ],
+    "flipX": false,
+    "alphaBounds": [
+      6,
+      5,
+      27,
+      32
+    ],
+    "sourceSHA256": "1ac0528eacdfea6488db458588485f7411757ce90db7490c66117e18a998a621"
+  },
+  {
+    "name": "sheep_Up_3",
+    "source": "Assets/\u7d20\u6750/Sheep.png",
+    "rectTopLeft": [
+      96,
+      64,
+      32,
+      32
+    ],
+    "size": [
+      32,
+      32
+    ],
+    "ppu": 16,
+    "pivot": [
+      0.5,
+      0.125
+    ],
+    "flipX": false,
+    "alphaBounds": [
+      6,
+      6,
+      27,
+      32
+    ],
+    "sourceSHA256": "1ac0528eacdfea6488db458588485f7411757ce90db7490c66117e18a998a621"
+  },
+  {
+    "name": "sheep_Left_0",
+    "source": "Assets/\u7d20\u6750/Sheep.png",
+    "rectTopLeft": [
+      0,
+      32,
+      32,
+      32
+    ],
+    "size": [
+      32,
+      32
+    ],
+    "ppu": 16,
+    "pivot": [
+      0.5,
+      0.125
+    ],
+    "flipX": true,
+    "alphaBounds": [
+      4,
+      9,
+      31,
+      32
+    ],
+    "sourceSHA256": "1ac0528eacdfea6488db458588485f7411757ce90db7490c66117e18a998a621"
+  },
+  {
+    "name": "sheep_Left_1",
+    "source": "Assets/\u7d20\u6750/Sheep.png",
+    "rectTopLeft": [
+      32,
+      32,
+      32,
+      32
+    ],
+    "size": [
+      32,
+      32
+    ],
+    "ppu": 16,
+    "pivot": [
+      0.5,
+      0.125
+    ],
+    "flipX": true,
+    "alphaBounds": [
+      4,
+      10,
+      31,
+      32
+    ],
+    "sourceSHA256": "1ac0528eacdfea6488db458588485f7411757ce90db7490c66117e18a998a621"
+  },
+  {
+    "name": "sheep_Left_2",
+    "source": "Assets/\u7d20\u6750/Sheep.png",
+    "rectTopLeft": [
+      64,
+      32,
+      32,
+      32
+    ],
+    "size": [
+      32,
+      32
+    ],
+    "ppu": 16,
+    "pivot": [
+      0.5,
+      0.125
+    ],
+    "flipX": true,
+    "alphaBounds": [
+      4,
+      9,
+      31,
+      32
+    ],
+    "sourceSHA256": "1ac0528eacdfea6488db458588485f7411757ce90db7490c66117e18a998a621"
+  },
+  {
+    "name": "sheep_Left_3",
+    "source": "Assets/\u7d20\u6750/Sheep.png",
+    "rectTopLeft": [
+      96,
+      32,
+      32,
+      32
+    ],
+    "size": [
+      32,
+      32
+    ],
+    "ppu": 16,
+    "pivot": [
+      0.5,
+      0.125
+    ],
+    "flipX": true,
+    "alphaBounds": [
+      4,
+      10,
+      31,
+      32
+    ],
+    "sourceSHA256": "1ac0528eacdfea6488db458588485f7411757ce90db7490c66117e18a998a621"
+  },
+  {
+    "name": "sheared_Down_0",
+    "source": "Assets/\u7d20\u6750/Sheep (Sheared).png",
+    "rectTopLeft": [
+      0,
+      0,
+      32,
+      32
+    ],
+    "size": [
+      32,
+      32
+    ],
+    "ppu": 16,
+    "pivot": [
+      0.5,
+      0.125
+    ],
+    "flipX": false,
+    "alphaBounds": [
+      5,
+      7,
+      27,
+      32
+    ],
+    "sourceSHA256": "b139f938f5ab4fb5db3f5a377f70657568392f3f1ee8a00cf8ce28805a38e297"
+  },
+  {
+    "name": "sheared_Down_1",
+    "source": "Assets/\u7d20\u6750/Sheep (Sheared).png",
+    "rectTopLeft": [
+      32,
+      0,
+      32,
+      32
+    ],
+    "size": [
+      32,
+      32
+    ],
+    "ppu": 16,
+    "pivot": [
+      0.5,
+      0.125
+    ],
+    "flipX": false,
+    "alphaBounds": [
+      6,
+      8,
+      27,
+      32
+    ],
+    "sourceSHA256": "b139f938f5ab4fb5db3f5a377f70657568392f3f1ee8a00cf8ce28805a38e297"
+  },
+  {
+    "name": "sheared_Down_2",
+    "source": "Assets/\u7d20\u6750/Sheep (Sheared).png",
+    "rectTopLeft": [
+      64,
+      0,
+      32,
+      32
+    ],
+    "size": [
+      32,
+      32
+    ],
+    "ppu": 16,
+    "pivot": [
+      0.5,
+      0.125
+    ],
+    "flipX": false,
+    "alphaBounds": [
+      6,
+      7,
+      27,
+      32
+    ],
+    "sourceSHA256": "b139f938f5ab4fb5db3f5a377f70657568392f3f1ee8a00cf8ce28805a38e297"
+  },
+  {
+    "name": "sheared_Down_3",
+    "source": "Assets/\u7d20\u6750/Sheep (Sheared).png",
+    "rectTopLeft": [
+      96,
+      0,
+      32,
+      32
+    ],
+    "size": [
+      32,
+      32
+    ],
+    "ppu": 16,
+    "pivot": [
+      0.5,
+      0.125
+    ],
+    "flipX": false,
+    "alphaBounds": [
+      6,
+      8,
+      27,
+      32
+    ],
+    "sourceSHA256": "b139f938f5ab4fb5db3f5a377f70657568392f3f1ee8a00cf8ce28805a38e297"
+  },
+  {
+    "name": "sheared_Right_0",
+    "source": "Assets/\u7d20\u6750/Sheep (Sheared).png",
+    "rectTopLeft": [
+      0,
+      32,
+      32,
+      32
+    ],
+    "size": [
+      32,
+      32
+    ],
+    "ppu": 16,
+    "pivot": [
+      0.5,
+      0.125
+    ],
+    "flipX": false,
+    "alphaBounds": [
+      5,
+      12,
+      31,
+      32
+    ],
+    "sourceSHA256": "b139f938f5ab4fb5db3f5a377f70657568392f3f1ee8a00cf8ce28805a38e297"
+  },
+  {
+    "name": "sheared_Right_1",
+    "source": "Assets/\u7d20\u6750/Sheep (Sheared).png",
+    "rectTopLeft": [
+      32,
+      32,
+      32,
+      32
+    ],
+    "size": [
+      32,
+      32
+    ],
+    "ppu": 16,
+    "pivot": [
+      0.5,
+      0.125
+    ],
+    "flipX": false,
+    "alphaBounds": [
+      5,
+      13,
+      31,
+      32
+    ],
+    "sourceSHA256": "b139f938f5ab4fb5db3f5a377f70657568392f3f1ee8a00cf8ce28805a38e297"
+  },
+  {
+    "name": "sheared_Right_2",
+    "source": "Assets/\u7d20\u6750/Sheep (Sheared).png",
+    "rectTopLeft": [
+      64,
+      32,
+      32,
+      32
+    ],
+    "size": [
+      32,
+      32
+    ],
+    "ppu": 16,
+    "pivot": [
+      0.5,
+      0.125
+    ],
+    "flipX": false,
+    "alphaBounds": [
+      5,
+      12,
+      31,
+      32
+    ],
+    "sourceSHA256": "b139f938f5ab4fb5db3f5a377f70657568392f3f1ee8a00cf8ce28805a38e297"
+  },
+  {
+    "name": "sheared_Right_3",
+    "source": "Assets/\u7d20\u6750/Sheep (Sheared).png",
+    "rectTopLeft": [
+      96,
+      32,
+      32,
+      32
+    ],
+    "size": [
+      32,
+      32
+    ],
+    "ppu": 16,
+    "pivot": [
+      0.5,
+      0.125
+    ],
+    "flipX": false,
+    "alphaBounds": [
+      5,
+      13,
+      31,
+      32
+    ],
+    "sourceSHA256": "b139f938f5ab4fb5db3f5a377f70657568392f3f1ee8a00cf8ce28805a38e297"
+  },
+  {
+    "name": "sheared_Up_0",
+    "source": "Assets/\u7d20\u6750/Sheep (Sheared).png",
+    "rectTopLeft": [
+      0,
+      64,
+      32,
+      32
+    ],
+    "size": [
+      32,
+      32
+    ],
+    "ppu": 16,
+    "pivot": [
+      0.5,
+      0.125
+    ],
+    "flipX": false,
+    "alphaBounds": [
+      6,
+      6,
+      27,
+      32
+    ],
+    "sourceSHA256": "b139f938f5ab4fb5db3f5a377f70657568392f3f1ee8a00cf8ce28805a38e297"
+  },
+  {
+    "name": "sheared_Up_1",
+    "source": "Assets/\u7d20\u6750/Sheep (Sheared).png",
+    "rectTopLeft": [
+      32,
+      64,
+      32,
+      32
+    ],
+    "size": [
+      32,
+      32
+    ],
+    "ppu": 16,
+    "pivot": [
+      0.5,
+      0.125
+    ],
+    "flipX": false,
+    "alphaBounds": [
+      6,
+      7,
+      27,
+      32
+    ],
+    "sourceSHA256": "b139f938f5ab4fb5db3f5a377f70657568392f3f1ee8a00cf8ce28805a38e297"
+  },
+  {
+    "name": "sheared_Up_2",
+    "source": "Assets/\u7d20\u6750/Sheep (Sheared).png",
+    "rectTopLeft": [
+      64,
+      64,
+      32,
+      32
+    ],
+    "size": [
+      32,
+      32
+    ],
+    "ppu": 16,
+    "pivot": [
+      0.5,
+      0.125
+    ],
+    "flipX": false,
+    "alphaBounds": [
+      6,
+      6,
+      27,
+      32
+    ],
+    "sourceSHA256": "b139f938f5ab4fb5db3f5a377f70657568392f3f1ee8a00cf8ce28805a38e297"
+  },
+  {
+    "name": "sheared_Up_3",
+    "source": "Assets/\u7d20\u6750/Sheep (Sheared).png",
+    "rectTopLeft": [
+      96,
+      64,
+      32,
+      32
+    ],
+    "size": [
+      32,
+      32
+    ],
+    "ppu": 16,
+    "pivot": [
+      0.5,
+      0.125
+    ],
+    "flipX": false,
+    "alphaBounds": [
+      6,
+      6,
+      27,
+      32
+    ],
+    "sourceSHA256": "b139f938f5ab4fb5db3f5a377f70657568392f3f1ee8a00cf8ce28805a38e297"
+  },
+  {
+    "name": "sheared_Left_0",
+    "source": "Assets/\u7d20\u6750/Sheep (Sheared).png",
+    "rectTopLeft": [
+      0,
+      32,
+      32,
+      32
+    ],
+    "size": [
+      32,
+      32
+    ],
+    "ppu": 16,
+    "pivot": [
+      0.5,
+      0.125
+    ],
+    "flipX": true,
+    "alphaBounds": [
+      5,
+      12,
+      31,
+      32
+    ],
+    "sourceSHA256": "b139f938f5ab4fb5db3f5a377f70657568392f3f1ee8a00cf8ce28805a38e297"
+  },
+  {
+    "name": "sheared_Left_1",
+    "source": "Assets/\u7d20\u6750/Sheep (Sheared).png",
+    "rectTopLeft": [
+      32,
+      32,
+      32,
+      32
+    ],
+    "size": [
+      32,
+      32
+    ],
+    "ppu": 16,
+    "pivot": [
+      0.5,
+      0.125
+    ],
+    "flipX": true,
+    "alphaBounds": [
+      5,
+      13,
+      31,
+      32
+    ],
+    "sourceSHA256": "b139f938f5ab4fb5db3f5a377f70657568392f3f1ee8a00cf8ce28805a38e297"
+  },
+  {
+    "name": "sheared_Left_2",
+    "source": "Assets/\u7d20\u6750/Sheep (Sheared).png",
+    "rectTopLeft": [
+      64,
+      32,
+      32,
+      32
+    ],
+    "size": [
+      32,
+      32
+    ],
+    "ppu": 16,
+    "pivot": [
+      0.5,
+      0.125
+    ],
+    "flipX": true,
+    "alphaBounds": [
+      5,
+      12,
+      31,
+      32
+    ],
+    "sourceSHA256": "b139f938f5ab4fb5db3f5a377f70657568392f3f1ee8a00cf8ce28805a38e297"
+  },
+  {
+    "name": "sheared_Left_3",
+    "source": "Assets/\u7d20\u6750/Sheep (Sheared).png",
+    "rectTopLeft": [
+      96,
+      32,
+      32,
+      32
+    ],
+    "size": [
+      32,
+      32
+    ],
+    "ppu": 16,
+    "pivot": [
+      0.5,
+      0.125
+    ],
+    "flipX": true,
+    "alphaBounds": [
+      5,
+      13,
+      31,
+      32
+    ],
+    "sourceSHA256": "b139f938f5ab4fb5db3f5a377f70657568392f3f1ee8a00cf8ce28805a38e297"
+  },
+  {
+    "name": "kid_Down_0",
+    "source": "Assets/\u7d20\u6750/Goat (Baby).png",
+    "rectTopLeft": [
+      0,
+      0,
+      32,
+      32
+    ],
+    "size": [
+      32,
+      32
+    ],
+    "ppu": 16,
+    "pivot": [
+      0.5,
+      0.125
+    ],
+    "flipX": false,
+    "alphaBounds": [
+      6,
+      7,
+      27,
+      32
+    ],
+    "sourceSHA256": "794d8bccdc567e75d8e23c33287256d392a8f42f1e213f6b550b516c59cd3037"
+  },
+  {
+    "name": "kid_Down_1",
+    "source": "Assets/\u7d20\u6750/Goat (Baby).png",
+    "rectTopLeft": [
+      32,
+      0,
+      32,
+      32
+    ],
+    "size": [
+      32,
+      32
+    ],
+    "ppu": 16,
+    "pivot": [
+      0.5,
+      0.125
+    ],
+    "flipX": false,
+    "alphaBounds": [
+      6,
+      8,
+      27,
+      32
+    ],
+    "sourceSHA256": "794d8bccdc567e75d8e23c33287256d392a8f42f1e213f6b550b516c59cd3037"
+  },
+  {
+    "name": "kid_Down_2",
+    "source": "Assets/\u7d20\u6750/Goat (Baby).png",
+    "rectTopLeft": [
+      64,
+      0,
+      32,
+      32
+    ],
+    "size": [
+      32,
+      32
+    ],
+    "ppu": 16,
+    "pivot": [
+      0.5,
+      0.125
+    ],
+    "flipX": false,
+    "alphaBounds": [
+      6,
+      7,
+      27,
+      32
+    ],
+    "sourceSHA256": "794d8bccdc567e75d8e23c33287256d392a8f42f1e213f6b550b516c59cd3037"
+  },
+  {
+    "name": "kid_Down_3",
+    "source": "Assets/\u7d20\u6750/Goat (Baby).png",
+    "rectTopLeft": [
+      96,
+      0,
+      32,
+      32
+    ],
+    "size": [
+      32,
+      32
+    ],
+    "ppu": 16,
+    "pivot": [
+      0.5,
+      0.125
+    ],
+    "flipX": false,
+    "alphaBounds": [
+      6,
+      8,
+      27,
+      32
+    ],
+    "sourceSHA256": "794d8bccdc567e75d8e23c33287256d392a8f42f1e213f6b550b516c59cd3037"
+  },
+  {
+    "name": "kid_Right_0",
+    "source": "Assets/\u7d20\u6750/Goat (Baby).png",
+    "rectTopLeft": [
+      0,
+      32,
+      32,
+      32
+    ],
+    "size": [
+      32,
+      32
+    ],
+    "ppu": 16,
+    "pivot": [
+      0.5,
+      0.125
+    ],
+    "flipX": false,
+    "alphaBounds": [
+      5,
+      11,
+      31,
+      32
+    ],
+    "sourceSHA256": "794d8bccdc567e75d8e23c33287256d392a8f42f1e213f6b550b516c59cd3037"
+  },
+  {
+    "name": "kid_Right_1",
+    "source": "Assets/\u7d20\u6750/Goat (Baby).png",
+    "rectTopLeft": [
+      32,
+      32,
+      32,
+      32
+    ],
+    "size": [
+      32,
+      32
+    ],
+    "ppu": 16,
+    "pivot": [
+      0.5,
+      0.125
+    ],
+    "flipX": false,
+    "alphaBounds": [
+      5,
+      12,
+      31,
+      32
+    ],
+    "sourceSHA256": "794d8bccdc567e75d8e23c33287256d392a8f42f1e213f6b550b516c59cd3037"
+  },
+  {
+    "name": "kid_Right_2",
+    "source": "Assets/\u7d20\u6750/Goat (Baby).png",
+    "rectTopLeft": [
+      64,
+      32,
+      32,
+      32
+    ],
+    "size": [
+      32,
+      32
+    ],
+    "ppu": 16,
+    "pivot": [
+      0.5,
+      0.125
+    ],
+    "flipX": false,
+    "alphaBounds": [
+      5,
+      11,
+      31,
+      32
+    ],
+    "sourceSHA256": "794d8bccdc567e75d8e23c33287256d392a8f42f1e213f6b550b516c59cd3037"
+  },
+  {
+    "name": "kid_Right_3",
+    "source": "Assets/\u7d20\u6750/Goat (Baby).png",
+    "rectTopLeft": [
+      96,
+      32,
+      32,
+      32
+    ],
+    "size": [
+      32,
+      32
+    ],
+    "ppu": 16,
+    "pivot": [
+      0.5,
+      0.125
+    ],
+    "flipX": false,
+    "alphaBounds": [
+      5,
+      12,
+      31,
+      32
+    ],
+    "sourceSHA256": "794d8bccdc567e75d8e23c33287256d392a8f42f1e213f6b550b516c59cd3037"
+  },
+  {
+    "name": "kid_Up_0",
+    "source": "Assets/\u7d20\u6750/Goat (Baby).png",
+    "rectTopLeft": [
+      0,
+      64,
+      32,
+      32
+    ],
+    "size": [
+      32,
+      32
+    ],
+    "ppu": 16,
+    "pivot": [
+      0.5,
+      0.125
+    ],
+    "flipX": false,
+    "alphaBounds": [
+      6,
+      9,
+      27,
+      32
+    ],
+    "sourceSHA256": "794d8bccdc567e75d8e23c33287256d392a8f42f1e213f6b550b516c59cd3037"
+  },
+  {
+    "name": "kid_Up_1",
+    "source": "Assets/\u7d20\u6750/Goat (Baby).png",
+    "rectTopLeft": [
+      32,
+      64,
+      32,
+      32
+    ],
+    "size": [
+      32,
+      32
+    ],
+    "ppu": 16,
+    "pivot": [
+      0.5,
+      0.125
+    ],
+    "flipX": false,
+    "alphaBounds": [
+      6,
+      10,
+      27,
+      32
+    ],
+    "sourceSHA256": "794d8bccdc567e75d8e23c33287256d392a8f42f1e213f6b550b516c59cd3037"
+  },
+  {
+    "name": "kid_Up_2",
+    "source": "Assets/\u7d20\u6750/Goat (Baby).png",
+    "rectTopLeft": [
+      64,
+      64,
+      32,
+      32
+    ],
+    "size": [
+      32,
+      32
+    ],
+    "ppu": 16,
+    "pivot": [
+      0.5,
+      0.125
+    ],
+    "flipX": false,
+    "alphaBounds": [
+      6,
+      9,
+      27,
+      32
+    ],
+    "sourceSHA256": "794d8bccdc567e75d8e23c33287256d392a8f42f1e213f6b550b516c59cd3037"
+  },
+  {
+    "name": "kid_Up_3",
+    "source": "Assets/\u7d20\u6750/Goat (Baby).png",
+    "rectTopLeft": [
+      96,
+      64,
+      32,
+      32
+    ],
+    "size": [
+      32,
+      32
+    ],
+    "ppu": 16,
+    "pivot": [
+      0.5,
+      0.125
+    ],
+    "flipX": false,
+    "alphaBounds": [
+      6,
+      10,
+      27,
+      32
+    ],
+    "sourceSHA256": "794d8bccdc567e75d8e23c33287256d392a8f42f1e213f6b550b516c59cd3037"
+  },
+  {
+    "name": "kid_Left_0",
+    "source": "Assets/\u7d20\u6750/Goat (Baby).png",
+    "rectTopLeft": [
+      0,
+      32,
+      32,
+      32
+    ],
+    "size": [
+      32,
+      32
+    ],
+    "ppu": 16,
+    "pivot": [
+      0.5,
+      0.125
+    ],
+    "flipX": true,
+    "alphaBounds": [
+      5,
+      11,
+      31,
+      32
+    ],
+    "sourceSHA256": "794d8bccdc567e75d8e23c33287256d392a8f42f1e213f6b550b516c59cd3037"
+  },
+  {
+    "name": "kid_Left_1",
+    "source": "Assets/\u7d20\u6750/Goat (Baby).png",
+    "rectTopLeft": [
+      32,
+      32,
+      32,
+      32
+    ],
+    "size": [
+      32,
+      32
+    ],
+    "ppu": 16,
+    "pivot": [
+      0.5,
+      0.125
+    ],
+    "flipX": true,
+    "alphaBounds": [
+      5,
+      12,
+      31,
+      32
+    ],
+    "sourceSHA256": "794d8bccdc567e75d8e23c33287256d392a8f42f1e213f6b550b516c59cd3037"
+  },
+  {
+    "name": "kid_Left_2",
+    "source": "Assets/\u7d20\u6750/Goat (Baby).png",
+    "rectTopLeft": [
+      64,
+      32,
+      32,
+      32
+    ],
+    "size": [
+      32,
+      32
+    ],
+    "ppu": 16,
+    "pivot": [
+      0.5,
+      0.125
+    ],
+    "flipX": true,
+    "alphaBounds": [
+      5,
+      11,
+      31,
+      32
+    ],
+    "sourceSHA256": "794d8bccdc567e75d8e23c33287256d392a8f42f1e213f6b550b516c59cd3037"
+  },
+  {
+    "name": "kid_Left_3",
+    "source": "Assets/\u7d20\u6750/Goat (Baby).png",
+    "rectTopLeft": [
+      96,
+      32,
+      32,
+      32
+    ],
+    "size": [
+      32,
+      32
+    ],
+    "ppu": 16,
+    "pivot": [
+      0.5,
+      0.125
+    ],
+    "flipX": true,
+    "alphaBounds": [
+      5,
+      12,
+      31,
+      32
+    ],
+    "sourceSHA256": "794d8bccdc567e75d8e23c33287256d392a8f42f1e213f6b550b516c59cd3037"
+  },
+  {
+    "name": "goat_Down_0",
+    "source": "Assets/\u7d20\u6750/Goat.png",
+    "rectTopLeft": [
+      0,
+      0,
+      32,
+      32
+    ],
+    "size": [
+      32,
+      32
+    ],
+    "ppu": 16,
+    "pivot": [
+      0.5,
+      0.125
+    ],
+    "flipX": false,
+    "alphaBounds": [
+      6,
+      3,
+      27,
+      32
+    ],
+    "sourceSHA256": "977ddd3bdc5c1b99b1603ddd9ee44434158f747b3a8665c4d32131d421204662"
+  },
+  {
+    "name": "goat_Down_1",
+    "source": "Assets/\u7d20\u6750/Goat.png",
+    "rectTopLeft": [
+      32,
+      0,
+      32,
+      32
+    ],
+    "size": [
+      32,
+      32
+    ],
+    "ppu": 16,
+    "pivot": [
+      0.5,
+      0.125
+    ],
+    "flipX": false,
+    "alphaBounds": [
+      6,
+      4,
+      27,
+      32
+    ],
+    "sourceSHA256": "977ddd3bdc5c1b99b1603ddd9ee44434158f747b3a8665c4d32131d421204662"
+  },
+  {
+    "name": "goat_Down_2",
+    "source": "Assets/\u7d20\u6750/Goat.png",
+    "rectTopLeft": [
+      64,
+      0,
+      32,
+      32
+    ],
+    "size": [
+      32,
+      32
+    ],
+    "ppu": 16,
+    "pivot": [
+      0.5,
+      0.125
+    ],
+    "flipX": false,
+    "alphaBounds": [
+      6,
+      3,
+      27,
+      32
+    ],
+    "sourceSHA256": "977ddd3bdc5c1b99b1603ddd9ee44434158f747b3a8665c4d32131d421204662"
+  },
+  {
+    "name": "goat_Down_3",
+    "source": "Assets/\u7d20\u6750/Goat.png",
+    "rectTopLeft": [
+      96,
+      0,
+      32,
+      32
+    ],
+    "size": [
+      32,
+      32
+    ],
+    "ppu": 16,
+    "pivot": [
+      0.5,
+      0.125
+    ],
+    "flipX": false,
+    "alphaBounds": [
+      6,
+      4,
+      27,
+      32
+    ],
+    "sourceSHA256": "977ddd3bdc5c1b99b1603ddd9ee44434158f747b3a8665c4d32131d421204662"
+  },
+  {
+    "name": "goat_Right_0",
+    "source": "Assets/\u7d20\u6750/Goat.png",
+    "rectTopLeft": [
+      0,
+      32,
+      32,
+      32
+    ],
+    "size": [
+      32,
+      32
+    ],
+    "ppu": 16,
+    "pivot": [
+      0.5,
+      0.125
+    ],
+    "flipX": false,
+    "alphaBounds": [
+      4,
+      7,
+      32,
+      32
+    ],
+    "sourceSHA256": "977ddd3bdc5c1b99b1603ddd9ee44434158f747b3a8665c4d32131d421204662"
+  },
+  {
+    "name": "goat_Right_1",
+    "source": "Assets/\u7d20\u6750/Goat.png",
+    "rectTopLeft": [
+      32,
+      32,
+      32,
+      32
+    ],
+    "size": [
+      32,
+      32
+    ],
+    "ppu": 16,
+    "pivot": [
+      0.5,
+      0.125
+    ],
+    "flipX": false,
+    "alphaBounds": [
+      4,
+      8,
+      32,
+      32
+    ],
+    "sourceSHA256": "977ddd3bdc5c1b99b1603ddd9ee44434158f747b3a8665c4d32131d421204662"
+  },
+  {
+    "name": "goat_Right_2",
+    "source": "Assets/\u7d20\u6750/Goat.png",
+    "rectTopLeft": [
+      64,
+      32,
+      32,
+      32
+    ],
+    "size": [
+      32,
+      32
+    ],
+    "ppu": 16,
+    "pivot": [
+      0.5,
+      0.125
+    ],
+    "flipX": false,
+    "alphaBounds": [
+      4,
+      7,
+      32,
+      32
+    ],
+    "sourceSHA256": "977ddd3bdc5c1b99b1603ddd9ee44434158f747b3a8665c4d32131d421204662"
+  },
+  {
+    "name": "goat_Right_3",
+    "source": "Assets/\u7d20\u6750/Goat.png",
+    "rectTopLeft": [
+      96,
+      32,
+      32,
+      32
+    ],
+    "size": [
+      32,
+      32
+    ],
+    "ppu": 16,
+    "pivot": [
+      0.5,
+      0.125
+    ],
+    "flipX": false,
+    "alphaBounds": [
+      4,
+      8,
+      32,
+      32
+    ],
+    "sourceSHA256": "977ddd3bdc5c1b99b1603ddd9ee44434158f747b3a8665c4d32131d421204662"
+  },
+  {
+    "name": "goat_Up_0",
+    "source": "Assets/\u7d20\u6750/Goat.png",
+    "rectTopLeft": [
+      0,
+      64,
+      32,
+      32
+    ],
+    "size": [
+      32,
+      32
+    ],
+    "ppu": 16,
+    "pivot": [
+      0.5,
+      0.125
+    ],
+    "flipX": false,
+    "alphaBounds": [
+      6,
+      5,
+      27,
+      32
+    ],
+    "sourceSHA256": "977ddd3bdc5c1b99b1603ddd9ee44434158f747b3a8665c4d32131d421204662"
+  },
+  {
+    "name": "goat_Up_1",
+    "source": "Assets/\u7d20\u6750/Goat.png",
+    "rectTopLeft": [
+      32,
+      64,
+      32,
+      32
+    ],
+    "size": [
+      32,
+      32
+    ],
+    "ppu": 16,
+    "pivot": [
+      0.5,
+      0.125
+    ],
+    "flipX": false,
+    "alphaBounds": [
+      6,
+      6,
+      27,
+      32
+    ],
+    "sourceSHA256": "977ddd3bdc5c1b99b1603ddd9ee44434158f747b3a8665c4d32131d421204662"
+  },
+  {
+    "name": "goat_Up_2",
+    "source": "Assets/\u7d20\u6750/Goat.png",
+    "rectTopLeft": [
+      64,
+      64,
+      32,
+      32
+    ],
+    "size": [
+      32,
+      32
+    ],
+    "ppu": 16,
+    "pivot": [
+      0.5,
+      0.125
+    ],
+    "flipX": false,
+    "alphaBounds": [
+      6,
+      5,
+      27,
+      32
+    ],
+    "sourceSHA256": "977ddd3bdc5c1b99b1603ddd9ee44434158f747b3a8665c4d32131d421204662"
+  },
+  {
+    "name": "goat_Up_3",
+    "source": "Assets/\u7d20\u6750/Goat.png",
+    "rectTopLeft": [
+      96,
+      64,
+      32,
+      32
+    ],
+    "size": [
+      32,
+      32
+    ],
+    "ppu": 16,
+    "pivot": [
+      0.5,
+      0.125
+    ],
+    "flipX": false,
+    "alphaBounds": [
+      6,
+      6,
+      27,
+      32
+    ],
+    "sourceSHA256": "977ddd3bdc5c1b99b1603ddd9ee44434158f747b3a8665c4d32131d421204662"
+  },
+  {
+    "name": "goat_Left_0",
+    "source": "Assets/\u7d20\u6750/Goat.png",
+    "rectTopLeft": [
+      0,
+      32,
+      32,
+      32
+    ],
+    "size": [
+      32,
+      32
+    ],
+    "ppu": 16,
+    "pivot": [
+      0.5,
+      0.125
+    ],
+    "flipX": true,
+    "alphaBounds": [
+      4,
+      7,
+      32,
+      32
+    ],
+    "sourceSHA256": "977ddd3bdc5c1b99b1603ddd9ee44434158f747b3a8665c4d32131d421204662"
+  },
+  {
+    "name": "goat_Left_1",
+    "source": "Assets/\u7d20\u6750/Goat.png",
+    "rectTopLeft": [
+      32,
+      32,
+      32,
+      32
+    ],
+    "size": [
+      32,
+      32
+    ],
+    "ppu": 16,
+    "pivot": [
+      0.5,
+      0.125
+    ],
+    "flipX": true,
+    "alphaBounds": [
+      4,
+      8,
+      32,
+      32
+    ],
+    "sourceSHA256": "977ddd3bdc5c1b99b1603ddd9ee44434158f747b3a8665c4d32131d421204662"
+  },
+  {
+    "name": "goat_Left_2",
+    "source": "Assets/\u7d20\u6750/Goat.png",
+    "rectTopLeft": [
+      64,
+      32,
+      32,
+      32
+    ],
+    "size": [
+      32,
+      32
+    ],
+    "ppu": 16,
+    "pivot": [
+      0.5,
+      0.125
+    ],
+    "flipX": true,
+    "alphaBounds": [
+      4,
+      7,
+      32,
+      32
+    ],
+    "sourceSHA256": "977ddd3bdc5c1b99b1603ddd9ee44434158f747b3a8665c4d32131d421204662"
+  },
+  {
+    "name": "goat_Left_3",
+    "source": "Assets/\u7d20\u6750/Goat.png",
+    "rectTopLeft": [
+      96,
+      32,
+      32,
+      32
+    ],
+    "size": [
+      32,
+      32
+    ],
+    "ppu": 16,
+    "pivot": [
+      0.5,
+      0.125
+    ],
+    "flipX": true,
+    "alphaBounds": [
+      4,
+      8,
+      32,
+      32
+    ],
+    "sourceSHA256": "977ddd3bdc5c1b99b1603ddd9ee44434158f747b3a8665c4d32131d421204662"
+  },
+  {
+    "name": "egg_white",
+    "source": "Assets/\u7d20\u6750/Harvested Crops, Seed Packets, Minerals, Food, Equipment & Misc. Objects.png",
+    "rectTopLeft": [
+      128,
+      112,
+      16,
+      16
+    ],
+    "size": [
+      16,
+      16
+    ],
+    "ppu": 16,
+    "pivot": [
+      0.5,
+      0.5
+    ],
+    "flipX": false,
+    "alphaBounds": [
+      5,
+      6,
+      11,
+      14
+    ],
+    "sourceSHA256": "ddae69026dcc139c9ddd30d8aa8054b9e3b4099d4f0fdeabf82d8f24b2ed8256"
+  },
+  {
+    "name": "egg_brown",
+    "source": "Assets/\u7d20\u6750/Harvested Crops, Seed Packets, Minerals, Food, Equipment & Misc. Objects.png",
+    "rectTopLeft": [
+      192,
+      112,
+      16,
+      16
+    ],
+    "size": [
+      16,
+      16
+    ],
+    "ppu": 16,
+    "pivot": [
+      0.5,
+      0.5
+    ],
+    "flipX": false,
+    "alphaBounds": [
+      5,
+      6,
+      11,
+      14
+    ],
+    "sourceSHA256": "ddae69026dcc139c9ddd30d8aa8054b9e3b4099d4f0fdeabf82d8f24b2ed8256"
+  },
+  {
+    "name": "cow_milk",
+    "source": "Assets/\u7d20\u6750/Harvested Crops, Seed Packets, Minerals, Food, Equipment & Misc. Objects.png",
+    "rectTopLeft": [
+      256,
+      112,
+      16,
+      16
+    ],
+    "size": [
+      16,
+      16
+    ],
+    "ppu": 16,
+    "pivot": [
+      0.5,
+      0.5
+    ],
+    "flipX": false,
+    "alphaBounds": [
+      3,
+      0,
+      13,
+      16
+    ],
+    "sourceSHA256": "ddae69026dcc139c9ddd30d8aa8054b9e3b4099d4f0fdeabf82d8f24b2ed8256"
+  },
+  {
+    "name": "goat_milk",
+    "source": "Assets/\u7d20\u6750/Harvested Crops, Seed Packets, Minerals, Food, Equipment & Misc. Objects.png",
+    "rectTopLeft": [
+      64,
+      288,
+      16,
+      16
+    ],
+    "size": [
+      16,
+      16
+    ],
+    "ppu": 16,
+    "pivot": [
+      0.5,
+      0.5
+    ],
+    "flipX": false,
+    "alphaBounds": [
+      3,
+      0,
+      13,
+      15
+    ],
+    "sourceSHA256": "ddae69026dcc139c9ddd30d8aa8054b9e3b4099d4f0fdeabf82d8f24b2ed8256"
+  },
+  {
+    "name": "wool",
+    "source": "Assets/\u7d20\u6750/Harvested Crops, Seed Packets, Minerals, Food, Equipment & Misc. Objects.png",
+    "rectTopLeft": [
+      128,
+      288,
+      16,
+      16
+    ],
+    "size": [
+      16,
+      16
+    ],
+    "ppu": 16,
+    "pivot": [
+      0.5,
+      0.5
+    ],
+    "flipX": false,
+    "alphaBounds": [
+      1,
+      1,
+      15,
+      15
+    ],
+    "sourceSHA256": "ddae69026dcc139c9ddd30d8aa8054b9e3b4099d4f0fdeabf82d8f24b2ed8256"
+  },
+  {
+    "name": "hay",
+    "source": "Assets/\u7d20\u6750/Harvested Crops, Seed Packets, Minerals, Food, Equipment & Misc. Objects.png",
+    "rectTopLeft": [
+      352,
+      160,
+      16,
+      16
+    ],
+    "size": [
+      16,
+      16
+    ],
+    "ppu": 16,
+    "pivot": [
+      0.5,
+      0.5
+    ],
+    "flipX": false,
+    "alphaBounds": [
+      1,
+      0,
+      13,
+      16
+    ],
+    "sourceSHA256": "ddae69026dcc139c9ddd30d8aa8054b9e3b4099d4f0fdeabf82d8f24b2ed8256"
+  },
+  {
+    "name": "CoopExterior",
+    "source": "Assets/\u7d20\u6750/Farm Buildings.png",
+    "rectTopLeft": [
+      0,
+      128,
+      96,
+      112
+    ],
+    "size": [
+      96,
+      112
+    ],
+    "ppu": 16,
+    "pivot": [
+      0.5,
+      0
+    ],
+    "flipX": false,
+    "alphaBounds": [
+      0,
+      0,
+      96,
+      112
+    ],
+    "sourceSHA256": "5b58057983f73ad54787a86701bfda9d13c738ae2cbc40bc835d2ff1b07be9f6"
+  },
+  {
+    "name": "BarnExterior",
+    "source": "Assets/\u7d20\u6750/Farm Buildings.png",
+    "rectTopLeft": [
+      0,
+      0,
+      112,
+      108
+    ],
+    "size": [
+      112,
+      108
+    ],
+    "ppu": 16,
+    "pivot": [
+      0.5,
+      0
+    ],
+    "flipX": false,
+    "alphaBounds": [
+      0,
+      0,
+      112,
+      107
+    ],
+    "sourceSHA256": "5b58057983f73ad54787a86701bfda9d13c738ae2cbc40bc835d2ff1b07be9f6"
+  },
+  {
+    "name": "Trough",
+    "source": "Assets/\u7d20\u6750/Coop.png",
+    "rectTopLeft": [
+      16,
+      280,
+      32,
+      24
+    ],
+    "size": [
+      32,
+      24
+    ],
+    "ppu": 16,
+    "pivot": [
+      0.5,
+      0
+    ],
+    "flipX": false,
+    "alphaBounds": [
+      0,
+      3,
+      32,
+      24
+    ],
+    "sourceSHA256": "759f6cfe294c48fef33b072e9de02541481c01382ec62d017a7f98d9004c83bf"
+  }
+]

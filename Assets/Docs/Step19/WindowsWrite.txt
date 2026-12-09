@@ -1,0 +1,14 @@
+PASS mode=write
+PASS Non Development/one shared nav/original4
+PASS Default300G empty43item registry
+PASS Actual autonomous A* movement
+FIXTURE: player farm staging and one fence API supply to test restored occupancy; original NPC schedule/positions never teleported.
+PASS Legal farm fence commit updates navigation
+PASS Real F5 writes v1/middle NPC/fence
+PASS Removed obstacle immediately walkable
+PASS Load finishes
+PASS F9 rebuilds saved outdoor obstruction
+PASS Isolated slot
+NPCs=4 queries=8 worstMs=3.316
+slot=C:/Users/sunsh/Desktop/Yan_SecondS/Portflio/StardewVal_Like/Logs/Step19/WindowsFixture\save_01.json
+Unity=6000.3.6f1

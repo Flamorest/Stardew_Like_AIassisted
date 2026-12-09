@@ -1,0 +1,94 @@
+// Copied into the isolated build project only. Ordinary launch creates no probe.
+// Compiled in NON Development Release; exercises the actual shipping business classes.
+#if FARM_LAB_SAVE_SMOKE
+using System;
+using System.Collections;
+using System.Collections.Generic;
+using System.IO;
+using System.Linq;
+using UnityEngine;
+using UnityEngine.InputSystem;
+using UnityEngine.InputSystem.LowLevel;
+using UnityEngine.UI;
+using Unity.Profiling;
+namespace FarmLab
+{
+    public sealed class Step16ReleaseProbe : MonoBehaviour
+    {
+        SaveSystem s;GameAudio audio;Keyboard keyboard;Mouse mouse;int failures;string result="";float began;
+        static string Arg(string name){var args=Environment.GetCommandLineArgs();int i=Array.IndexOf(args,name);return i>=0&&i+1<args.Length?args[i+1]:null;}
+        [RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.AfterSceneLoad)]static void Init(){if(Arg("-step16-probe")!=null)new GameObject("Step16_ReleaseProbe").AddComponent<Step16ReleaseProbe>();}
+        void Update(){if(Time.realtimeSinceStartup-began>90){File.WriteAllText(Arg("-step16-report"),"FAIL timeout\n"+result);Application.Quit(1);}}
+        void Check(string label,bool ok){result+=(ok?"PASS ":"FAIL ")+label+"\n";if(!ok)failures++;Debug.Log("STEP16_RELEASE "+(ok?"PASS ":"FAIL ")+label);}
+        IEnumerator Key(Key key,float hold=.12f){InputSystem.QueueStateEvent(keyboard,new KeyboardState(key));yield return new WaitForSecondsRealtime(hold);InputSystem.QueueStateEvent(keyboard,new KeyboardState());yield return new WaitForSecondsRealtime(.12f);}
+        IEnumerator Click(Button button)
+        {
+            Canvas.ForceUpdateCanvases();var r=(RectTransform)button.transform;var p=RectTransformUtility.WorldToScreenPoint(null,r.TransformPoint(r.rect.center));
+            InputSystem.QueueStateEvent(mouse,new MouseState{position=p});yield return null;InputSystem.QueueStateEvent(mouse,new MouseState{position=p}.WithButton(MouseButton.Left));yield return new WaitForSecondsRealtime(.1f);InputSystem.QueueStateEvent(mouse,new MouseState{position=p});yield return new WaitForSecondsRealtime(.15f);
+        }
+        IEnumerator Hit()
+        {
+            var p=new Vector2(20,Screen.height-90);InputSystem.QueueStateEvent(mouse,new MouseState{position=p});yield return null;InputSystem.QueueStateEvent(mouse,new MouseState{position=p}.WithButton(MouseButton.Left));yield return new WaitForSecondsRealtime(.1f);InputSystem.QueueStateEvent(mouse,new MouseState{position=p});yield return new WaitForSecondsRealtime(.4f);
+        }
+        void At(Vector2 p,int facing){s.inventory.transform.position=p;var body=s.inventory.GetComponent<Rigidbody2D>();body.position=p;body.linearVelocity=Vector2.zero;s.interiors.player.SetFacing(facing);Physics2D.SyncTransforms();}
+        int Count(string id)=>Enumerable.Range(0,24).Where(i=>s.inventory.GetSlot(i).Item==s.Item(id)).Sum(i=>s.inventory.GetSlot(i).Count);
+        IEnumerator Start()
+        {
+            began=Time.realtimeSinceStartup;Application.runInBackground=true;Application.targetFrameRate=60;InputSystem.settings.backgroundBehavior=InputSettings.BackgroundBehavior.IgnoreFocus;yield return null;
+            s=FindFirstObjectByType<SaveSystem>();audio=FindFirstObjectByType<GameAudio>();s.TestDirectory=Arg("-step16-test-dir");s.clock.IsPaused=true;
+            keyboard=InputSystem.AddDevice<Keyboard>("Step16ReleaseKeyboard");mouse=InputSystem.AddDevice<Mouse>("Step16ReleaseMouse");
+            Check("NON Development Release Debug.isDebugBuild=false",!Debug.isDebugBuild);
+            Check("Fresh process original300G / empty inventory",s.wallet.Coins==300&&Enumerable.Range(0,24).All(i=>s.inventory.GetSlot(i).IsEmpty));
+            if(Arg("-step16-probe")=="write")
+            {
+                result+="FIXTURE: four items/tools, coins1234, Rain and door approach positions; isolated slot only.\n";
+                foreach(string id in new[]{"axe","hoe","watering_can","parsnip_seed","wood","stone"})s.inventory.AddItem(s.Item(id),id=="parsnip_seed"?2:id=="stone"?6:1);
+                s.wallet.RestoreCoins(1234);var weather=s.weather.CaptureState();weather.kind=WeatherKind.Rain;s.weather.RestoreState(weather);yield return new WaitForSecondsRealtime(.2f);
+                Check("Rain ambience physically playing outdoors",audio.ambience.isPlaying);
+                At(new Vector2(26,64),2);float roomStart=Time.realtimeSinceStartup;yield return Key(UnityEngine.InputSystem.Key.E);while(s.interiors.IsTransitioning)yield return null;
+                result+="Farmhouse_enter_observed_ms="+((Time.realtimeSinceStartup-roomStart)*1000)+"\n";
+                Check("Real E enters farmhouse; ambience stops",s.interiors.CurrentRoom!=null&&!audio.ambience.isPlaying);
+                float before=Time.realtimeSinceStartup;yield return Key(UnityEngine.InputSystem.Key.F5);
+                Check("Actual F5 writes v1 isolated disk file",s.LastMessage=="Saved"&&s.TryRead(out var saved,out _)&&saved.version==1&&saved.coins==1234&&saved.location.roomId==s.rooms[0].id);
+                result+="F5_response_with_input_wait_ms="+((Time.realtimeSinceStartup-before)*1000)+"\n";
+            }
+            else
+            {
+                result+="FIXTURE: postload travel staging only (real E/buttons/tool input); same disk from previous terminated process.\n";
+                float before=Time.realtimeSinceStartup;yield return Key(UnityEngine.InputSystem.Key.F9);while(s.IsRestoring)yield return null;
+                Check("Fresh-process actual F9 restores saved indoor room and1234G",s.LastMessage=="Loaded"&&s.wallet.Coins==1234&&s.interiors.CurrentRoom!=null&&!audio.ambience.isPlaying);
+                result+="F9_response_with_input_wait_ms="+((Time.realtimeSinceStartup-before)*1000)+"\n";
+                var position=s.inventory.transform.position;yield return Key(UnityEngine.InputSystem.Key.S,.16f);Check("Real movement after load",Vector2.Distance(position,s.inventory.transform.position)>.1f);
+                At(new Vector2(168,1.7f),0);yield return Key(UnityEngine.InputSystem.Key.E);while(s.interiors.IsTransitioning)yield return null;yield return new WaitForSecondsRealtime(.1f);
+                Check("Restored south E returns outdoors / Rain resumes",s.interiors.CurrentRoom==null&&audio.ambience.isPlaying);
+                At(new Vector2(73.5f,24),2);yield return Key(UnityEngine.InputSystem.Key.E);while(s.interiors.IsTransitioning)yield return null;
+                At(new Vector2(235,9.9f),2);yield return Key(UnityEngine.InputSystem.Key.E);Check("Postload real counter E opens original ShopUI",s.inventoryUI.shopUI.IsOpen);
+                int coins=s.wallet.Coins,seed=Count("parsnip_seed");yield return Click(s.inventoryUI.shopUI.tradeOne);
+                Check("Postload uGUI buys seed, exact20G",s.wallet.Coins==coins-20&&Count("parsnip_seed")==seed+1);yield return Key(UnityEngine.InputSystem.Key.Escape);
+                At(new Vector2(235,1.7f),0);yield return Key(UnityEngine.InputSystem.Key.E);while(s.interiors.IsTransitioning)yield return null;
+                At(new Vector2(39.5f,61.5f),2);yield return Key(UnityEngine.InputSystem.Key.Digit2);yield return Hit();yield return Key(UnityEngine.InputSystem.Key.Digit4);yield return Hit();
+                s.farm.TryGetCell(new Vector3Int(39,62),out var cell);Check("Postload actual hoe + seed input plants wet Rain crop",cell.tilled&&cell.crop==s.Crop("parsnip_seed")&&cell.watered);
+                foreach(var n in s.npcs)n.IsSuspended=true;At((Vector2)s.npcs[0].transform.position+Vector2.down*1.1f,2);yield return Key(UnityEngine.InputSystem.Key.E);
+                Check("Postload real E opens original NPC dialogue",s.inventoryUI.dialogueUI.IsOpen);yield return Click(s.inventoryUI.dialogueUI.topicButtons[0]);
+                Check("Postload actual topic button",s.inventoryUI.dialogueUI.bodyText.text==s.npcs[0].npc.profile.Reply(0,0));yield return Key(UnityEngine.InputSystem.Key.Escape);
+                yield return Key(UnityEngine.InputSystem.Key.J);Check("Postload J journal",s.inventoryUI.IsQuestOpen);yield return Key(UnityEngine.InputSystem.Key.J);yield return Key(UnityEngine.InputSystem.Key.F5);
+                Check("Postload F5 saves continuing trade/farm state",s.LastMessage=="Saved"&&s.TryRead(out var continued,out _)&&continued.coins==1214&&continued.farm.cells.Single(c=>c.x==39&&c.y==62).cropId=="parsnip_seed");
+            }
+            // Play a generated clip through the actual listener and record sampled output, not a human hearing claim.
+            audio.effects.PlayOneShot(audio.success,.5f);var output=new float[1024];double peak=0,dspStart=AudioSettings.dspTime;float soundUntil=Time.realtimeSinceStartup+.4f;
+            while(Time.realtimeSinceStartup<soundUntil){AudioListener.GetOutputData(output,0);peak=Math.Max(peak,Math.Sqrt(output.Average(v=>(double)v*v)));yield return null;}
+            var clipData=new float[audio.success.samples*audio.success.channels];bool decoded=audio.success.GetData(clipData,0);
+            result+="AudioListener_peak_RMS="+peak+"\nAudioDSP_delta="+(AudioSettings.dspTime-dspStart)+"\nSuccessClip_decoded="+decoded+"\nSuccessClip_RMS="+Math.Sqrt(clipData.Average(v=>(double)v*v))+"\nAudioListener_volume="+AudioListener.volume+" pause="+AudioListener.pause+"\nQA_targetFrameRate=60\n";
+            using(var cpu=ProfilerRecorder.StartNew(ProfilerCategory.Internal,"Main Thread",256))
+            using(var gc=ProfilerRecorder.StartNew(ProfilerCategory.Memory,"GC Allocated In Frame",256))
+            {
+                int frames=Time.frameCount;float start=Time.realtimeSinceStartup;var cpuSamples=new List<long>();var gcSamples=new List<long>();
+                while(Time.realtimeSinceStartup-start<3){if(cpu.Valid)cpuSamples.Add(cpu.LastValue);if(gc.Valid)gcSamples.Add(gc.LastValue);yield return null;}
+                result+="FPS_3s="+((Time.frameCount-frames)/(Time.realtimeSinceStartup-start))+"\nCPU_Main_mean_ms="+(cpu.Valid?cpuSamples.Average()/1000000+"":"UNAVAILABLE")+"\nGC_mean_bytes="+(gc.Valid?gcSamples.Average()+"":"UNAVAILABLE")+"\nparticles="+(s.weatherVFX.rain.particleCount+s.weatherVFX.snow.particleCount)+"\naudioSources="+FindObjectsByType<AudioSource>(FindObjectsSortMode.None).Length+"\n";
+            }
+            ScreenCapture.CaptureScreenshot(Arg("-step16-report")+".png");yield return new WaitForSecondsRealtime(.2f);
+            File.WriteAllText(Arg("-step16-report"),(failures==0?"PASS":"FAIL")+" mode="+Arg("-step16-probe")+"\n"+result+"slot="+s.SavePath+"\nUnity="+Application.unityVersion+"\n");Application.Quit(failures==0?0:1);
+        }
+    }
+}
+#endif

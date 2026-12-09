@@ -1,0 +1,136 @@
+# =========================================================
+# Stardew-Like-AI-Assisted | Unity portfolio repository
+# Source code and documentation only; not a runnable project.
+# =========================================================
+
+# 1. Unity generated files (project root)
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Bb]uild/
+/[Bb]uilds/
+/[Ll]ogs/
+/[Mm]emoryCaptures/
+/[Rr]ecordings/
+/[Uu]serSettings/
+/[Ee]xportedObj/
+/[Aa]rtifacts/
+
+# 2. IDE / local workspace
+.vs/
+.vscode/
+.idea/
+*.csproj
+*.sln
+*.slnx
+*.suo
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.unityproj
+*.opendb
+*.VC.db
+
+# 3. OS and temporary files
+.DS_Store
+Thumbs.db
+desktop.ini
+sysinfo.txt
+*.tmp
+*.bak
+*.log
+*.swp
+*.dmp
+
+# 4. Build products and archives
+*.apk
+*.aab
+*.exe
+*.msi
+*.app/
+*.unitypackage
+*.zip
+*.rar
+*.7z
+*.tar
+*.tar.gz
+*.tgz
+
+# 5. Unity Assets: whitelist source code and lightweight documents
+# Keep directory traversal enabled for nested source files.
+/Assets/**
+!/Assets/**/
+
+# C# and associated metadata
+!/Assets/**/*.cs
+!/Assets/**/*.cs.meta
+
+# Shader source and Shader Graph
+!/Assets/**/*.shader
+!/Assets/**/*.shader.meta
+!/Assets/**/*.hlsl
+!/Assets/**/*.hlsl.meta
+!/Assets/**/*.compute
+!/Assets/**/*.compute.meta
+!/Assets/**/*.cginc
+!/Assets/**/*.cginc.meta
+!/Assets/**/*.shadergraph
+!/Assets/**/*.shadergraph.meta
+!/Assets/**/*.shadersubgraph
+!/Assets/**/*.shadersubgraph.meta
+
+# Assembly definitions
+!/Assets/**/*.asmdef
+!/Assets/**/*.asmdef.meta
+!/Assets/**/*.asmref
+!/Assets/**/*.asmref.meta
+
+# UI Toolkit source
+!/Assets/**/*.uxml
+!/Assets/**/*.uxml.meta
+!/Assets/**/*.uss
+!/Assets/**/*.uss.meta
+
+# Lightweight documentation / configuration
+!/Assets/**/*.md
+!/Assets/**/*.txt
+!/Assets/**/*.json
+
+# 6. AI tools: local state only
+# Keep reviewed AGENTS.md, README.md, prompts and Docs/ tracked.
+.codex/
+.claude/
+.cursor/
+.chatgpt/
+
+# 7. Python / Node tooling caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+node_modules/
+
+# 8. Credentials and sensitive data (after Assets allowlist)
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.pfx
+*.p12
+*.jks
+*.keystore
+credentials.json
+secrets.json
+service-account*.json
+
+# 9. Third-party source exclusions (enable/adapt to actual paths)
+# /Assets/ThirdParty/
+# /Assets/Plugins/SomePaidPlugin/
+
+# 10. Portfolio content: normal tracking outside Assets
+# README.md, AGENTS.md, Docs/, Screenshots/, Packages/,
+# and ProjectSettings/ are tracked unless matched by a rule above.
+# Review all files for licensing, secrets and size before committing.

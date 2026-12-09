@@ -1,0 +1,418 @@
+[
+  {
+    "sprite": "Walk_Down_0",
+    "source": "Assets/素材/Rival.png",
+    "sourceSHA256": "8df1316ca44fb55d043df21576fb916bd8b54f41c9bd4f6cb239c4e8f12d96a0",
+    "sourceRectTopLeft": [
+      0,
+      0,
+      64,
+      128
+    ],
+    "sourceFootTopLeft": [
+      32,
+      128
+    ],
+    "scale": 2.75,
+    "output": [
+      640,
+      640
+    ],
+    "ppu": 180,
+    "pivot": [
+      0.5,
+      0.25
+    ],
+    "outputSHA256": "e5ce302038227c0086856c38ba08114ed89532e3453bd4cccc494ecfc6c71a12"
+  },
+  {
+    "sprite": "Walk_Down_1",
+    "source": "Assets/素材/Rival.png",
+    "sourceSHA256": "8df1316ca44fb55d043df21576fb916bd8b54f41c9bd4f6cb239c4e8f12d96a0",
+    "sourceRectTopLeft": [
+      64,
+      0,
+      64,
+      128
+    ],
+    "sourceFootTopLeft": [
+      96,
+      128
+    ],
+    "scale": 2.75,
+    "output": [
+      640,
+      640
+    ],
+    "ppu": 180,
+    "pivot": [
+      0.5,
+      0.25
+    ],
+    "outputSHA256": "bfb27cd3180119462476b79116ee2226c8bb079a05d9d1e59dda2d90f4754e51"
+  },
+  {
+    "sprite": "Walk_Down_2",
+    "source": "Assets/素材/Rival.png",
+    "sourceSHA256": "8df1316ca44fb55d043df21576fb916bd8b54f41c9bd4f6cb239c4e8f12d96a0",
+    "sourceRectTopLeft": [
+      128,
+      0,
+      64,
+      128
+    ],
+    "sourceFootTopLeft": [
+      160,
+      128
+    ],
+    "scale": 2.75,
+    "output": [
+      640,
+      640
+    ],
+    "ppu": 180,
+    "pivot": [
+      0.5,
+      0.25
+    ],
+    "outputSHA256": "70c8ceb44819a0be7c32532ba71bbcff750f87f5de1316595981bdb969e229ee"
+  },
+  {
+    "sprite": "Walk_Down_3",
+    "source": "Assets/素材/Rival.png",
+    "sourceSHA256": "8df1316ca44fb55d043df21576fb916bd8b54f41c9bd4f6cb239c4e8f12d96a0",
+    "sourceRectTopLeft": [
+      192,
+      0,
+      64,
+      128
+    ],
+    "sourceFootTopLeft": [
+      224,
+      128
+    ],
+    "scale": 2.75,
+    "output": [
+      640,
+      640
+    ],
+    "ppu": 180,
+    "pivot": [
+      0.5,
+      0.25
+    ],
+    "outputSHA256": "8d6094c7ad259e2ea78a8d91cd27ed137def4adef472575668ba0aea8198e600"
+  },
+  {
+    "sprite": "Walk_Right_0",
+    "source": "Assets/素材/Rival.png",
+    "sourceSHA256": "8df1316ca44fb55d043df21576fb916bd8b54f41c9bd4f6cb239c4e8f12d96a0",
+    "sourceRectTopLeft": [
+      0,
+      128,
+      64,
+      128
+    ],
+    "sourceFootTopLeft": [
+      32,
+      256
+    ],
+    "scale": 2.75,
+    "output": [
+      640,
+      640
+    ],
+    "ppu": 180,
+    "pivot": [
+      0.5,
+      0.25
+    ],
+    "outputSHA256": "f19f0af55f11bd3a7db024f6337596ac0b01cac1147847c55c4fcd8c9543dc0a"
+  },
+  {
+    "sprite": "Walk_Right_1",
+    "source": "Assets/素材/Rival.png",
+    "sourceSHA256": "8df1316ca44fb55d043df21576fb916bd8b54f41c9bd4f6cb239c4e8f12d96a0",
+    "sourceRectTopLeft": [
+      64,
+      128,
+      64,
+      128
+    ],
+    "sourceFootTopLeft": [
+      96,
+      256
+    ],
+    "scale": 2.75,
+    "output": [
+      640,
+      640
+    ],
+    "ppu": 180,
+    "pivot": [
+      0.5,
+      0.25
+    ],
+    "outputSHA256": "06af841b66f0de133e3d31b8c3e9336b42070b746e16253240ff14985405e96c"
+  },
+  {
+    "sprite": "Walk_Right_2",
+    "source": "Assets/素材/Rival.png",
+    "sourceSHA256": "8df1316ca44fb55d043df21576fb916bd8b54f41c9bd4f6cb239c4e8f12d96a0",
+    "sourceRectTopLeft": [
+      128,
+      128,
+      64,
+      128
+    ],
+    "sourceFootTopLeft": [
+      160,
+      256
+    ],
+    "scale": 2.75,
+    "output": [
+      640,
+      640
+    ],
+    "ppu": 180,
+    "pivot": [
+      0.5,
+      0.25
+    ],
+    "outputSHA256": "5fe20b48b47575ee37d80b0e8fde151a0f24e7d4b27190035d936fe0f9e3fe4c"
+  },
+  {
+    "sprite": "Walk_Right_3",
+    "source": "Assets/素材/Rival.png",
+    "sourceSHA256": "8df1316ca44fb55d043df21576fb916bd8b54f41c9bd4f6cb239c4e8f12d96a0",
+    "sourceRectTopLeft": [
+      192,
+      128,
+      64,
+      128
+    ],
+    "sourceFootTopLeft": [
+      224,
+      256
+    ],
+    "scale": 2.75,
+    "output": [
+      640,
+      640
+    ],
+    "ppu": 180,
+    "pivot": [
+      0.5,
+      0.25
+    ],
+    "outputSHA256": "228c7fa826d25e51df2e1cb68d1fd5d8e2323b3d767d9008afa2ea1084fc5ab3"
+  },
+  {
+    "sprite": "Walk_Up_0",
+    "source": "Assets/素材/Rival.png",
+    "sourceSHA256": "8df1316ca44fb55d043df21576fb916bd8b54f41c9bd4f6cb239c4e8f12d96a0",
+    "sourceRectTopLeft": [
+      0,
+      256,
+      64,
+      128
+    ],
+    "sourceFootTopLeft": [
+      32,
+      384
+    ],
+    "scale": 2.75,
+    "output": [
+      640,
+      640
+    ],
+    "ppu": 180,
+    "pivot": [
+      0.5,
+      0.25
+    ],
+    "outputSHA256": "5a1234044df2e314c78ea7a7f7477551aee9183004b2679296b89f5428eebd4c"
+  },
+  {
+    "sprite": "Walk_Up_1",
+    "source": "Assets/素材/Rival.png",
+    "sourceSHA256": "8df1316ca44fb55d043df21576fb916bd8b54f41c9bd4f6cb239c4e8f12d96a0",
+    "sourceRectTopLeft": [
+      64,
+      256,
+      64,
+      128
+    ],
+    "sourceFootTopLeft": [
+      96,
+      384
+    ],
+    "scale": 2.75,
+    "output": [
+      640,
+      640
+    ],
+    "ppu": 180,
+    "pivot": [
+      0.5,
+      0.25
+    ],
+    "outputSHA256": "0bdfb0a92838b23478edfb610f3f2a0501507cf5f75cf2c2c381c1769c1e69d5"
+  },
+  {
+    "sprite": "Walk_Up_2",
+    "source": "Assets/素材/Rival.png",
+    "sourceSHA256": "8df1316ca44fb55d043df21576fb916bd8b54f41c9bd4f6cb239c4e8f12d96a0",
+    "sourceRectTopLeft": [
+      128,
+      256,
+      64,
+      128
+    ],
+    "sourceFootTopLeft": [
+      160,
+      384
+    ],
+    "scale": 2.75,
+    "output": [
+      640,
+      640
+    ],
+    "ppu": 180,
+    "pivot": [
+      0.5,
+      0.25
+    ],
+    "outputSHA256": "5a1234044df2e314c78ea7a7f7477551aee9183004b2679296b89f5428eebd4c"
+  },
+  {
+    "sprite": "Walk_Up_3",
+    "source": "Assets/素材/Rival.png",
+    "sourceSHA256": "8df1316ca44fb55d043df21576fb916bd8b54f41c9bd4f6cb239c4e8f12d96a0",
+    "sourceRectTopLeft": [
+      192,
+      256,
+      64,
+      128
+    ],
+    "sourceFootTopLeft": [
+      224,
+      384
+    ],
+    "scale": 2.75,
+    "output": [
+      640,
+      640
+    ],
+    "ppu": 180,
+    "pivot": [
+      0.5,
+      0.25
+    ],
+    "outputSHA256": "e24de9368a8b193de7cfc4e9a10c4b45017ee209b840e76806860adff758872e"
+  },
+  {
+    "sprite": "Walk_Left_0",
+    "source": "Assets/素材/Rival.png",
+    "sourceSHA256": "8df1316ca44fb55d043df21576fb916bd8b54f41c9bd4f6cb239c4e8f12d96a0",
+    "sourceRectTopLeft": [
+      0,
+      384,
+      64,
+      128
+    ],
+    "sourceFootTopLeft": [
+      32,
+      512
+    ],
+    "scale": 2.75,
+    "output": [
+      640,
+      640
+    ],
+    "ppu": 180,
+    "pivot": [
+      0.5,
+      0.25
+    ],
+    "outputSHA256": "dddd419fbef58c7d8df545bb36c85d7fa56a4e9a800346ecb07521327bc318c2"
+  },
+  {
+    "sprite": "Walk_Left_1",
+    "source": "Assets/素材/Rival.png",
+    "sourceSHA256": "8df1316ca44fb55d043df21576fb916bd8b54f41c9bd4f6cb239c4e8f12d96a0",
+    "sourceRectTopLeft": [
+      64,
+      384,
+      64,
+      128
+    ],
+    "sourceFootTopLeft": [
+      96,
+      512
+    ],
+    "scale": 2.75,
+    "output": [
+      640,
+      640
+    ],
+    "ppu": 180,
+    "pivot": [
+      0.5,
+      0.25
+    ],
+    "outputSHA256": "c1d52f7df5836343e54f9ac01c22e5e95ef2afef2bec35d57e5b0818055bde03"
+  },
+  {
+    "sprite": "Walk_Left_2",
+    "source": "Assets/素材/Rival.png",
+    "sourceSHA256": "8df1316ca44fb55d043df21576fb916bd8b54f41c9bd4f6cb239c4e8f12d96a0",
+    "sourceRectTopLeft": [
+      128,
+      384,
+      64,
+      128
+    ],
+    "sourceFootTopLeft": [
+      160,
+      512
+    ],
+    "scale": 2.75,
+    "output": [
+      640,
+      640
+    ],
+    "ppu": 180,
+    "pivot": [
+      0.5,
+      0.25
+    ],
+    "outputSHA256": "ffcafcb79289894c77eab635dd4da9db9c0aba19a72b40f39b635d0326cbc6e7"
+  },
+  {
+    "sprite": "Walk_Left_3",
+    "source": "Assets/素材/Rival.png",
+    "sourceSHA256": "8df1316ca44fb55d043df21576fb916bd8b54f41c9bd4f6cb239c4e8f12d96a0",
+    "sourceRectTopLeft": [
+      192,
+      384,
+      64,
+      128
+    ],
+    "sourceFootTopLeft": [
+      224,
+      512
+    ],
+    "scale": 2.75,
+    "output": [
+      640,
+      640
+    ],
+    "ppu": 180,
+    "pivot": [
+      0.5,
+      0.25
+    ],
+    "outputSHA256": "49311203e5f45dc49ebd90bd6c59950fa51dd98330dae4891930c974e8dea97f"
+  }
+]

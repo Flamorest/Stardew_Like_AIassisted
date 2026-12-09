@@ -1,0 +1,17 @@
+PASS mode=read
+PASS Non Development/one shared nav/original4
+PASS Default300G empty43item registry
+PASS Actual autonomous A* movement
+PASS Load finishes
+PASS Fresh-process F9 middle feet not schedule teleport
+PASS Fresh-process restores fence before routing
+PASS Actual E pauses original NPC
+PASS Conversation feet remain still
+PASS Original topic UI
+PASS Close resumes physical route
+PASS Load finishes
+PASS Repeat load one rebuild/no duplicate NPC/nav
+PASS Isolated slot
+NPCs=4 queries=13 worstMs=3.554
+slot=C:/Users/sunsh/Desktop/Yan_SecondS/Portflio/StardewVal_Like/Logs/Step19/WindowsFixture\save_01.json
+Unity=6000.3.6f1

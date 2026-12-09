@@ -1,0 +1,103 @@
+PASS phase=write
+PASS 65 unique items /16 placeables /20 crafts /Step20 intact
+PASS Release is non Development
+FIXTURE: isolated slot; supply wood/stone/raw products, position player and advance original clock API for exhaustive checks. E, recipe/start/collect clicks, B placement, F5/F9 and bed E use real Input System/uGUI. No human play claimed.
+PASS Real E workbench
+PASS Original craft creates machine 0
+PASS Original craft creates machine 1
+PASS Original craft creates machine 2
+PASS Original craft creates machine 3
+PASS Real B/left click places mayo_machine
+PASS Real B/left click places cheese_press
+PASS Real B/left click places preserves_jar
+PASS Real B/left click places loom
+PASS Illegal placement no debit
+PASS Four independent instances
+PASS Real E processing panel
+PASS Start debit once process_egg_white
+PASS Busy removal refused process_egg_white
+PASS Time ready without auto output process_egg_white
+PASS Real E processing panel
+PASS Real collect once process_egg_white
+PASS Processed product listed in actual Sell UI
+PASS Real shop UI sale
+PASS Real E processing panel
+PASS Start debit once process_egg_brown
+PASS Busy removal refused process_egg_brown
+PASS Time ready without auto output process_egg_brown
+PASS Real E processing panel
+PASS Real collect once process_egg_brown
+PASS Original sale mayonnaise
+PASS Real E processing panel
+PASS Start debit once process_cow_milk
+PASS Busy removal refused process_cow_milk
+PASS Time ready without auto output process_cow_milk
+PASS Real E processing panel
+PASS Real collect once process_cow_milk
+PASS Original sale cheese
+PASS Real E processing panel
+PASS Start debit once process_goat_milk
+PASS Busy removal refused process_goat_milk
+PASS Time ready without auto output process_goat_milk
+PASS Real E processing panel
+PASS Real collect once process_goat_milk
+PASS Original sale goat_cheese
+PASS Real E processing panel
+PASS Start debit once process_strawberry
+PASS Busy removal refused process_strawberry
+PASS Time ready without auto output process_strawberry
+PASS Real E processing panel
+PASS Real collect once process_strawberry
+PASS Original sale strawberry_jam
+PASS Real E processing panel
+PASS Start debit once process_blueberry
+PASS Busy removal refused process_blueberry
+PASS Time ready without auto output process_blueberry
+PASS Real E processing panel
+PASS Real collect once process_blueberry
+PASS Original sale blueberry_jam
+PASS Real E processing panel
+PASS Start debit once process_pumpkin
+PASS Busy removal refused process_pumpkin
+PASS Time ready without auto output process_pumpkin
+PASS Real E processing panel
+PASS Real collect once process_pumpkin
+PASS Original sale pickled_pumpkin
+PASS Real E processing panel
+PASS Start debit once process_parsnip
+PASS Busy removal refused process_parsnip
+PASS Time ready without auto output process_parsnip
+PASS Real E processing panel
+PASS Real collect once process_parsnip
+PASS Original sale pickled_parsnip
+PASS Real E processing panel
+PASS Start debit once process_wool
+PASS Busy removal refused process_wool
+PASS Time ready without auto output process_wool
+PASS Real E processing panel
+PASS Real collect once process_wool
+PASS Original sale cloth
+PASS Second same type legally placed
+PASS Same type independent recipes/start times
+PASS Real E processing panel
+PASS First ready while second processing
+PASS Idle machine removal returns one
+PASS Start batch for full bag
+PASS Ready removal refused
+PASS Full bag retains Ready
+PASS Freed bag collects
+PASS Extended day across year remains monotonic
+PASS Season boundary exact
+PASS Reject unknown recipe
+PASS Reject invalid timestamp
+PASS F9 completes
+PASS F9 completes
+PASS Repeated F9 no duplicate machines
+PASS Step20 old save accepted
+PASS F9 completes
+PASS Legacy animals preserved /no machines
+PASS Final legal fixture
+PASS Final processing starts
+PASS Real E processing panel
+PASS F5 processing remaining90
+PASS Isolated save

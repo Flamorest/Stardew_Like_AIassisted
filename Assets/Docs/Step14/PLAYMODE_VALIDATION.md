@@ -1,0 +1,63 @@
+# Step 14 Play Mode 验证
+
+Unity 6000.3.6f1 / 2026-10-24 06:24:43Z UTC
+
+合成 Keyboard / Mouse 经过真实 Input System 和 uGUI EventSystem，不直接调用点击处理函数。
+
+- PASS: Fresh Play after API restores calendar/bag/300G/quests/resources (frame 21)
+- PASS: Native rain particles alive outdoors; snow absent; HUD RAIN (frame 3474)
+- PASS: All4 original NPCs physically reach distinct rain shelters (frame 15520)
+- PASS: Sunny returns all4 morning routes and actual arrivals (frame 26221)
+- PASS: All4 reach snow shelters; slower snow alive, rain absent (frame 36887)
+- PASS: Real E opens original NPC in bad weather: grandpa (frame 38911)
+- PASS: Rain NPC topic and Talking pause intact (frame 39168)
+- PASS: Rain gift consumes original item once with same relationship (frame 39708)
+- PASS: Rain quest accepts on original giver (frame 39970)
+- PASS: Real E opens original NPC in bad weather: grandma (frame 40597)
+- PASS: Original bad-weather quest giver 1 (frame 40866)
+- PASS: Real E opens original NPC in bad weather: granddaughter_a (frame 41487)
+- PASS: Original bad-weather quest giver 2 (frame 41757)
+- PASS: Real E opens original NPC in bad weather: granddaughter_b (frame 42355)
+- PASS: Original bad-weather quest giver 3 (frame 42623)
+- PASS: Real E opens original NPC in bad weather: grandpa (frame 43249)
+- PASS: Rain real turn-in consumes10wood5stone, +100G once, preserves friendship/gift flag (frame 43515)
+- PASS: Rain J modal blocks tool/G above particles (frame 45193)
+- PASS: Real axe hits create original stump (frame 47762)
+- PASS: Harvested stump stays stump under winter appearance (frame 47762)
+- PASS: Resource drops auto-pick and tree remains removed (frame 49214)
+- PASS: Real pickaxe and pickup work in rain (frame 50726)
+- PASS: Real hoe tills and rain immediately wets (frame 51698)
+- PASS: Real sow in rain consumes1seed without instant growth (frame 52136)
+- PASS: Real E room entry hides/clears particles 0 (frame 52672)
+- PASS: Real bed E: one day/weather/plan, yesterday growth then today rain, particles hidden (frame 55166)
+- PASS: Real exit restores current precipitation and original identities 0 (frame 57503)
+- PASS: Real E room entry hides/clears particles 1 (frame 58308)
+- PASS: Indoor original shop BUY/wallet in rain (frame 60612)
+- PASS: Indoor original SELL wood +2G (frame 61467)
+- PASS: J exclusive with shop/bag indoors (frame 61657)
+- PASS: Real exit restores current precipitation and original identities 1 (frame 64515)
+- PASS: Real E room entry hides/clears particles 2 (frame 65305)
+- PASS: Real exit restores current precipitation and original identities 2 (frame 66917)
+- PASS: Sunny original can wets new dry tilled cell (frame 68871)
+- PASS: Original chest E works (frame 69305)
+- PASS: Shift click stores wood in original chest (frame 69741)
+- PASS: Shift click withdraws original stack (frame 70149)
+- PASS: Original chest E works (frame 70774)
+- PASS: Shift click stores wood in original chest (frame 71207)
+- PASS: Shift click withdraws original stack (frame 71652)
+- PASS: Workbench real click consumes4fiber into1rope (frame 72743)
+- PASS: Real G drops exactly1 (frame 73175)
+- PASS: Real ShiftG drops remaining stack (frame 73353)
+- PASS: Dropped stack reacquires after actual leave/return (frame 74258)
+- PASS: Night tint translucent beneath business UI (frame 74346)
+- PASS: 02:00 API tick uses actual fade, one day/weather and unchanged quests (frame 75046)
+- PASS: Real harvest and pickup after API growth fixture (frame 75644)
+
+输入为合成Keyboard/Mouse经原Input System、uGUI、物理；远程站位、礼物/任务材料/种子/fiber、强制天气/视觉季节、时间边界/成长加速均为fixture。四季同视角图只改外观，HUD仍Spring1。Windows Build / 人工多分辨率 / 长期手动：NOT TESTED。
+- PASS: Third Play restores original world and resolves initial weather once (frame 95)
+
+## 雪花全视野与进出屋定向复核
+
+- PASS: Snow covers actual beach camera view after9s with bounded live particles (frame 5726)
+- PASS: Actual snowy family entry clears all native snow particles (frame 12504)
+- PASS: Actual snowy exit restores filled world view and current HUD (frame 19135)

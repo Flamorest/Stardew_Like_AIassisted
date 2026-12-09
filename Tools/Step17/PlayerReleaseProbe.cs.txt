@@ -1,0 +1,80 @@
+#if FARM_LAB_SAVE_SMOKE
+// Optional QA entrypoint compiled in NON Development Release. Ordinary launch creates no probe.
+using System;
+using System.Collections;
+using System.IO;
+using System.Linq;
+using UnityEngine;
+using UnityEngine.InputSystem;
+using UnityEngine.InputSystem.LowLevel;
+using UnityEngine.UI;
+namespace FarmLab
+{
+    public sealed class Step17ReleaseProbe : MonoBehaviour
+    {
+        SaveSystem game;FishingController fishing;Keyboard keyboard;Mouse mouse;int failures;string report="";float began;
+        static string Arg(string name){var a=Environment.GetCommandLineArgs();int i=Array.IndexOf(a,name);return i>=0&&i+1<a.Length?a[i+1]:null;}
+        [RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.AfterSceneLoad)]static void Init(){if(Arg("-step17-probe")!=null)new GameObject("Step17_ReleaseProbe").AddComponent<Step17ReleaseProbe>();}
+        void Check(string text,bool ok){report+=(ok?"PASS ":"FAIL ")+text+"\n";if(!ok)failures++;Debug.Log("STEP17_RELEASE "+(ok?"PASS ":"FAIL ")+text);}
+        void Update(){if(Time.realtimeSinceStartup-began>140){File.WriteAllText(Arg("-step17-report"),"FAIL timeout\n"+report);Application.Quit(1);}}
+        IEnumerator Key(Key key,float hold=.1f){InputSystem.QueueStateEvent(keyboard,new KeyboardState(key));yield return new WaitForSecondsRealtime(hold);InputSystem.QueueStateEvent(keyboard,new KeyboardState());yield return new WaitForSecondsRealtime(.1f);}
+        IEnumerator Click(Button button)
+        {
+            Canvas.ForceUpdateCanvases();var r=(RectTransform)button.transform;var p=RectTransformUtility.WorldToScreenPoint(null,r.TransformPoint(r.rect.center));
+            InputSystem.QueueStateEvent(mouse,new MouseState{position=p});yield return null;InputSystem.QueueStateEvent(mouse,new MouseState{position=p}.WithButton(MouseButton.Left));yield return new WaitForSecondsRealtime(.08f);InputSystem.QueueStateEvent(mouse,new MouseState{position=p});yield return new WaitForSecondsRealtime(.1f);
+        }
+        IEnumerator WorldClick()
+        {
+            var p=new Vector2(10,Screen.height-100);InputSystem.QueueStateEvent(mouse,new MouseState{position=p});yield return null;InputSystem.QueueStateEvent(mouse,new MouseState{position=p}.WithButton(MouseButton.Left));yield return new WaitForSecondsRealtime(.08f);InputSystem.QueueStateEvent(mouse,new MouseState{position=p});yield return new WaitForSecondsRealtime(.1f);
+        }
+        void At(Vector2 p,int facing){game.inventory.transform.position=p;var b=game.inventory.GetComponent<Rigidbody2D>();b.position=p;b.linearVelocity=Vector2.zero;game.interiors.player.SetFacing(facing);Physics2D.SyncTransforms();}
+        int Count(ItemDefinition item)=>Enumerable.Range(0,24).Where(i=>game.inventory.GetSlot(i).Item==item).Sum(i=>game.inventory.GetSlot(i).Count);
+        IEnumerator Shop()
+        {
+            At(new Vector2(73.5f,24),2);yield return Key(UnityEngine.InputSystem.Key.E);while(game.interiors.IsTransitioning)yield return null;
+            At(new Vector2(235,9.9f),2);yield return Key(UnityEngine.InputSystem.Key.E);Check("Real E door+counter opens shop",game.inventoryUI.shopUI.IsOpen);
+        }
+        IEnumerator ExitShop(){yield return Key(UnityEngine.InputSystem.Key.Escape);At(new Vector2(235,1.7f),0);yield return Key(UnityEngine.InputSystem.Key.E);while(game.interiors.IsTransitioning)yield return null;yield return null;}
+        IEnumerator Loaded(){while(game.IsRestoring)yield return null;yield return null;}
+        IEnumerator Photo(string name){ScreenCapture.CaptureScreenshot(Arg("-step17-report")+"-"+name+".png");yield return new WaitForSecondsRealtime(.12f);}
+        IEnumerator Start()
+        {
+            began=Time.realtimeSinceStartup;Application.runInBackground=true;InputSystem.settings.backgroundBehavior=InputSettings.BackgroundBehavior.IgnoreFocus;yield return null;
+            game=FindFirstObjectByType<SaveSystem>();fishing=game.fishing;game.TestDirectory=Arg("-step17-test-dir");game.clock.IsPaused=true;keyboard=InputSystem.AddDevice<Keyboard>("Step17ReleaseKeys");mouse=InputSystem.AddDevice<Mouse>("Step17ReleaseMouse");
+            Check("Non Development Release",!Debug.isDebugBuild);Check("Fresh default300G/empty bag",game.wallet.Coins==300&&Enumerable.Range(0,24).All(i=>game.inventory.GetSlot(i).IsEmpty));
+            report+="FIXTURE: doorway/counter/shore positioning and paused calendar only; no rod/fish/coins injected. Inputs and fishing solver are real.\n";
+            if(Arg("-step17-probe")=="write")
+            {
+                yield return Shop();yield return Click(game.inventoryUI.shopUI.nextPage);yield return Click(game.inventoryUI.shopUI.tradeOne);
+                Check("Ordinary new-game shop purchases rod100G",Count(game.Item("fishing_rod"))==1&&game.wallet.Coins==200);yield return Photo("BoughtRod");yield return ExitShop();
+                At(new Vector2(78.5f,14.5f),0);yield return Key(UnityEngine.InputSystem.Key.Digit1);yield return WorldClick();Check("Actual left click casts at original sea",fishing.State==FishingState.Casting&&fishing.Region==FishingRegion.Sea);yield return Photo("Casting");
+                while(fishing.State==FishingState.Casting||fishing.State==FishingState.Waiting)yield return null;
+                Check("Actual bite window appears",fishing.State==FishingState.BiteWindow);yield return Key(UnityEngine.InputSystem.Key.Space);
+                Check("Actual Space opens tension/distance game",fishing.State==FishingState.Minigame&&fishing.ui.IsOpen);yield return Key(UnityEngine.InputSystem.Key.F5);Check("F5 Busy while fishing",game.LastMessage.StartsWith("Busy"));yield return Key(UnityEngine.InputSystem.Key.F9);Check("F9 Busy while fishing",game.LastMessage.StartsWith("Busy"));yield return Photo("Minigame");
+                float end=Time.realtimeSinceStartup+90;float start=Time.realtimeSinceStartup;
+                while(fishing.State==FishingState.Minigame&&Time.realtimeSinceStartup<end)
+                {
+                    bool reel=(fishing.ui.Mood==FishMood.Normal||fishing.ui.Mood==FishMood.Tired)&&fishing.ui.Tension<.78f;InputSystem.QueueStateEvent(keyboard,reel?new KeyboardState(UnityEngine.InputSystem.Key.Space):new KeyboardState());yield return null;
+                }
+                InputSystem.QueueStateEvent(keyboard,new KeyboardState());var fish=fishing.CurrentFish;
+                Check("Real reel/slack catches exactly1 fish",fishing.State==FishingState.Caught&&Count(fish.item)==1&&fishing.CatchCount==1);report+="Catch_s="+(Time.realtimeSinceStartup-start)+"\nfish="+fish.item.id+"\n";yield return Photo("Caught");while(fishing.IsActive)yield return null;
+                yield return Key(UnityEngine.InputSystem.Key.F5);Check("Actual F5 saves rod+fish in JSONv1",game.LastMessage=="Saved"&&game.TryRead(out var d,out _)&&d.version==1&&d.inventory.Any(i=>i.itemId==fish.item.id&&i.count==1));
+            }
+            else
+            {
+                yield return Key(UnityEngine.InputSystem.Key.F9);yield return Loaded();var fish=game.fishing.fishes.Single(d=>Count(d.item)==1).item;
+                Check("New-process F9 restores200G/rod/fish, no live fishing",game.LastMessage=="Loaded"&&game.wallet.Coins==200&&Count(game.Item("fishing_rod"))==1&&!fishing.IsActive&&!fishing.ui.IsOpen&&!fishing.line.enabled);
+                var pos=game.inventory.transform.position;yield return Key(UnityEngine.InputSystem.Key.A);Check("Postload movement works",Vector2.Distance(pos,game.inventory.transform.position)>.1f);
+                yield return Shop();yield return Click(game.inventoryUI.shopUI.sellTab);int before=game.wallet.Coins,price=game.interiors.originalShop.catalog.entries.Single(e=>e.item==fish).sellPrice;yield return Click(game.inventoryUI.shopUI.tradeOne);
+                Check("Postload actual fish sale exact configured price",Count(fish)==0&&game.wallet.Coins==before+price);yield return Photo("SoldFish");yield return ExitShop();
+                yield return Key(UnityEngine.InputSystem.Key.J);Check("Original J journal works after load",game.inventoryUI.IsQuestOpen);yield return Key(UnityEngine.InputSystem.Key.J);yield return Key(UnityEngine.InputSystem.Key.F5);Check("Post-sale F5 succeeds",game.LastMessage=="Saved");
+                byte[] newer=File.ReadAllBytes(game.SavePath);int coins=game.wallet.Coins;yield return Key(UnityEngine.InputSystem.Key.F9);yield return Loaded();Check("Repeat F9 does not duplicate fish/reward",game.wallet.Coins==coins&&Count(fish)==0&&fishing.CatchCount==0);
+                File.Copy(Arg("-step17-legacy"),game.SavePath,true);yield return Key(UnityEngine.InputSystem.Key.F9);yield return Loaded();Check("Actual legacy Step15v1 loads in Release",game.LastMessage=="Loaded"&&game.wallet.Coins==777&&!fishing.IsActive);
+                File.WriteAllBytes(game.SavePath,newer);yield return Key(UnityEngine.InputSystem.Key.F9);yield return Loaded();Check("New version1 returns after legacy load",game.LastMessage=="Loaded"&&game.wallet.Coins==coins&&Count(game.Item("fishing_rod"))==1);yield return Photo("Loaded");
+            }
+            Check("Original2 AudioSources/one player/31 registered IDs",FindObjectsByType<AudioSource>(FindObjectsSortMode.None).Length==2&&FindObjectsByType<PlayerInventory>(FindObjectsSortMode.None).Length==1&&game.items.Length==31);
+            File.WriteAllText(Arg("-step17-report"),(failures==0?"PASS":"FAIL")+" mode="+Arg("-step17-probe")+"\n"+report+"slot="+game.SavePath+"\nUnity="+Application.unityVersion+"\n");Application.Quit(failures==0?0:1);
+        }
+    }
+}
+#endif
