@@ -14,13 +14,23 @@
 | 时间系统 | 游戏日历、昼夜变化、睡觉跨日与农田状态更新 |
 | 角色交互与探索 | NPC 交互、钓鱼与随机矿洞等玩法模块 |
 
+<img width="640" height="360" alt="WindowsRead txt-Loaded" src="https://github.com/user-attachments/assets/9cfc8959-f9b4-4ba3-935d-9abe3243ad84" />
+
 ### 核心玩法循环
+
+<img width="620" height="360" alt="After-1280x720-Shop" src="https://github.com/user-attachments/assets/29d091ab-4727-4835-bc8f-95dda7162d62" />
 
 资源采集与准备 → 农业生产 → 时间推进与作物成长 → 收获与资源积累 → 下一轮经营与探索。
 
+<img width="640" height="360" alt="After-Sea-Mini-Warning" src="https://github.com/user-attachments/assets/e72585f8-f73b-48e0-9452-f15324c00db3" />
+
 ## AI 协作开发
 
+<img width="640" height="360" alt="Windows-Craft-3" src="https://github.com/user-attachments/assets/422ad7f4-c19a-44b3-ab59-87e4000004d6" />
+
 项目采用 AI 辅助的分阶段开发方式，将复杂游戏系统拆解为相对独立的功能模块，并逐步完成设计、实现与验证。
+
+<img width="640" height="360" alt="Step18-Loaded" src="https://github.com/user-attachments/assets/1b87574d-a080-412c-bded-245dcb6abfdc" />
 
 - **需求与机制设计**：明确玩法规则、功能边界、系统依赖和验收标准。
 - **模块化开发**：按功能阶段组织开发任务，减少不同系统之间的耦合。
@@ -31,7 +41,6 @@
 
 - Unity 6000.3.6f1
 - C#
-- 2D 游戏开发
 
 ## 仓库说明
 
@@ -40,3 +49,4 @@
 ## 声明
 
 本项目为非商业性质的个人学习与开发实践，并非《星露谷物语》的官方作品。相关第三方素材及知识产权归各自权利人所有。
+
